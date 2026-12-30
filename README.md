@@ -1,77 +1,77 @@
 # Desa Jagad Liya (1996)
 
-**Di balik desa yang tenang dan hangat di sore hari, ada rahasia siklus 15 tahunan yang dibungkam oleh kabut.**
+**Behind a quiet village bathed in warm afternoon light lies a 15-year secret buried beneath the fog.**
 
-*Desa Jagad Liya* (1996) adalah game **investigative survival horror** untuk **1–4 pemain (solo atau co-op)** di Roblox, berlatar pedalaman Jawa Tengah pada **Oktober 1996**. Kamu berperan sebagai **Raka Pratama**, seorang wartawan muda yang datang meliput hilangnya seorang anak kecil di sebuah desa terpencil—hingga longsor menutup satu-satunya jalan keluar dan malam mulai mengubah seluruh desa.
+*Desa Jagad Liya* (1996) is a grounded investigative survival horror game for **1-4 players (solo or co-op)** on Roblox, set in rural Central Java in **October 1996**. You play as **Raka Pratama**, a young journalist investigating the disappearance of a local child in a remote valley village, until a landslide seals the only road out and night transforms the entire settlement.
 
-Game ini merupakan **Book 1 dari 4** dalam seri antologi horor Nusantara ***Catur Penguasa Mata Angin*** (*Penguasa Selatan / Kidul*).
+This project is **Book 1 of 4** in the Indonesian horror anthology series ***Catur Penguasa Mata Angin*** (*The Southern Sovereign / Kidul*).
 
-![Desa Jagad Liya (1996) — Master Art Direction](docs/concept/wening_master_style_roblox.jpg)
+![Desa Jagad Liya (1996) - Master Art Direction](docs/concept/wening_master_style_roblox.jpg)
 
 ---
 
-## Dunia *Desa Jagad Liya*
+## Inside *Desa Jagad Liya*
 
-Desa ini dibangun agar terasa nyata, membumi, dan hidup—sebelum malam tiba dan setiap sudut yang sempat terasa akrab berubah mencekam.
+Every corner of the valley is crafted to feel grounded, lived-in, and familiar in the afternoon, before nightfall turns those same streets eerie and hostile.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>1. Pusat Desa &amp; Pendopo</strong><br />
-      Warung, pos ronda, musholla, dan pendopo desa yang ramai di sore hari—namun mendadak sunyi tak berpenghuni lewat pukul delapan malam.<br /><br />
-      <img src="docs/concept/zone1_alun_alun_pendopo_musholla.jpg" alt="Alun-Alun, Pendopo, dan Musholla Desa Jagad Liya" width="100%" />
+      <strong>1. Village Center &amp; Pendopo</strong><br />
+      The roadside warung, night watch post, musholla, and village pavilion bustle in the afternoon, then fall completely deserted past 8:00 PM.<br /><br />
+      <img src="docs/concept/zone1_alun_alun_pendopo_musholla.jpg" alt="Village Square, Pendopo, and Musholla" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <strong>2. Batas Utara &amp; Beringin Tua</strong><br />
-      Rumpun bambu rapat dan pohon beringin tua yang selalu dilarang warga untuk dilewati saat kabut <em>Pedut</em> mulai turun.<br /><br />
-      <img src="docs/concept/zone2_hutan_bambu_beringin.jpg" alt="Hutan Bambu dan Pohon Beringin Utara" width="100%" />
+      <strong>2. Northern Border &amp; Old Banyan</strong><br />
+      Dense bamboo groves and an ancient banyan tree that locals warn outsiders never to cross once the <em>Pedut</em> mist rolls in.<br /><br />
+      <img src="docs/concept/zone2_hutan_bambu_beringin.jpg" alt="Bamboo Forest and Old Banyan Tree" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>3. Makam Tua &amp; Cungkup</strong><br />
-      Pemakaman desa berkabut dengan deretan nisan berpola tahun yang menyimpan jejak sejarah gelap desa sejak 1951.<br /><br />
-      <img src="docs/concept/zone3_makam_tua_cungkup.jpg" alt="Makam Tua dan Cungkup Desa Jagad Liya" width="100%" />
+      <strong>3. Old Cemetery &amp; Cungkup</strong><br />
+      A misty hillside graveyard with weathered headstones that quietly trace the village's hidden history back to 1951.<br /><br />
+      <img src="docs/concept/zone3_makam_tua_cungkup.jpg" alt="Old Cemetery and Cungkup" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <strong>4. Sawah Selatan &amp; Sungai Timur</strong><br />
-      Hamparan padi subur sepanjang musim, jembatan beton yang selalu dirantai saat maghrib, dan tebing timur menuju <em>Goa Sela</em>.<br /><br />
-      <img src="docs/concept/zone4_sungai_jembatan_sawah.jpg" alt="Sungai Timur, Jembatan, dan Sawah Selatan" width="100%" />
+      <strong>4. Southern Rice Fields &amp; East River</strong><br />
+      Fertile rice terraces that never fail a harvest, a concrete bridge chained shut before dusk, and eastern cliffs leading into <em>Goa Sela</em>.<br /><br />
+      <img src="docs/concept/zone4_sungai_jembatan_sawah.jpg" alt="East River, Bridge, and Southern Rice Fields" width="100%" />
     </td>
   </tr>
 </table>
 
 ---
 
-## Pengalaman Utama
+## Core Experience
 
-- **Solo atau Co-op 1–4 Pemain** — Jelajahi desa bersama teman, bagi tugas investigasi, dan saling bertahan hidup saat kabut turun.
-- **Investigasi Wartawan Tahun 1996** — Bawa **Kamera Film 35mm**, **HT (Walkie-Talkie)**, **Senter**, dan **Buku Saku** untuk memotret bukti lapangan, menyusup ke arsip desa, dan merangkai kebenaran.
-- **Kontras Sore yang Hidup vs Malam yang Sunyi** — Kenali warga, bantu pekerjaan desa di sore hari, lalu rasakan kengeriannya saat kembali ke tempat yang sama di malam hari.
-- **Horor Psikologis Membumi** — Berfokus pada atmosfer, budaya Jawa 1996, suara gamelan samar, dan ketegangan perlahan—bukan *jumpscare* murah atau efek neon berlebihan.
-- **Eksplorasi Penuh** — 34 bangunan yang bisa dimasuki, labirin bawah tanah *Goa Sela*, hingga dimensi cermin kelam ***Jagad Liya***.
+- **1-4 Player Solo or Co-op** - Explore the valley together, split up investigative tasks, and watch each other's backs when the fog settles.
+- **1996 Investigative Journalism** - Carry a **35mm Film Camera**, **VHF Walkie-Talkie**, **Flashlight**, and **Notebook** to photograph field evidence, uncover hidden archives, and piece together the truth.
+- **Warm Afternoon vs. Empty Night** - Meet the villagers and help with everyday chores in the afternoon, then return to those exact locations after dark when everyone vanishes.
+- **Grounded Psychological Horror** - Built around 1996 Javanese atmosphere, distant gamelan, restraint, and slow-burn dread rather than cheap jumpscares or neon gimmicks.
+- **Full Valley Exploration** - 34 enterable buildings, the subterranean *Goa Sela* labyrinth, and the dark mirror realm of ***Jagad Liya***.
 
 ---
 
-## Untuk Apa Repository Ini?
+## What This Repository Is For
 
-Repository **`alam-lain`** adalah ruang kerja bersama tim pengembang *Desa Jagad Liya* (1996):
+The **`alam-lain`** repository is the shared workspace for the *Desa Jagad Liya* (1996) development team:
 
-- **Cerita & Desain Dunia** — Tempat menyimpan naskah cerita utama, desain eksplorasi, referensi visual, dan progres pengerjaan.
-- **Ruang Kirim Model 3D Hantu & Aset Blender** — Tempat khusus bagi 3D artist untuk menaruh model hantu/entitas (`.fbx` / `.glb`), tekstur, dan gambar preview sebelum masuk ke Roblox Studio.
-- **Otak Bersama AI Assistant** — Menyimpan aturan, panduan visual, dan skill kolaborasi sehingga AI assistant di komputer tiap anggota tim selalu sinkron dan bisa membantu sync/upload otomatis tanpa ribet.
+- **Story & World Design** - Houses the canonical story bible, exploration blueprint, visual references, and milestone tracker.
+- **3D Ghost & Entity Asset Handoff** - Provides a dedicated drop-off workspace (`assets/entities/`) for Blender `.fbx` and `.glb` ghost models, PBR textures, and preview renders before Roblox Studio integration.
+- **Shared AI Assistant Context** - Keeps project rules, visual standards, and automatic Git sync skills in one place so every collaborator's AI assistant stays aligned without manual Git hassle.
 
 ---
 
 ## Documentation
 
-Ingin membaca panduan kolaborasi, cara kirim model 3D hantu dari Blender, naskah cerita, atau detail teknis proyek?
+Want to see how the team collaborates, submit Blender ghost models, read the story canon, or dive into the technical specs?
 
-- **[Collaboration & Workflow Guide](docs/collaboration.md)** — Arsitektur repo, cara menyambungkan AI Agent Harness, setup Blender MCP, & sistem branching/PR
-- **[3D Ghost & Entity Handoff Guide](assets/entities/README.md)** — Folder kirim model `.fbx`/`.glb`, standar skala, budget segitiga, & daftar 7 entitas kanon
-- **[Story Master (v2.9)](docs/story-master.md)** — Lore semesta 4 Book, profil karakter, garis waktu 1951–1996, & alur cerita lengkap
-- **[Exploration & Horror Design](docs/exploration-design.md)** — Blueprint 34 bangunan, puzzle logis 1996, NPC escort, & AI `HorrorDirector`
-- **[Art Style & Palette Spec](docs/art-style-spec.md)** — Palet warna 1996, standar matte PBR, & preset pencahayaan
-- **[3D & Performance Budgets](docs/budgets.md)** — Standar skala `1 stud = 0.28m`, batas segitiga High/Low LOD, & aturan tekstur
-- **[Progress Tracker](docs/progress-tracker.md)** — Status pengerjaan Milestone 0–6 (Prolog sampai Epilog)
-- **[Agent Intent Layer (`AGENTS.md`)](AGENTS.md)** — Peta teknis sistem runtime Roblox Studio & aturan otomatis AI Agent
+- **[Collaboration & Workflow Guide](docs/collaboration.md)** - Repository architecture, AI Agent Harness sync, Blender MCP setup, and branching/PR workflow
+- **[3D Ghost & Entity Handoff Guide](assets/entities/README.md)** - `.fbx`/`.glb` folder layout, scale & triangle budgets, Roblox moderation rules, and the 7 canonical entities
+- **[Story Master (v2.9)](docs/story-master.md)** - 4-book anthology lore, character profiles, 1951-1996 timeline, and full beat sheet
+- **[Exploration & Horror Design](docs/exploration-design.md)** - 34-building matrix, 1996 environmental puzzles, NPC escorts, and `HorrorDirector`
+- **[Art Style & Palette Spec](docs/art-style-spec.md)** - 1996 color palette, matte PBR rules, and time-of-day lighting presets
+- **[3D & Performance Budgets](docs/budgets.md)** - `1 stud = 0.28m` scale standard, High/Low LOD triangle caps, and texture budgets
+- **[Progress Tracker](docs/progress-tracker.md)** - Development checklist across Milestones 0-6 (Prologue through Epilogue)
+- **[Agent Intent Layer (`AGENTS.md`)](AGENTS.md)** - Live Roblox Studio architecture map and automatic skill routing for AI assistants
