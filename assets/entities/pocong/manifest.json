@@ -1,0 +1,24 @@
+{
+  "entityId": "pocong",
+  "displayName": "Pocong (Pocong Horror)",
+  "actAppearance": "Act 2C - L04 Old Cemetery",
+  "author": "@Beny",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 2.04,
+  "heightStuds": 7.29,
+  "rigType": "StaticApparition",
+  "exports": {
+    "highMesh": "pocong_high.glb",
+    "lowMesh": "pocong_low.glb"
+  },
+  "polycount": {
+    "highTris": 5431,
+    "lowTris": 2017
+  },
+  "textures": {
+    "embedded": true,
+    "resolution": "1024x1024"
+  },
+  "moderationChecked": true,
+  "notes": "Pocong Horror (renamed from penunggu_makam). Decimated from CR_PocongHorror_Roblox.glb with original preserved in source/."
+}
