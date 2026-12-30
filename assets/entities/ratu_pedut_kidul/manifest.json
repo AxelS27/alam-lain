@@ -1,0 +1,24 @@
+{
+  "entityId": "ratu_pedut_kidul",
+  "displayName": "Kereta Kencana & Kuda (Ratu Pedut Kidul Procession)",
+  "actAppearance": "Act 4 - Kraton Jagad Liya Procession",
+  "author": "@Beny",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 3.36,
+  "heightStuds": 12.0,
+  "rigType": "StaticApparition",
+  "exports": {
+    "highMesh": "ratu_pedut_kidul_high.glb",
+    "lowMesh": "ratu_pedut_kidul_low.glb"
+  },
+  "polycount": {
+    "highTris": 6854,
+    "lowTris": 1922
+  },
+  "textures": {
+    "embedded": true,
+    "resolution": "1024x1024"
+  },
+  "moderationChecked": true,
+  "notes": "Combined KeretaKencana_v2_Carriage.glb and KeretaKencana_v2_Horses.glb. Both high-poly originals preserved in source/."
+}
