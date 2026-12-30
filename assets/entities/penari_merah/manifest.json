@@ -1,0 +1,31 @@
+{
+  "entityId": "penari_merah",
+  "displayName": "Penari Merah (Penari Sandekala)",
+  "actAppearance": "Act 2A - Chase (L02 -> B12)",
+  "author": "@Beny",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 1.896,
+  "heightStuds": 6.77,
+  "rigType": "CustomSkinnedBones",
+  "exports": {
+    "highMesh": "penari_merah_high.fbx",
+    "lowMesh": "penari_merah_low.fbx"
+  },
+  "polycount": {
+    "highTris": 5437,
+    "lowTris": 1997
+  },
+  "textures": {
+    "embedded": true,
+    "resolution": "1024x1024"
+  },
+  "animations": [
+    "Anim_DancingWalk",
+    "Anim_FlyingChase",
+    "Anim_FlyingReturn",
+    "Anim_BiterMonkeChase",
+    "Anim_SamaChase"
+  ],
+  "moderationChecked": true,
+  "notes": "Horror form extracted from CH_FirstSister_v13_aaa_human.blend (FS_Normal_* removed). Original FBX and Anim_*.fbx preserved in source/."
+}
