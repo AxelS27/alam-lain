@@ -1,0 +1,24 @@
+{
+  "entityId": "prajurit_kraton",
+  "displayName": "Prajurit Kraton (Pengawal Kereta)",
+  "actAppearance": "Act 4 - Procession & Final Chase",
+  "author": "@Beny",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 2.42,
+  "heightStuds": 8.64,
+  "rigType": "StaticApparition",
+  "exports": {
+    "highMesh": "prajurit_kraton_high.glb",
+    "lowMesh": "prajurit_kraton_low.glb"
+  },
+  "polycount": {
+    "highTris": 5444,
+    "lowTris": 1939
+  },
+  "textures": {
+    "embedded": true,
+    "resolution": "1024x1024"
+  },
+  "moderationChecked": true,
+  "notes": "Decimated from CH_PenjagaKereta_v5_G1.glb. High-poly original preserved in source/."
+}
