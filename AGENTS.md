@@ -96,6 +96,7 @@ Static + service-created remotes: `Act1IntroEvent`, `Act1StoryEvent`, `BandageUs
 | When the task involves... | Auto-Load Context & Skills (`.agents/skills/<name>/SKILL.md`) |
 | :--- | :--- |
 | **Any non-trivial feature, system, asset, polish, or bugfix (baseline quality bar)** | `do-your-best` |
+| **Starting a work session, syncing GitHub updates, or finishing/submitting 3D entity work (especially for non-programmer collaborators)** | `github-collab-autosync` |
 | **Horror pacing, scares, story beats, level flow, puzzles, transitions, or game feel** | `survival-horror-design-craft`, `horror-level-investigation-design`, `horror-game-feel-atmosphere`, `horror-zero-snap-continuity` |
 | **Writing/refactoring Luau or running Studio MCP edits** | `roblox-modern-luau-studio-mcp`, `roblox-reusable-modular-oop` + Studio MCP `get_roblox_skill` (`rbx-docs-search`, `rbx-debug`, `rbx-device-simulator-lua`, `rbx-network-simulator`, `rbx-perf-profiling`, `rbx-unit-test`) |
 | **Story beats, quests (`SQ-*`/`DOC-*`), dialogue, cutscenes, NPC posing** | [context/narrative-objectives/AGENTS.md](context/narrative-objectives/AGENTS.md), [docs/story-master.md](docs/story-master.md), `horror-dialogue-memory-ledger`, `horror-dialogue-conversation-craft`, `roblox-quest-beat-scaffolding`, `roblox-cinematic-cutscene`, `roblox-r15-procedural-pose-rig` |
@@ -121,6 +122,7 @@ Delegate focused audits, playtests, reviews, or 3D builds via `invoke_subagent` 
 ## 7. Fresh-Session Protocol & Intent Check
 
 1. **Start Here:** Read this root `AGENTS.md` first (loaded automatically every session).
-2. **Auto-Load Skills & Context:** Immediately match the user's request against Section 6 and read the matching `.agents/skills/<name>/SKILL.md` + `context/<system>/AGENTS.md` **automatically without asking or waiting for the user to mention skill names**.
-3. **Verify Live State:** Inspect the target Roblox Studio scripts/instances via MCP before editing.
-4. **Intent Check:** After any meaningful change to services, remotes, attributes, UI patterns, or gameplay contracts, update the affected `AGENTS.md` (and `DESIGN_SYSTEM.md` if visual conventions changed), sync `.agents/skills/horror-dialogue-memory-ledger/references/dialogue-ledger.md` if any dialogue/story changed, and tick completed items in [docs/progress-tracker.md](docs/progress-tracker.md) in the same turn so the Intent Layer, dialogue memory, and tracker never drift.
+2. **Auto-Sync Repo (Collaborators):** When starting a session on a shared Git checkout (`origin/main`), silently run the safe pull/sync check from `.agents/skills/github-collab-autosync/SKILL.md` so both harnesses share the latest canon, skills, and assets before working (and auto-push/PR on task completion for 3D entity contributors).
+3. **Auto-Load Skills & Context:** Immediately match the user's request against Section 6 and read the matching `.agents/skills/<name>/SKILL.md` + `context/<system>/AGENTS.md` **automatically without asking or waiting for the user to mention skill names**.
+4. **Verify Live State:** Inspect the target Roblox Studio scripts/instances via MCP before editing.
+5. **Intent Check:** After any meaningful change to services, remotes, attributes, UI patterns, or gameplay contracts, update the affected `AGENTS.md` (and `DESIGN_SYSTEM.md` if visual conventions changed), sync `.agents/skills/horror-dialogue-memory-ledger/references/dialogue-ledger.md` if any dialogue/story changed, and tick completed items in [docs/progress-tracker.md](docs/progress-tracker.md) in the same turn so the Intent Layer, dialogue memory, and tracker never drift.

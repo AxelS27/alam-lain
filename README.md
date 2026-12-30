@@ -80,7 +80,7 @@ Karena `AGENTS.md`, `context/`, dan `.agents/` di-commit langsung di root repo i
 | :--- | :--- | :--- |
 | **Intent Layer** | [`AGENTS.md`](AGENTS.md) & `context/*/AGENTS.md` | Arsitektur service, invariant proyek, & routing tugas otomatis tiap sesi baru |
 | **Custom Agents** | `.agents/agents/` | 5 agen spesialis: `blender-3d-specialist` (utama untuk teman pembuat hantu!), `game-director`, `luau-security-reviewer`, `roblox-qa-playtester`, `story-canon-auditor` |
-| **SOP & Skills** | `.agents/skills/*/SKILL.md` | Standar `blender-image-to-3d`, `reference-modeling`, `game-asset-modeling`, `uv-guided-texturing`, `roblox-stylized-art-direction`, `dialogue-ledger.md`, dll. |
+| **SOP & Skills** | `.agents/skills/*/SKILL.md` | Standar `github-collab-autosync` (auto-pull/push/PR tanpa hafal Git!), `blender-image-to-3d`, `reference-modeling`, `game-asset-modeling`, `uv-guided-texturing`, `roblox-stylized-art-direction`, `dialogue-ledger.md`, dll. |
 | **Blender MCP Bridge** | [`tools/blender_mcp_addon.py`](tools/blender_mcp_addon.py) | Menghubungkan AI agent langsung ke Blender aktif untuk memvalidasi mesh & merender preview |
 
 ### Setup Awal untuk Kolaborator Baru (Teman — 3D Ghost Artist)

@@ -29,6 +29,7 @@ Read the matching skill(s) for the asset type:
 - **Reference-driven props / furniture / buildings:** `.agents/skills/blender-image-to-3d/SKILL.md`, `.agents/skills/reference-modeling/SKILL.md`, `.agents/skills/game-asset-modeling/SKILL.md`
 - **Trees / foliage:** `.agents/skills/lowpoly-tree-generation/SKILL.md`
 - **Texturing & art look:** `.agents/skills/uv-guided-texturing/SKILL.md`, `.agents/skills/roblox-stylized-art-direction/SKILL.md`
+- **GitHub Auto-Sync & PR Handoff (Non-Programmer Friendly):** `.agents/skills/github-collab-autosync/SKILL.md` — **ALWAYS** run Fase 1 (safe sync from `origin/main`) at the start of a session, and Fase 2 (auto-branch `entity/<name>`, commit, push LFS, and open/update Pull Request) after finishing any ghost/entity deliverable in `assets/entities/<entity_id>/`.
 
 ## Non-Negotiable Pipeline Rules
 
