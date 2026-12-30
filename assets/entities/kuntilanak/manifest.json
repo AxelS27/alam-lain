@@ -1,0 +1,24 @@
+{
+  "entityId": "kuntilanak",
+  "displayName": "Kuntilanak",
+  "actAppearance": "Act 2-4 - Horror Entity",
+  "author": "@Beny",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 1.665,
+  "heightStuds": 5.95,
+  "rigType": "StaticApparition",
+  "exports": {
+    "highMesh": "kuntilanak_high.glb",
+    "lowMesh": "kuntilanak_low.glb"
+  },
+  "polycount": {
+    "highTris": 5453,
+    "lowTris": 2085
+  },
+  "textures": {
+    "embedded": true,
+    "resolution": "1024x1024"
+  },
+  "moderationChecked": true,
+  "notes": "Decimated from CR_Kuntilanak_Roblox.glb. High-poly original preserved in source/."
+}
