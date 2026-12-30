@@ -95,7 +95,8 @@ Because `AGENTS.md`, `context/`, and `.agents/` are committed directly in this r
 4. **Enable the Blender MCP Addon (2 minutes):**
    - Open **Blender** -> `Edit` -> `Preferences` -> `Add-ons` -> `Install from Disk...` -> select `tools/blender_mcp_addon.py` -> enable the checkbox.
 5. **Open the `alam-lain` folder in your agent IDE** (Antigravity / Cursor / Claude Code) and select the **`blender-3d-specialist`** agent.
-   - Thanks to [`github-collab-autosync`](../.agents/skills/github-collab-autosync/SKILL.md), non-programmer collaborators do **not** need to memorize Git commands. The AI agent automatically pulls updates from `origin/main` at session start, and creates an `entity/<name>` branch, commits, pushes LFS files, and prepares a Pull Request when a model is done.
+   - Thanks to [`github-collab-autosync`](../.agents/skills/github-collab-autosync/SKILL.md), syncing is **100% automatic with zero manual commands**. Every time a session starts inside this repo, the AI agent silently pulls new updates from `origin/main`, and whenever a model is finished, it automatically pushes to `entity/<name>` and opens/updates a Pull Request.
+   - *(Optional continuous background sync even while Blender is open without chatting)* Run `powershell -ExecutionPolicy Bypass -File scripts/auto_sync_watch.ps1` to poll and sync `origin/main` safely every 60 seconds.
 
 ---
 

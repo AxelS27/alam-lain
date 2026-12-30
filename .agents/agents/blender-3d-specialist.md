@@ -29,7 +29,7 @@ Read the matching skill(s) for the asset type:
 - **Reference-driven props / furniture / buildings:** `.agents/skills/blender-image-to-3d/SKILL.md`, `.agents/skills/reference-modeling/SKILL.md`, `.agents/skills/game-asset-modeling/SKILL.md`
 - **Trees / foliage:** `.agents/skills/lowpoly-tree-generation/SKILL.md`
 - **Texturing & art look:** `.agents/skills/uv-guided-texturing/SKILL.md`, `.agents/skills/roblox-stylized-art-direction/SKILL.md`
-- **GitHub Auto-Sync & PR Handoff (Non-Programmer Friendly):** `.agents/skills/github-collab-autosync/SKILL.md` — **ALWAYS** run Fase 1 (safe sync from `origin/main`) at the start of a session, and Fase 2 (auto-branch `entity/<name>`, commit, push LFS, and open/update Pull Request) after finishing any ghost/entity deliverable in `assets/entities/<entity_id>/`.
+- **GitHub Auto-Sync & PR Handoff (Fully Automatic, Zero-Prompt):** `.agents/skills/github-collab-autosync/SKILL.md` - **ALWAYS** execute Phase 1 (safe sync from `origin/main` + `git lfs pull`) immediately on Turn 1 of every session without asking, and **ALWAYS** execute Phase 2 (auto-branch `entity/<name>`, commit, push LFS, and open/update Pull Request) as soon as any ghost/entity deliverable in `assets/entities/<entity_id>/` is complete.
 
 ## Non-Negotiable Pipeline Rules
 
