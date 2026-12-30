@@ -16,7 +16,7 @@ This skill makes Git, Git LFS, branching, and Pull Requests **100% automatic** i
 ## Non-Negotiable Safety Rules
 
 1. **Never lose local work:** NEVER run `git reset --hard`, `git checkout -- .`, `git clean -fd`, or `git push --force`.
-2. **Never push collaborator 3D/feature work directly to `main`:** Always ensure changes live on a scoped branch (`entity/<name>`, `env/<name>`, `feat/<name>`).
+2. **Never push collaborator work directly to `main`:** Only `@AxelS27` (Lead) is allowed to merge into `main` after reviewing the PR. Every new task/entity MUST live on its own dedicated branch (`entity/<entity-kebab>`).
 3. **Never stage secrets or local build caches:** Verify `.env`, `*.blend1..3`, and `build/textures|meshes|audio|previews|renders|blend` are never staged.
 4. **Zero-jargon reporting:** Keep status notes brief and plain (for example, *"Synced 2 latest updates from GitHub"* or *"Uploaded `penari_merah` to GitHub for review"*).
 
@@ -67,14 +67,20 @@ As soon as a 3D ghost/entity task under `assets/entities/<entity_id>/` is comple
    - Verify `previews/front.png`, `side.png`, `back.png` exist (render them via Blender MCP first if missing).
    - Ensure `build/asset-ids.json` was NOT edited (Lead updates that after uploading to Group `927479567`).
 
-2. **Guarantee scoped branch (never `main`):**
+2. **Guarantee a dedicated branch for this entity (NEVER `main`, NEVER mixed with another entity):**
    ```powershell
-   $branch = git branch --show-current
-   if ($branch -eq "main") {
-     git checkout -b entity/<entity-name-kebab-case>
-     $branch = git branch --show-current
+   $targetBranch = "entity/<entity-name-kebab-case>"
+   $branch = (git branch --show-current).Trim()
+   if ($branch -ne $targetBranch) {
+     if (git show-ref --verify --quiet "refs/heads/$targetBranch") {
+       git checkout $targetBranch
+     } else {
+       git checkout -b $targetBranch
+     }
+     $branch = $targetBranch
    }
    ```
+   *(If the user starts a brand-new entity while an older entity PR is still open, stash/carry only the new entity's files onto a fresh `entity/<new-entity>` branched from `origin/main` so each PR stays clean and reviewable by `@AxelS27`.)*
 
 3. **Stage only relevant entity files, commit, and push (with Git LFS):**
    ```powershell
@@ -85,12 +91,12 @@ As soon as a 3D ghost/entity task under `assets/entities/<entity_id>/` is comple
    git push -u origin $branch
    ```
 
-4. **Automatically open or update the Pull Request:**
+4. **ALWAYS open or update a Pull Request into `main` for `@AxelS27` to review (never merge it yourself):**
    - If `gh` CLI is installed and authenticated (`gh auth status`):
      - Check `gh pr view --json url`. If already open, the push updated it automatically.
      - Otherwise run:
        ```powershell
-       gh pr create --base main --head $branch --title "feat(entity): <DisplayName>" --body "Model, PBR textures, and preview renders for `<entity_id>` ready for review and Group 927479567 upload."
+       gh pr create --base main --head $branch --reviewer AxelS27 --title "feat(entity): <DisplayName>" --body "Model, PBR textures, and preview renders for `<entity_id>` ready for @AxelS27 review and Group 927479567 upload."
        ```
    - If `gh` is not installed or not logged in, give the user a single one-click link:
      `https://github.com/AxelS27/alam-lain/compare/main...<branch>?expand=1`
