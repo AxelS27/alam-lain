@@ -5,7 +5,7 @@
   "author": "@username-github",
   "storage": "gdrive",
   "drivePath": "entities/bayangan_sela/",
-  "driveUrl": "",
+  "driveUrl": "https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y",
   "scaleStandard": "1_stud_eq_0.28m",
   "heightMeters": 1.96,
   "heightStuds": 7.0,
@@ -31,5 +31,5 @@
     "Stun"
   ],
   "moderationChecked": true,
-  "notes": "Heavy binaries stored in Google Drive (Desa_Jagad_Liya_1996/entities/bayangan_sela/). GitHub holds manifest.json and previews/ for PR review."
+  "notes": "Heavy binaries stored in Google Drive (Alam Lain/entities/bayangan_sela/). GitHub holds manifest.json and previews/ for PR review."
 }

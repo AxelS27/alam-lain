@@ -15,7 +15,7 @@
 - **Source of Truth Split (3-Tier Hybrid Architecture):**
   - **Live Luau scripts, UI ScreenGuis, Remotes, Templates, and Maps** live inside Roblox Studio. Always inspect live instances via Roblox Studio MCP (`search_game_tree`, `script_read`, `script_grep`, `inspect_instance`).
   - **GitHub (`AxelS27/alam-lain`)** holds the shared Agent Harness (`AGENTS.md` + `context/` + `.agents/`), canon specs ([docs/](docs/story-master.md)), procedural Blender recipes (`scripts/blender/`), asset registries ([build/asset-ids.json](build/asset-ids.json), [build/drive-catalog.json](build/drive-catalog.json)), storage contract ([docs/drive-storage.json](docs/drive-storage.json)), and lightweight entity PR review files (`assets/entities/<id>/manifest.json` + `previews/*.png`).
-  - **Google Drive (5 TB — `Desa_Jagad_Liya_1996/`)** holds ALL heavy binary assets (`.blend` masters, `.glb`/`.fbx` houses/interiors/props/entities, baked PBR textures, audio, renders). Always discover binaries via [build/drive-catalog.json](build/drive-catalog.json) or `python scripts/drive_sync.py find <query>`, and sync via `scripts/drive_sync.py` (auto-detects Google Drive for Desktop mount or `JAGAD_LIYA_DRIVE_ROOT` in `.env`).
+  - **Google Drive (5 TB - `Alam Lain/`, [folder link](https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y))** holds ALL heavy binary assets (`.blend` masters, `.glb`/`.fbx` houses/interiors/props/entities, baked PBR textures, audio, renders). Always discover binaries via [build/drive-catalog.json](build/drive-catalog.json) or `python scripts/drive_sync.py find <query>`, and sync via `scripts/drive_sync.py` (auto-detects Google Drive for Desktop mount or `JAGAD_LIYA_DRIVE_ROOT` in `.env`).
 
 ## 3. Core Runtime Architecture
 

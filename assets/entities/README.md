@@ -3,7 +3,7 @@
 This folder is the dedicated workspace for the **3D Ghost / Entity Artist** (and the `blender-3d-specialist` AI agent) to submit *Desa Jagad Liya* (1996) entity models for review, upload to **Roblox Group `927479567`**, and integration into Roblox Studio (`ReplicatedStorage.HorrorTemplates`).
 
 **Hybrid Storage Rule (Google Drive 5 TB + GitHub):**
-- **Heavy binaries** (`.fbx`, `.glb`, `.gltf`, `.blend`, animations, PBR `textures/`, `source/`) go to Google Drive **`Desa_Jagad_Liya_1996/entities/<entity_id>/`** via `python scripts/drive_sync.py push-entity <entity_id>` so GitHub's free 1 GB LFS quota stays protected.
+- **Heavy binaries** (`.fbx`, `.glb`, `.gltf`, `.blend`, animations, PBR `textures/`, `source/`) go to Google Drive **[`Alam Lain/entities/<entity_id>/`](https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y)** via `python scripts/drive_sync.py push-entity <entity_id>` so GitHub's free 1 GB LFS quota stays protected.
 - **GitHub PR review files** stay lightweight inside `assets/entities/<entity_id>/`: **`manifest.json`** (`"storage": "gdrive"`, `"drivePath": "entities/<entity_id>/"`) and **`previews/`** (`front.png`, `side.png`, `back.png`).
 - *(Backwards compatibility: the 6 already-merged entities committed before Drive migration continue to pass validation under `"storage": "git-lfs"` until mirrored to Drive.)*
 

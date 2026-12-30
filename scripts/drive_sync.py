@@ -3,7 +3,7 @@
 Hybrid Google Drive (5TB) + GitHub Sync Utility - Desa Jagad Liya (1996)
 =========================================================================
 Connects the lightweight GitHub repository (`AxelS27/alam-lain`) with the
-shared Google Drive folder (`Desa_Jagad_Liya_1996/`) mounted locally via
+shared Google Drive folder (`Alam Lain/`) mounted locally via
 Google Drive for Desktop.
 
 Features:
@@ -87,7 +87,7 @@ def load_spec() -> dict[str, Any]:
 
 
 def detect_drive_root(spec: dict[str, Any], cli_root: str | None = None) -> Path | None:
-    folder_name = spec.get("driveRootFolderName", "Desa_Jagad_Liya_1996")
+    folder_name = spec.get("driveRootFolderName", "Alam Lain")
     env_var = spec.get("envVar", "JAGAD_LIYA_DRIVE_ROOT")
     dotenv = load_dotenv()
 
@@ -150,7 +150,7 @@ def detect_drive_root(spec: dict[str, Any], cli_root: str | None = None) -> Path
 
 
 def find_creatable_drive_parent(spec: dict[str, Any]) -> Path | None:
-    folder_name = spec.get("driveRootFolderName", "Desa_Jagad_Liya_1996")
+    folder_name = spec.get("driveRootFolderName", "Alam Lain")
     my_drive_names = ("My Drive", "Drive Saya")
     if os.name == "nt":
         for letter in string.ascii_uppercase:
@@ -290,7 +290,7 @@ def build_catalog(
     return {
         "schemaVersion": 1,
         "project": spec.get("project", "Desa Jagad Liya (1996)"),
-        "driveRootFolderName": spec.get("driveRootFolderName", "Desa_Jagad_Liya_1996"),
+        "driveRootFolderName": spec.get("driveRootFolderName", "Alam Lain"),
         "sourceMode": source_mode,
         "generatedUtc": datetime.now(tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "totalFiles": len(entries),
@@ -320,7 +320,7 @@ def require_drive_root(spec: dict[str, Any], cli_root: str | None) -> Path:
     drive_root = detect_drive_root(spec, cli_root)
     if drive_root is not None:
         return drive_root
-    folder_name = spec.get("driveRootFolderName", "Desa_Jagad_Liya_1996")
+    folder_name = spec.get("driveRootFolderName", "Alam Lain")
     env_var = spec.get("envVar", "JAGAD_LIYA_DRIVE_ROOT")
     print(
         f"[drive_sync] Google Drive folder '{folder_name}' not detected on this machine.\n"
@@ -585,7 +585,7 @@ def cmd_find(spec: dict[str, Any], args: argparse.Namespace) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Hybrid Google Drive (5TB) + GitHub Sync for Desa Jagad Liya (1996)")
-    parser.add_argument("--drive-root", help="Explicit path to mounted Desa_Jagad_Liya_1996 Drive folder")
+    parser.add_argument("--drive-root", help="Explicit path to mounted Alam Lain Drive folder")
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("status", help="Show Drive mount status and catalog summary")

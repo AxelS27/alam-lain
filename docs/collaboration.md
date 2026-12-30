@@ -9,7 +9,7 @@ Technical guide for collaborating on [`https://github.com/AxelS27/alam-lain`](ht
 | Anchor | Value |
 | :--- | :--- |
 | **GitHub Repository** | [`https://github.com/AxelS27/alam-lain`](https://github.com/AxelS27/alam-lain) |
-| **Google Drive Root Folder** | `Desa_Jagad_Liya_1996/` *(5 TB Drive, shared by `@AxelS27`, spec in [`docs/drive-storage.json`](drive-storage.json))* |
+| **Google Drive Root Folder** | **[`Alam Lain/`](https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y)** *(5 TB Drive, folder ID `1ERunKL9YOheoQD6qbvQIS8RMREo4B03y`, spec in [`docs/drive-storage.json`](drive-storage.json))* |
 | **Roblox Place Name** | `testing-gemini` *(legacy working codename in older containers: `Desa Wening`)* |
 | **Place ID** | `113292621701485` |
 | **Universe ID** | `10781048567` |
@@ -31,7 +31,7 @@ flowchart LR
         ReviewFiles["assets/entities/<id>/ (manifest.json + previews/)"]
     end
 
-    subgraph GDrive["Google Drive 5TB: Desa_Jagad_Liya_1996/"]
+    subgraph GDrive["Google Drive 5TB: Alam Lain/"]
         DEntities["entities/ (.fbx, .glb, .blend, textures, source)"]
         DEnv["environments/ (blend/, meshes/, textures/, previews/)"]
         DAudio["audio/ (voice atlases, SFX backups)"]
@@ -69,14 +69,14 @@ flowchart LR
 | **GitHub (`AGENTS.md`, `context/`, `.agents/`)** | Tracked (Git) | Shared AI Agent Harness: rules, skills, custom agents, `DESIGN_SYSTEM.md`, `dialogue-ledger.md` |
 | **GitHub (`docs/`, `scripts/`, `build/*.json`)** | Tracked (Git) | Story bible, exploration blueprint, art/budget specs, `drive-storage.json`, `drive-catalog.json`, `asset-ids.json`, `sfx-catalog.json`, procedural `bpy` recipes, sync tools |
 | **GitHub (`assets/entities/<id>/`)** | Tracked (Git/LFS) | **New PRs:** lightweight `manifest.json` (`"storage": "gdrive"`, `"drivePath"`) + `previews/front|side|back.png` for instant visual PR review *(existing 6 merged entities remain backwards compatible)* |
-| **Google Drive (`Desa_Jagad_Liya_1996/`)** | 5 TB Cloud | **All heavy binaries:** `entities/` (`.fbx`, `.glb`, `.blend`, textures, animations, `source/`), `environments/` (`blend/`, `meshes/`, `textures/`, `previews/`, `renders/`), and `audio/` |
+| **Google Drive (`Alam Lain/`)** | 5 TB Cloud | **All heavy binaries:** `entities/` (`.fbx`, `.glb`, `.blend`, textures, animations, `source/`), `environments/` (`blend/`, `meshes/`, `textures/`, `previews/`, `renders/`), and `audio/` |
 | **Roblox Studio (`113292621701485`)** | Cloud Place | Live Luau scripts, ScreenGuis, Remotes, Templates, and Maps |
 | **`.env` & `*.blend1..3`** | Local Only | Secrets and Blender autosaves (never committed or uploaded) |
 
-### Google Drive Folder Layout (`Desa_Jagad_Liya_1996/`)
+### Google Drive Folder Layout (`Alam Lain/`)
 
 ```text
-Desa_Jagad_Liya_1996/
+Alam Lain/
 ├── entities/            # All ghost/entity deliverables per <entity_id>/
 ├── environments/
 │   ├── blend/           # 31+ master .blend files (houses, interiors, props)
@@ -95,8 +95,8 @@ Desa_Jagad_Liya_1996/
 
 ### Step A: Install Google Drive for Desktop
 1. Download and install **Google Drive for Desktop** on Windows/macOS and sign in.
-2. **Owner (`@AxelS27`):** Create `Desa_Jagad_Liya_1996` in `My Drive` and share it with collaborators as **Editor**.
-3. **Collaborator (3D Artist):** Open **Shared with me** in Google Drive Web, right-click `Desa_Jagad_Liya_1996` -> **Organize -> Add shortcut -> My Drive** so it mounts cleanly on your computer.
+2. **Owner (`@AxelS27`):** Share the [`Alam Lain`](https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y) folder with collaborators as **Editor**.
+3. **Collaborator (3D Artist):** Open **Shared with me** in Google Drive Web (or open the link above), right-click `Alam Lain` -> **Organize -> Add shortcut -> My Drive** so it mounts cleanly on your computer.
 4. Run `python scripts/drive_sync.py status` to confirm it auto-detected the mount path! *(If your Drive lives in a custom path, set `JAGAD_LIYA_DRIVE_ROOT=<full-path>` inside local `.env`.)*
 
 ### Step B: Clone Repo & Enable Blender MCP
@@ -126,7 +126,7 @@ Desa_Jagad_Liya_1996/
 | Command | Who Uses It | What It Does |
 | :--- | :---: | :--- |
 | `python scripts/drive_sync.py status` | Everyone | Checks Google Drive mount status and prints catalog counts/sizes |
-| `python scripts/drive_sync.py init-dirs` | Lead | Creates the canonical `Desa_Jagad_Liya_1996/` folder tree in Drive |
+| `python scripts/drive_sync.py init-dirs` | Lead | Creates the canonical `Alam Lain/` folder tree in Drive |
 | `python scripts/drive_sync.py push-build` | Lead | Incrementally backs up `build/` (`.blend`, `meshes`, `textures`, `audio`, `previews`, `renders`) to Drive & updates `build/drive-catalog.json` |
 | `python scripts/drive_sync.py push-all-entities` | Lead | Mirrors all existing `assets/entities/` folders into Drive and updates manifests/catalog |
 | `python scripts/drive_sync.py push-entity <id>` | 3D Artist | Uploads one entity's heavy files to Drive and stamps `"storage": "gdrive"` + `"drivePath"` in `manifest.json` |

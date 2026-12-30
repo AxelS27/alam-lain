@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "project": "Desa Jagad Liya (1996)",
-  "driveRootFolderName": "Desa_Jagad_Liya_1996",
+  "driveRootFolderName": "Alam Lain",
+  "driveFolderId": "1ERunKL9YOheoQD6qbvQIS8RMREo4B03y",
   "owner": "@AxelS27",
   "storageCapacityHint": "5TB Google Drive",
   "envVar": "JAGAD_LIYA_DRIVE_ROOT",
   "folderUrlEnvVar": "JAGAD_LIYA_DRIVE_FOLDER_URL",
-  "sharedFolderUrl": "",
+  "sharedFolderUrl": "https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y",
   "catalogPath": "build/drive-catalog.json",
   "driveCatalogMirror": "_catalog/drive-catalog.json",
   "folders": {

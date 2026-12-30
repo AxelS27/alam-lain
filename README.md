@@ -144,7 +144,7 @@ Hidden behind the eastern cliffs lies *Goa Sela*, a pitch-black 90-cell undergro
 The **`alam-lain`** repository is the shared workspace for the *Desa Jagad Liya* (1996) development team:
 
 - **Story & World Design** - Houses the canonical story bible, exploration blueprint, visual references, and milestone tracker.
-- **3D Asset Handoff (Hybrid GitHub + Google Drive 5 TB)** - Heavy `.fbx`, `.glb`, `.blend`, PBR textures, and audio live on Google Drive (`Desa_Jagad_Liya_1996/`) indexed in [`build/drive-catalog.json`](build/drive-catalog.json), while GitHub keeps lightweight `manifest.json` files and preview renders for fast Pull Request review.
+- **3D Asset Handoff (Hybrid GitHub + Google Drive 5 TB)** - Heavy `.fbx`, `.glb`, `.blend`, PBR textures, and audio live on Google Drive (`Alam Lain/`, [Google Drive folder](https://drive.google.com/drive/folders/1ERunKL9YOheoQD6qbvQIS8RMREo4B03y)) indexed in [`build/drive-catalog.json`](build/drive-catalog.json), while GitHub keeps lightweight `manifest.json` files and preview renders for fast Pull Request review.
 - **Shared AI Assistant Context** - Keeps project rules, visual standards, Drive catalog discovery, and automatic Git sync skills in one place so every collaborator's AI assistant stays aligned without manual Git hassle.
 
 ---

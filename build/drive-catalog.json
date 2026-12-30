@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "project": "Desa Jagad Liya (1996)",
-  "driveRootFolderName": "Desa_Jagad_Liya_1996",
+  "driveRootFolderName": "Alam Lain",
   "sourceMode": "local-snapshot",
-  "generatedUtc": "2026-12-30T01:16:45Z",
+  "generatedUtc": "2026-12-30T01:17:59Z",
   "totalFiles": 2546,
-  "totalBytes": 2184204384,
+  "totalBytes": 2184204449,
   "totalHuman": "2.0 GB",
   "byCategory": {
     "audio": {
@@ -15,7 +15,7 @@
     },
     "entities": {
       "files": 51,
-      "sizeBytes": 146744560,
+      "sizeBytes": 146744625,
       "sizeHuman": "139.9 MB"
     },
     "env_blend": {
@@ -4918,9 +4918,9 @@
     {
       "category": "entities",
       "drivePath": "entities/README.md",
-      "sizeBytes": 7532,
+      "sizeBytes": 7597,
       "ext": ".md",
-      "modifiedUtc": "2026-12-30T01:16:32Z"
+      "modifiedUtc": "2026-12-30T01:17:48Z"
     },
     {
       "category": "entities",

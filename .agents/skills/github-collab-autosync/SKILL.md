@@ -21,7 +21,7 @@ This skill makes Git, Google Drive (5 TB) asset handoff, branching, and Pull Req
 
 1. **Never lose local work:** NEVER run `git reset --hard`, `git checkout -- .`, `git clean -fd`, or `git push --force`.
 2. **Never push collaborator work directly to `main`:** Only `@AxelS27` (Lead) is allowed to merge into `main` after reviewing the PR. Every new task/entity MUST live on its own dedicated branch (`entity/<entity-kebab>`).
-3. **Prefer Google Drive (5 TB) for heavy binaries:** When Google Drive is mounted locally, route all `.fbx`, `.glb`, `.gltf`, `.blend`, PBR textures, and `source/` folders to `Desa_Jagad_Liya_1996/entities/<entity_id>/` via `scripts/drive_sync.py push-entity <entity_id>`. Keep GitHub PRs lightweight (`manifest.json` + `previews/*.png` + optional `scripts/blender/entities/*.py`) so GitHub's free 1 GB LFS quota never fills up.
+3. **Prefer Google Drive (5 TB) for heavy binaries:** When Google Drive is mounted locally, route all `.fbx`, `.glb`, `.gltf`, `.blend`, PBR textures, and `source/` folders to `Alam Lain/entities/<entity_id>/` via `scripts/drive_sync.py push-entity <entity_id>`. Keep GitHub PRs lightweight (`manifest.json` + `previews/*.png` + optional `scripts/blender/entities/*.py`) so GitHub's free 1 GB LFS quota never fills up.
 4. **Never stage secrets or local build caches:** Verify `.env`, `*.blend1..3`, and `build/textures|meshes|audio|previews|renders|blend` are never staged.
 5. **Zero-jargon reporting:** Keep status notes brief and plain (for example, *"Synced 2 latest updates from GitHub"* or *"Uploaded `bayangan_sela` to Google Drive and opened PR for review"*).
 
@@ -99,7 +99,7 @@ As soon as a 3D ghost/entity task under `assets/entities/<entity_id>/` is comple
        ```powershell
        python scripts/drive_sync.py push-entity <entity_id>
        ```
-       This copies `.fbx`, `.glb`, `.blend`, `textures/`, `source/`, and `previews/` into `Desa_Jagad_Liya_1996/entities/<entity_id>/`, stamps `"storage": "gdrive"` and `"drivePath": "entities/<entity_id>/"` in `manifest.json`, and updates `build/drive-catalog.json`.
+       This copies `.fbx`, `.glb`, `.blend`, `textures/`, `source/`, and `previews/` into `Alam Lain/entities/<entity_id>/`, stamps `"storage": "gdrive"` and `"drivePath": "entities/<entity_id>/"` in `manifest.json`, and updates `build/drive-catalog.json`.
        Then stage **ONLY lightweight review files** in Git (keep heavy binaries OUT of Git LFS):
        ```powershell
        git add assets/entities/<entity_id>/manifest.json assets/entities/<entity_id>/previews
@@ -121,7 +121,7 @@ As soon as a 3D ghost/entity task under `assets/entities/<entity_id>/` is comple
      - Check `gh pr view --json url`. If already open, the push updated it automatically.
      - Otherwise run:
        ```powershell
-       gh pr create --base main --head $branch --reviewer AxelS27 --title "feat(entity): <DisplayName>" --body "Manifest and preview renders for `<entity_id>` ready for @AxelS27 review. Heavy binaries uploaded to Google Drive `Desa_Jagad_Liya_1996/entities/<entity_id>/` (or Git LFS if fallback)."
+       gh pr create --base main --head $branch --reviewer AxelS27 --title "feat(entity): <DisplayName>" --body "Manifest and preview renders for `<entity_id>` ready for @AxelS27 review. Heavy binaries uploaded to Google Drive `Alam Lain/entities/<entity_id>/` (or Git LFS if fallback)."
        ```
    - If `gh` is not installed or not logged in, give the user a single one-click link:
      `https://github.com/AxelS27/alam-lain/compare/main...<branch>?expand=1`
