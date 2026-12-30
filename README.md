@@ -144,8 +144,8 @@ Hidden behind the eastern cliffs lies *Goa Sela*, a pitch-black 90-cell undergro
 The **`alam-lain`** repository is the shared workspace for the *Desa Jagad Liya* (1996) development team:
 
 - **Story & World Design** - Houses the canonical story bible, exploration blueprint, visual references, and milestone tracker.
-- **3D Ghost & Entity Asset Handoff** - Provides a dedicated drop-off workspace (`assets/entities/`) for Blender `.fbx` and `.glb` ghost models, PBR textures, and preview renders before Roblox Studio integration.
-- **Shared AI Assistant Context** - Keeps project rules, visual standards, and automatic Git sync skills in one place so every collaborator's AI assistant stays aligned without manual Git hassle.
+- **3D Asset Handoff (Hybrid GitHub + Google Drive 5 TB)** - Heavy `.fbx`, `.glb`, `.blend`, PBR textures, and audio live on Google Drive (`Desa_Jagad_Liya_1996/`) indexed in [`build/drive-catalog.json`](build/drive-catalog.json), while GitHub keeps lightweight `manifest.json` files and preview renders for fast Pull Request review.
+- **Shared AI Assistant Context** - Keeps project rules, visual standards, Drive catalog discovery, and automatic Git sync skills in one place so every collaborator's AI assistant stays aligned without manual Git hassle.
 
 ---
 
@@ -153,8 +153,9 @@ The **`alam-lain`** repository is the shared workspace for the *Desa Jagad Liya*
 
 Want to see how the team collaborates, submit Blender ghost models, read the story canon, or dive into the technical specs?
 
-- **[Collaboration & Workflow Guide](docs/collaboration.md)** - Repository architecture, AI Agent Harness sync, Blender MCP setup, and branching/PR workflow
-- **[3D Ghost & Entity Handoff Guide](assets/entities/README.md)** - `.fbx`/`.glb` folder layout, scale & triangle budgets, Roblox moderation rules, and the 7 canonical entities
+- **[Collaboration & Workflow Guide](docs/collaboration.md)** - 3-tier hybrid architecture (GitHub + Google Drive 5 TB + Roblox Studio), AI Agent Harness sync, Blender MCP setup, and branching/PR workflow
+- **[Google Drive Storage Spec](docs/drive-storage.json)** - Canonical folder layout and sync contract for all `.blend`, `.glb`, `.fbx`, texture, and audio binaries
+- **[3D Ghost & Entity Handoff Guide](assets/entities/README.md)** - Hybrid Drive + PR handoff, `.fbx`/`.glb` specs, scale & triangle budgets, Roblox moderation rules, and canonical entities
 - **[Story Master (v2.9)](docs/story-master.md)** - 4-book anthology lore, character profiles, 1951-1996 timeline, and full beat sheet
 - **[Exploration & Horror Design](docs/exploration-design.md)** - 34-building matrix, 1996 environmental puzzles, NPC escorts, and `HorrorDirector`
 - **[Art Style & Palette Spec](docs/art-style-spec.md)** - 1996 color palette, matte PBR rules, and time-of-day lighting presets

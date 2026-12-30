@@ -23,6 +23,7 @@ Always check before modeling or exporting:
 - `docs/art-style-spec.md`
 - `docs/budgets.md`
 - `build/asset-ids.json`
+- `docs/drive-storage.json` & `build/drive-catalog.json` (run `python scripts/drive_sync.py find <query>` to locate existing houses, interiors, props, `.blend` masters, `.glb`/`.fbx` meshes, textures, and entities stored on the shared 5 TB Google Drive; pull reference files locally with `python scripts/drive_sync.py pull-build --category blend` or `pull-entity <entity_id>`)
 
 Read the matching skill(s) for the asset type:
 - **Modular kits / enterable buildings:** `.agents/skills/blender-modular-kit-recipe/SKILL.md`, `.agents/skills/roblox-enterable-building/SKILL.md`

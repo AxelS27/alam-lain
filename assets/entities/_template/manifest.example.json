@@ -1,33 +1,35 @@
 {
-  "entityId": "penari_merah",
-  "displayName": "Penari Merah (Penari Sandekala)",
-  "actAppearance": "Act 2A — Chase (L02 -> B12)",
+  "entityId": "bayangan_sela",
+  "displayName": "Bayangan Sela",
+  "actAppearance": "Act 3 - Map3_GoaSela Sector 3 Patrol",
   "author": "@username-github",
+  "storage": "gdrive",
+  "drivePath": "entities/bayangan_sela/",
+  "driveUrl": "",
   "scaleStandard": "1_stud_eq_0.28m",
-  "heightMeters": 1.68,
-  "heightStuds": 6.0,
+  "heightMeters": 1.96,
+  "heightStuds": 7.0,
   "rigType": "CustomSkinnedBones",
   "exports": {
-    "highMesh": "penari_merah_high.fbx",
-    "lowMesh": "penari_merah_low.fbx"
+    "highMesh": "bayangan_sela_high.fbx",
+    "lowMesh": "bayangan_sela_low.fbx"
   },
   "polycount": {
     "highTris": 5400,
     "lowTris": 1850
   },
   "textures": {
-    "colorMap": "textures/penari_merah_color.png",
-    "roughnessMap": "textures/penari_merah_roughness.png",
-    "normalMap": "textures/penari_merah_normal.png",
+    "colorMap": "textures/bayangan_sela_color.png",
+    "roughnessMap": "textures/bayangan_sela_roughness.png",
+    "normalMap": "textures/bayangan_sela_normal.png",
     "resolution": "1024x1024"
   },
   "animations": [
     "Idle",
-    "Walk",
+    "Patrol",
     "Chase",
-    "Stun",
-    "Grab"
+    "Stun"
   ],
   "moderationChecked": true,
-  "notes": "Palette maroon/terracotta tua (#6B4435 / #4A2520) matte tanpa merah darah terang agar aman moderasi Roblox."
+  "notes": "Heavy binaries stored in Google Drive (Desa_Jagad_Liya_1996/entities/bayangan_sela/). GitHub holds manifest.json and previews/ for PR review."
 }

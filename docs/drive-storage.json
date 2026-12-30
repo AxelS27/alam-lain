@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "project": "Desa Jagad Liya (1996)",
+  "driveRootFolderName": "Desa_Jagad_Liya_1996",
+  "owner": "@AxelS27",
+  "storageCapacityHint": "5TB Google Drive",
+  "envVar": "JAGAD_LIYA_DRIVE_ROOT",
+  "folderUrlEnvVar": "JAGAD_LIYA_DRIVE_FOLDER_URL",
+  "sharedFolderUrl": "",
+  "catalogPath": "build/drive-catalog.json",
+  "driveCatalogMirror": "_catalog/drive-catalog.json",
+  "folders": {
+    "entities": {
+      "drivePath": "entities/",
+      "localPath": "assets/entities/",
+      "description": "All 3D ghost/entity deliverables (.fbx, .glb, .blend, animations/, textures/, source/, previews/, manifest.json)"
+    },
+    "env_blend": {
+      "drivePath": "environments/blend/",
+      "localPath": "build/",
+      "glob": "*.blend",
+      "description": "Master Blender files for village houses, interiors, landmarks, and props (no .blend1-.blend3 backups)"
+    },
+    "env_meshes": {
+      "drivePath": "environments/meshes/",
+      "localPath": "build/meshes/",
+      "description": "Exported .glb and .fbx meshes for buildings, interiors, modular kits, and props"
+    },
+    "env_textures": {
+      "drivePath": "environments/textures/",
+      "localPath": "build/textures/",
+      "description": "Baked PBR maps (color, roughness, normal) and MaterialVariant textures"
+    },
+    "env_previews": {
+      "drivePath": "environments/previews/",
+      "localPath": "build/previews/",
+      "description": "Blender preview renders for buildings, interiors, and props"
+    },
+    "env_renders": {
+      "drivePath": "environments/renders/",
+      "localPath": "build/renders/",
+      "description": "Hero and verification renders"
+    },
+    "env_blend_sub": {
+      "drivePath": "environments/blend_extra/",
+      "localPath": "build/blend/",
+      "description": "Additional Blender project files inside build/blend/"
+    },
+    "audio": {
+      "drivePath": "audio/",
+      "localPath": "build/audio/",
+      "description": "Voice atlases, ambient tracks, and SFX backups"
+    }
+  },
+  "githubTrackedPerEntity": [
+    "manifest.json",
+    "previews/front.png",
+    "previews/side.png",
+    "previews/back.png"
+  ],
+  "notes": "Heavy binaries live on Google Drive (5TB) to avoid GitHub's 100 MB file limit and 1 GB free LFS quota. GitHub keeps lightweight scripts, canon docs, agent harness, build/*.json registries, manifest.json, and preview renders for PR review."
+}

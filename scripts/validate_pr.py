@@ -40,6 +40,7 @@ FORBIDDEN_PATTERNS = [
 DASH_CHECK_FILES = [
     "README.md",
     "docs/collaboration.md",
+    "docs/drive-storage.json",
     "assets/entities/README.md",
     ".github/PULL_REQUEST_TEMPLATE.md",
     ".github/CODEOWNERS",
@@ -94,6 +95,9 @@ def check_json_files(errors: list[str]) -> int:
     build_dir = ROOT / "build"
     if build_dir.exists():
         candidates.extend(sorted(build_dir.glob("*.json")))
+    storage_spec = ROOT / "docs" / "drive-storage.json"
+    if storage_spec.exists():
+        candidates.append(storage_spec)
     if ENTITIES_DIR.exists():
         candidates.extend(sorted(ENTITIES_DIR.rglob("*.json")))
 
@@ -172,23 +176,43 @@ def check_entity_deliverables(
                 f"`{rel_dir}/manifest.json`: `polycount.lowTris` ({low_tris}) must be between 1 and 2500."
             )
 
-        # 3. Check exported 3D model files (.fbx or .glb)
+        # 3. Check storage mode and exported 3D model files (.fbx or .glb)
+        storage = str(manifest.get("storage", "git-lfs")).strip().lower()
         exports = manifest.get("exports", {})
         high_mesh = exports.get("highMesh")
-        if not high_mesh or not (child / high_mesh).is_file():
+        low_mesh = exports.get("lowMesh")
+        drive_path = str(manifest.get("drivePath", "")).strip()
+
+        if storage not in ("gdrive", "git-lfs"):
             errors.append(
-                f"`{rel_dir}`: `exports.highMesh` (`{high_mesh}`) does not exist in folder."
+                f"`{rel_dir}/manifest.json`: `storage` (`{storage}`) must be `\"gdrive\"` or `\"git-lfs\"`."
             )
+
+        if not high_mesh:
+            errors.append(f"`{rel_dir}/manifest.json`: missing `exports.highMesh`.")
         elif Path(high_mesh).suffix.lower() not in (".fbx", ".glb", ".gltf"):
             errors.append(
                 f"`{rel_dir}`: `exports.highMesh` (`{high_mesh}`) must be `.fbx` or `.glb`."
             )
 
-        low_mesh = exports.get("lowMesh")
-        if low_mesh and not (child / low_mesh).is_file():
-            errors.append(
-                f"`{rel_dir}`: `exports.lowMesh` (`{low_mesh}`) listed in manifest but file not found."
-            )
+        if storage == "gdrive":
+            # Hybrid mode: heavy binaries live in Google Drive; GitHub keeps manifest + previews
+            if not drive_path or not drive_path.startswith("entities/"):
+                errors.append(
+                    f"`{rel_dir}/manifest.json`: `storage: \"gdrive\"` requires `drivePath` starting with `\"entities/\"` (e.g. `\"entities/{entity_id}/\"`)."
+                )
+            storage_label = f"`gdrive` (`{drive_path}`)"
+        else:
+            # Legacy Git LFS mode: model files must be present inside the repo folder
+            if high_mesh and not (child / high_mesh).is_file():
+                errors.append(
+                    f"`{rel_dir}`: `exports.highMesh` (`{high_mesh}`) does not exist in folder."
+                )
+            if low_mesh and not (child / low_mesh).is_file():
+                errors.append(
+                    f"`{rel_dir}`: `exports.lowMesh` (`{low_mesh}`) listed in manifest but file not found."
+                )
+            storage_label = "`git-lfs`"
 
         # 4. Check required preview renders for visual PR review
         for preview_name in ("front.png", "side.png", "back.png"):
@@ -200,7 +224,7 @@ def check_entity_deliverables(
 
         summary_rows.append(
             f"| `{entity_id}` | {manifest.get('displayName', '-')} | `{manifest.get('rigType', '-')}` | "
-            f"{high_tris} / {low_tris or '-'} | `{high_mesh}` |"
+            f"{high_tris} / {low_tris or '-'} | `{high_mesh}` | {storage_label} |"
         )
 
     return validated_count
@@ -208,11 +232,13 @@ def check_entity_deliverables(
 
 def check_branch_scope(changed_files: list[str], errors: list[str]) -> None:
     head_ref = os.environ.get("GITHUB_HEAD_REF", "").strip()
-    if head_ref.startswith("entity/") and "build/asset-ids.json" in changed_files:
-        errors.append(
-            "Branch `entity/*` must not modify `build/asset-ids.json`. "
-            "Lead (@AxelS27) updates `build/asset-ids.json` after uploading to Roblox Group 927479567."
-        )
+    if head_ref.startswith("entity/"):
+        for protected_json in ("build/asset-ids.json", "build/drive-catalog.json"):
+            if protected_json in changed_files:
+                errors.append(
+                    f"Branch `entity/*` must not modify `{protected_json}`. "
+                    "Lead (@AxelS27) updates shared registries on `main` after merging and uploading to Roblox Group 927479567."
+                )
 
 
 def check_no_em_dashes(errors: list[str]) -> None:
@@ -246,8 +272,8 @@ def write_step_summary(
             [
                 "### Submitted 3D Entities",
                 "",
-                "| Entity ID | Display Name | Rig Type | High / Low Tris | Primary Mesh |",
-                "| :--- | :--- | :--- | :---: | :--- |",
+                "| Entity ID | Display Name | Rig Type | High / Low Tris | Primary Mesh | Storage |",
+                "| :--- | :--- | :--- | :---: | :--- | :--- |",
                 *summary_rows,
                 "",
             ]

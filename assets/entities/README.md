@@ -2,7 +2,10 @@
 
 This folder is the dedicated workspace for the **3D Ghost / Entity Artist** (and the `blender-3d-specialist` AI agent) to submit *Desa Jagad Liya* (1996) entity models for review, upload to **Roblox Group `927479567`**, and integration into Roblox Studio (`ReplicatedStorage.HorrorTemplates`).
 
-All binary files under `assets/` (`.fbx`, `.glb`, `.gltf`, `.blend`, `.png`, `.jpg`) are tracked automatically via **Git LFS** (see [`.gitattributes`](../../.gitattributes)).
+**Hybrid Storage Rule (Google Drive 5 TB + GitHub):**
+- **Heavy binaries** (`.fbx`, `.glb`, `.gltf`, `.blend`, animations, PBR `textures/`, `source/`) go to Google Drive **`Desa_Jagad_Liya_1996/entities/<entity_id>/`** via `python scripts/drive_sync.py push-entity <entity_id>` so GitHub's free 1 GB LFS quota stays protected.
+- **GitHub PR review files** stay lightweight inside `assets/entities/<entity_id>/`: **`manifest.json`** (`"storage": "gdrive"`, `"drivePath": "entities/<entity_id>/"`) and **`previews/`** (`front.png`, `side.png`, `back.png`).
+- *(Backwards compatibility: the 6 already-merged entities committed before Drive migration continue to pass validation under `"storage": "git-lfs"` until mirrored to Drive.)*
 
 ---
 
@@ -74,17 +77,21 @@ Aligned with [`docs/art-style-spec.md`](../../docs/art-style-spec.md) and [`docs
 
 ---
 
-## 4. Submitting Your Model (PR Workflow)
+## 4. Submitting Your Model (Hybrid Drive + PR Workflow)
 
-If you are using the **`blender-3d-specialist`** AI agent, [`github-collab-autosync`](../../.agents/skills/github-collab-autosync/SKILL.md) handles all Git commands automatically. Manual steps if needed:
+If you are using the **`blender-3d-specialist`** AI agent, [`github-collab-autosync`](../../.agents/skills/github-collab-autosync/SKILL.md) runs all Drive upload, Git branch, push, and PR steps automatically. Manual steps if needed:
 
 1. `git pull origin main`
-2. Create a branch: `git checkout -b entity/<entity-name>` (for example, `entity/penari-merah`)
+2. Create a branch: `git checkout -b entity/<entity-name>` (for example, `entity/bayangan-sela`)
 3. Save your files inside `assets/entities/<entity_id>/` including `manifest.json` and `previews/front.png`, `side.png`, `back.png`.
-4. Commit and push:
+4. Upload heavy binaries to Google Drive (auto-tags `"storage": "gdrive"` and `"drivePath"` in `manifest.json`):
    ```powershell
-   git add assets/entities/<entity_id>
-   git commit -m "feat(entity): add <entity_id> high/low models and previews"
+   python scripts/drive_sync.py push-entity <entity_id>
+   ```
+5. Commit and push **only the lightweight review files** to GitHub:
+   ```powershell
+   git add assets/entities/<entity_id>/manifest.json assets/entities/<entity_id>/previews
+   git commit -m "feat(entity): add <entity_id> manifest and previews (binaries on Drive)"
    git push -u origin entity/<entity-name>
    ```
-5. Open a Pull Request into `main`. **You do not need to upload to Roblox or edit `build/asset-ids.json`.** After review and merge, the Lead uploads the asset to Group `927479567` and records the Asset ID.
+6. Open a Pull Request into `main` for `@AxelS27` review. **Do not edit `build/asset-ids.json` or `build/drive-catalog.json` on `entity/*` branches.** After merge, the Lead pulls the binaries from Drive, uploads to Group `927479567`, and updates both registries.

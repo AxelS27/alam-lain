@@ -12,9 +12,10 @@
 
 - **Roblox Studio Place:** `testing-gemini` (`placeId: 113292621701485`, `universeId: 10781048567`, `CreatorType: Group`, `GroupId: 927479567`, uploader personal `UserId: 962902784`).
 - **Group Asset Upload Policy:** Because the place is Group-owned (`927479567`), upload all new Audio (>6s) / Model / Image assets directly to Group `927479567` using `python scripts/upload_roblox_group_asset.py upload ...` (powered by `ROBLOX_OPEN_CLOUD_API_KEY` in local `.env`) so the experience has automatic access without manual Creator Hub Universe ID grants.
-- **Source of Truth Split:**
+- **Source of Truth Split (3-Tier Hybrid Architecture):**
   - **Live Luau scripts, UI ScreenGuis, Remotes, Templates, and Maps** live inside Roblox Studio. Always inspect live instances via Roblox Studio MCP (`search_game_tree`, `script_read`, `script_grep`, `inspect_instance`).
-  - **Local Git Workspace (`alam-lain`)** holds design/story specs ([docs/](docs/story-master.md)), Blender procedural kit recipes (`scripts/blender/`), collaborative Blender ghost/entity handoff models ([assets/entities/](assets/entities/README.md)), the approved Roblox asset registry ([build/asset-ids.json](build/asset-ids.json)), and this Intent Layer (`AGENTS.md` + `context/`).
+  - **GitHub (`AxelS27/alam-lain`)** holds the shared Agent Harness (`AGENTS.md` + `context/` + `.agents/`), canon specs ([docs/](docs/story-master.md)), procedural Blender recipes (`scripts/blender/`), asset registries ([build/asset-ids.json](build/asset-ids.json), [build/drive-catalog.json](build/drive-catalog.json)), storage contract ([docs/drive-storage.json](docs/drive-storage.json)), and lightweight entity PR review files (`assets/entities/<id>/manifest.json` + `previews/*.png`).
+  - **Google Drive (5 TB — `Desa_Jagad_Liya_1996/`)** holds ALL heavy binary assets (`.blend` masters, `.glb`/`.fbx` houses/interiors/props/entities, baked PBR textures, audio, renders). Always discover binaries via [build/drive-catalog.json](build/drive-catalog.json) or `python scripts/drive_sync.py find <query>`, and sync via `scripts/drive_sync.py` (auto-detects Google Drive for Desktop mount or `JAGAD_LIYA_DRIVE_ROOT` in `.env`).
 
 ## 3. Core Runtime Architecture
 
