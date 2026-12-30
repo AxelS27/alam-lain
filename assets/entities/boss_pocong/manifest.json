@@ -1,0 +1,24 @@
+{
+  "entityId": "boss_pocong",
+  "displayName": "Pocong Besar (Boss Pocong)",
+  "actAppearance": "Act 2-4 - Boss Entity",
+  "author": "@Beny",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 3.015,
+  "heightStuds": 10.77,
+  "rigType": "StaticApparition",
+  "exports": {
+    "highMesh": "boss_pocong_high.glb",
+    "lowMesh": "boss_pocong_low.glb"
+  },
+  "polycount": {
+    "highTris": 5448,
+    "lowTris": 1940
+  },
+  "textures": {
+    "embedded": true,
+    "resolution": "1024x1024"
+  },
+  "moderationChecked": true,
+  "notes": "Giant Boss Pocong extracted from CR_BossPocong_v4.fbx. High-poly original preserved in source/."
+}
