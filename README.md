@@ -6,37 +6,123 @@
 
 This project is **Book 1 of 4** in the Indonesian horror anthology series ***Catur Penguasa Mata Angin*** (*The Southern Sovereign / Kidul*).
 
-![Desa Jagad Liya (1996) - Master Art Direction](docs/concept/wening_master_style_roblox.jpg)
+![Desa Jagad Liya (1996) - Village Entrance Gate](docs/assets/screenshots/hero-desa-jagad-liya.jpg)
 
 ---
 
-## Inside *Desa Jagad Liya*
+## The Full Valley at a Glance
 
-Every corner of the valley is crafted to feel grounded, lived-in, and familiar in the afternoon, before nightfall turns those same streets eerie and hostile.
+*Desa Jagad Liya* spans **three connected playable maps**: the winding mountain forest road of **Map 1 (Prologue)**, the full 31-building village valley of **Map 2 (Main Village, Dusun Selatan, Southern Rice Fields, East River & East Island, and Northern Forest)**, and the 90-cell subterranean cave labyrinth of **Map 3 (Goa Sela)**.
+
+![Map 2 - Full Valley Overview of Desa Jagad Liya](docs/assets/screenshots/map2-valley-overview.jpg)
+
+---
+
+## Map 1: The Forest Road (Prologue)
+
+Your journey begins at dusk along a misty mountain road leading toward the 1978 western tunnel, where your motorcycle runs dry right outside a quiet roadside stall.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>1. Misty Forest Valley Overview</strong><br />
+      A dense mountain pass wrapped in twilight fog, with a single warm lantern glowing down in the trees ahead.<br /><br />
+      <img src="docs/assets/screenshots/map1-forest-road-overview.jpg" alt="Map 1 Forest Road Aerial Overview" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>2. Warung Mbah Ningsih</strong><br />
+      The last roadside stop before the valley tunnel, where Mbah Ningsih warns outsiders about the village's unspoken rules.<br /><br />
+      <img src="docs/assets/screenshots/map1-warung-mbah-ningsih.jpg" alt="Map 1 Warung Mbah Ningsih" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Map 2: Desa Jagad Liya & Surrounding Regions
+
+Every district of the valley is built to feel grounded, lived-in, and welcoming in the afternoon, before nightfall empties the streets and reveals what the village is hiding.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <strong>1. Village Center &amp; Pendopo</strong><br />
-      The roadside warung, night watch post, musholla, and village pavilion bustle in the afternoon, then fall completely deserted past 8:00 PM.<br /><br />
-      <img src="docs/concept/zone1_alun_alun_pendopo_musholla.jpg" alt="Village Square, Pendopo, and Musholla" width="100%" />
+      The central square and traditional wooden pavilion where villagers gather in the afternoon, then vanish completely past 8:00 PM.<br /><br />
+      <img src="docs/assets/screenshots/map2-village-center-pendopo.jpg" alt="Map 2 Village Center and Pendopo" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <strong>2. Northern Border &amp; Old Banyan</strong><br />
-      Dense bamboo groves and an ancient banyan tree that locals warn outsiders never to cross once the <em>Pedut</em> mist rolls in.<br /><br />
-      <img src="docs/concept/zone2_hutan_bambu_beringin.jpg" alt="Bamboo Forest and Old Banyan Tree" width="100%" />
+      <strong>2. Bengkel Mas Darma</strong><br />
+      The roadside motorbike workshop near the village gate, where Mas Darma repairs your bike and becomes your closest ally.<br /><br />
+      <img src="docs/assets/screenshots/map2-bengkel-mas-darma.jpg" alt="Map 2 Bengkel Mas Darma" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>3. Old Cemetery &amp; Cungkup</strong><br />
-      A misty hillside graveyard with weathered headstones that quietly trace the village's hidden history back to 1951.<br /><br />
-      <img src="docs/concept/zone3_makam_tua_cungkup.jpg" alt="Old Cemetery and Cungkup" width="100%" />
+      <strong>3. Village Elementary School (SD Desa)</strong><br />
+      A quiet 1996 rural schoolhouse with boarded doors, locked classrooms, and forgotten records dating back to 1966.<br /><br />
+      <img src="docs/assets/screenshots/map2-sd-desa.jpg" alt="Map 2 SD Desa Elementary School" width="100%" />
     </td>
     <td width="50%" valign="top">
-      <strong>4. Southern Rice Fields &amp; East River</strong><br />
-      Fertile rice terraces that never fail a harvest, a concrete bridge chained shut before dusk, and eastern cliffs leading into <em>Goa Sela</em>.<br /><br />
-      <img src="docs/concept/zone4_sungai_jembatan_sawah.jpg" alt="East River, Bridge, and Southern Rice Fields" width="100%" />
+      <strong>4. Village Hall (Balai Desa)</strong><br />
+      The administrative office of Pak Lurah, holding restricted village ledgers and missing-person archives from 1981.<br /><br />
+      <img src="docs/assets/screenshots/map2-balai-desa.jpg" alt="Map 2 Balai Desa Village Hall" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>5. Village Musholla</strong><br />
+      A quiet wooden prayer house beside the main road where the evening curfew kentongan echoes across the valley at 6:00 PM.<br /><br />
+      <img src="docs/assets/screenshots/map2-musholla.jpg" alt="Map 2 Village Musholla" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>6. Dusun Selatan (Southern Hamlet)</strong><br />
+      A tight-knit cluster of traditional Limasan homes and the village rice granary (<em>Lumbung Padi</em>) bordering the southern fields.<br /><br />
+      <img src="docs/assets/screenshots/map2-dusun-selatan.jpg" alt="Map 2 Dusun Selatan Hamlet" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>7. Southern Rice Fields (Sawah)</strong><br />
+      Flooded rice terraces and wooden field huts that somehow never suffer a failed harvest, watched over by silent scarecrows in the storm.<br /><br />
+      <img src="docs/assets/screenshots/map2-southern-rice-fields.jpg" alt="Map 2 Southern Rice Fields" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>8. East River, Concrete Bridge &amp; River Dam</strong><br />
+      A chained concrete bridge and the 1978 irrigation dam separating the main village from the quarantined eastern island.<br /><br />
+      <img src="docs/assets/screenshots/map2-east-river-bridge-dam.jpg" alt="Map 2 East River Bridge and River Dam" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>9. Northern Border &amp; Old Banyan</strong><br />
+      The towering banyan tree and wooden <em>Batas Desa</em> warning sign where the disorienting <em>Pedut</em> mist turns trespassers back.<br /><br />
+      <img src="docs/assets/screenshots/map2-northern-banyan.jpg" alt="Map 2 Northern Border and Old Banyan" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>10. Old Cemetery &amp; Cungkup</strong><br />
+      A walled hillside graveyard shrouded in forest canopy, where weathered headstones mark every 15-year cycle since 1951.<br /><br />
+      <img src="docs/assets/screenshots/map2-old-cemetery.jpg" alt="Map 2 Old Cemetery and Cungkup" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Map 3: Goa Sela (Subterranean Labyrinth)
+
+Hidden behind the eastern cliffs lies *Goa Sela*, a pitch-black 90-cell underground cave system abandoned since the 1978 dam survey and leading to the ancient ritual threshold.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>1. Rongga Lueng Hujan</strong><br />
+      A sunken cavern split open to the stormy night sky above, where rain pours down into a flooded subterranean basin.<br /><br />
+      <img src="docs/assets/screenshots/map3-goa-sela-lueng-hujan.jpg" alt="Map 3 Goa Sela Rongga Lueng Hujan Cavern" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>2. Gerbang Watu Sela</strong><br />
+      The innermost stone gateway carved with the four cycle years (<code>1951</code>, <code>1966</code>, <code>1981</code>, <code>1996</code>), bridging the village and the mirror realm of <em>Jagad Liya</em>.<br /><br />
+      <img src="docs/assets/screenshots/map3-goa-sela-watu-sela.jpg" alt="Map 3 Gerbang Watu Sela Gateway" width="100%" />
     </td>
   </tr>
 </table>
@@ -49,7 +135,7 @@ Every corner of the valley is crafted to feel grounded, lived-in, and familiar i
 - **1996 Investigative Journalism** - Carry a **35mm Film Camera**, **VHF Walkie-Talkie**, **Flashlight**, and **Notebook** to photograph field evidence, uncover hidden archives, and piece together the truth.
 - **Warm Afternoon vs. Empty Night** - Meet the villagers and help with everyday chores in the afternoon, then return to those exact locations after dark when everyone vanishes.
 - **Grounded Psychological Horror** - Built around 1996 Javanese atmosphere, distant gamelan, restraint, and slow-burn dread rather than cheap jumpscares or neon gimmicks.
-- **Full Valley Exploration** - 34 enterable buildings, the subterranean *Goa Sela* labyrinth, and the dark mirror realm of ***Jagad Liya***.
+- **Full World Exploration** - 34 enterable buildings across Map 1 and Map 2, the 3-sector *Goa Sela* cave labyrinth in Map 3, and the dark mirror realm of ***Jagad Liya***.
 
 ---
 
