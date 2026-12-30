@@ -1,0 +1,348 @@
+{
+  "asset": "d01_rumah_limasan_barat",
+  "totalTriangles": 9496,
+  "parts": [
+    {
+      "name": "d01_plinth_floor",
+      "triangles": 192,
+      "islands": 16,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 93.456,
+      "hasUV": true,
+      "dimensionsStuds": [
+        61.08,
+        48.0,
+        2.0
+      ]
+    },
+    {
+      "name": "d01_veranda",
+      "triangles": 892,
+      "islands": 69,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 1.168,
+      "hasUV": true,
+      "dimensionsStuds": [
+        33.8,
+        5.4,
+        8.64
+      ]
+    },
+    {
+      "name": "d01_wall_front",
+      "triangles": 288,
+      "islands": 24,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.833,
+      "hasUV": true,
+      "dimensionsStuds": [
+        38.68,
+        1.38,
+        11.5
+      ]
+    },
+    {
+      "name": "d01_wall_back",
+      "triangles": 216,
+      "islands": 18,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 8.84,
+      "hasUV": true,
+      "dimensionsStuds": [
+        38.68,
+        1.38,
+        11.5
+      ]
+    },
+    {
+      "name": "d01_wall_left",
+      "triangles": 204,
+      "islands": 17,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.312,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.38,
+        35.32,
+        11.51
+      ]
+    },
+    {
+      "name": "d01_wall_right",
+      "triangles": 240,
+      "islands": 20,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 8.214,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.38,
+        35.32,
+        11.51
+      ]
+    },
+    {
+      "name": "d01_wing_walls",
+      "triangles": 528,
+      "islands": 44,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 12.638,
+      "hasUV": true,
+      "dimensionsStuds": [
+        20.12,
+        23.32,
+        9.53
+      ]
+    },
+    {
+      "name": "d01_int_partitions",
+      "triangles": 216,
+      "islands": 18,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 5.656,
+      "hasUV": true,
+      "dimensionsStuds": [
+        19.46,
+        12.96,
+        11.04
+      ]
+    },
+    {
+      "name": "d01_roof_trusses",
+      "triangles": 1092,
+      "islands": 91,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 4.522,
+      "hasUV": true,
+      "dimensionsStuds": [
+        54.68,
+        32.76,
+        14.26
+      ]
+    },
+    {
+      "name": "d01_roof_main",
+      "triangles": 1588,
+      "islands": 133,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 31.807,
+      "hasUV": true,
+      "dimensionsStuds": [
+        45.96,
+        44.58,
+        17.44
+      ]
+    },
+    {
+      "name": "d01_roof_wing",
+      "triangles": 560,
+      "islands": 47,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 5.674,
+      "hasUV": true,
+      "dimensionsStuds": [
+        21.63,
+        26.33,
+        3.48
+      ]
+    },
+    {
+      "name": "d01_windows_trim",
+      "triangles": 3480,
+      "islands": 290,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 2.423,
+      "hasUV": true,
+      "dimensionsStuds": [
+        61.64,
+        35.64,
+        9.92
+      ]
+    }
+  ],
+  "roofClearanceViolations": 0,
+  "coplanarOverlaps": 23,
+  "bboxBlenderStuds": {
+    "min": [
+      -42.19,
+      -25.54,
+      0.0
+    ],
+    "max": [
+      22.98,
+      22.46,
+      27.44
+    ],
+    "size": [
+      65.17,
+      48.0,
+      27.44
+    ],
+    "center": [
+      -9.6,
+      -1.54,
+      13.72
+    ]
+  },
+  "footprintBlenderStuds": {
+    "mainHouse": {
+      "x": [
+        -20.0,
+        20.0
+      ],
+      "y": [
+        -17.0,
+        17.0
+      ],
+      "deckZ": 2.0,
+      "wallTopZ": 13.5
+    },
+    "westWing": {
+      "x": [
+        -40.0,
+        -20.0
+      ],
+      "y": [
+        -5.0,
+        17.0
+      ],
+      "deckZ": 1.97,
+      "wallTopZ": 11.5
+    },
+    "veranda": {
+      "x": [
+        -17.0,
+        17.0
+      ],
+      "y": [
+        -23.0,
+        -17.0
+      ],
+      "deckZ": 1.97
+    }
+  },
+  "doorways": {
+    "front_main_door": {
+      "kit_match": "Door_Single_Panel_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        0.0,
+        -17.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        0.0,
+        6.12,
+        17.0
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        2.0,
+        17.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        0,
+        0,
+        1
+      ]
+    },
+    "rear_kitchen_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        -30.0,
+        17.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        -30.0,
+        6.12,
+        -17.0
+      ],
+      "roblox_floor_center_studs": [
+        -30.0,
+        2.0,
+        -17.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "interior_bedroom_door": {
+      "kit_match": "Door_Single_Panel_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        10.0,
+        4.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        10.0,
+        6.12,
+        -4.0
+      ],
+      "roblox_floor_center_studs": [
+        10.0,
+        2.0,
+        -4.0
+      ],
+      "wall_thickness_studs": 0.8,
+      "normal_out_roblox": [
+        0,
+        0,
+        1
+      ]
+    },
+    "interior_wing_archway": {
+      "kit_match": "OPEN_ARCHWAY_NO_DOOR",
+      "cutout_studs": [
+        7.5,
+        9.0
+      ],
+      "blender_center_studs": [
+        -20.0,
+        6.0,
+        6.5
+      ],
+      "roblox_center_studs": [
+        -20.0,
+        6.5,
+        -6.0
+      ],
+      "roblox_floor_center_studs": [
+        -20.0,
+        2.0,
+        -6.0
+      ]
+    }
+  },
+  "scaleStudToMeter": 0.28,
+  "blendPath": "d:\\Coding\\testing-gemini\\build\\d01_rumah_limasan_barat_master.blend",
+  "glbPath": "d:\\Coding\\testing-gemini\\build\\meshes\\d01_rumah_limasan_barat.glb",
+  "textureDir": "d:\\Coding\\testing-gemini\\build\\textures\\d01_rumah_limasan_barat",
+  "previewDir": "d:\\Coding\\testing-gemini\\build\\previews\\d01_rumah_limasan_barat"
+}

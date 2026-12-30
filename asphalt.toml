@@ -1,0 +1,28 @@
+# Asphalt v2.0.2 Automated Asset Sync Configuration — Desa Jagad Liya (1996)
+# Docs: https://github.com/jackTabsCode/asphalt
+#
+# Usage:
+#   1. Set ASPHALT_API_KEY (or ROBLOX_OPEN_CLOUD_API_KEY via scripts/sync_assets.py) in .env
+#   2. Drop new textures/UI images into assets/roblox_sync/images/ (or audio into assets/roblox_sync/audio/)
+#   3. Run: asphalt sync cloud     (uploads new/changed assets via Open Cloud & updates asphalt.lock.toml)
+#      Or:  asphalt sync studio    (local offline Studio content sync for fast iteration)
+#      Or:  python scripts/sync_assets.py --all  (runs Asphalt + syncs .glb meshes/PBR into build/asset-ids.json)
+
+[creator]
+type = "user"
+id = 962902784
+
+[codegen]
+style = "nested"
+strip_extensions = true
+
+[inputs.images]
+path = "assets/roblox_sync/images/**/*"
+output_path = "build/generated"
+output_name = "SyncedImages"
+bleed = true
+
+[inputs.audio]
+path = "assets/roblox_sync/audio/**/*"
+output_path = "build/generated"
+output_name = "SyncedAudio"

@@ -1,0 +1,148 @@
+{
+  "asset": "d05_kandang_ternak",
+  "totalTriangles": 5452,
+  "parts": [
+    {
+      "name": "d05_plinth_floor",
+      "triangles": 120,
+      "islands": 10,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.723,
+      "hasUV": true,
+      "dimensionsStuds": [
+        24.7,
+        17.85,
+        0.94
+      ]
+    },
+    {
+      "name": "d05_posts_frame",
+      "triangles": 528,
+      "islands": 44,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 2.118,
+      "hasUV": true,
+      "dimensionsStuds": [
+        24.36,
+        16.36,
+        8.45
+      ]
+    },
+    {
+      "name": "d05_walls_slats",
+      "triangles": 1780,
+      "islands": 149,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 4.098,
+      "hasUV": true,
+      "dimensionsStuds": [
+        23.99,
+        15.84,
+        13.06
+      ]
+    },
+    {
+      "name": "d05_int_trough_divider",
+      "triangles": 1176,
+      "islands": 82,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 0.742,
+      "hasUV": true,
+      "dimensionsStuds": [
+        22.24,
+        7.54,
+        5.3
+      ]
+    },
+    {
+      "name": "d05_roof_trusses",
+      "triangles": 636,
+      "islands": 53,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 0.97,
+      "hasUV": true,
+      "dimensionsStuds": [
+        27.58,
+        19.98,
+        5.69
+      ]
+    },
+    {
+      "name": "d05_roof_seng",
+      "triangles": 1212,
+      "islands": 101,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 2.255,
+      "hasUV": true,
+      "dimensionsStuds": [
+        27.46,
+        19.77,
+        5.65
+      ]
+    }
+  ],
+  "coplanarOverlaps": 18,
+  "bboxBlenderStuds": {
+    "min": [
+      -13.79,
+      -9.99,
+      0.0
+    ],
+    "max": [
+      13.79,
+      9.99,
+      14.46
+    ],
+    "size": [
+      27.58,
+      19.98,
+      14.46
+    ],
+    "center": [
+      0.0,
+      0.0,
+      7.23
+    ]
+  },
+  "doorways": {
+    "front_open_doorway": {
+      "kit_match": "OPEN_DOORWAY_NO_DOOR",
+      "cutout_studs": [
+        5.2,
+        7.6
+      ],
+      "blender_center_studs": [
+        0.0,
+        -7.7,
+        4.6
+      ],
+      "roblox_center_studs": [
+        0.0,
+        4.6,
+        7.7
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        0.8,
+        7.7
+      ],
+      "wall_thickness_studs": 0.82,
+      "normal_out_roblox": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "scaleStudToMeter": 0.28,
+  "blendPath": "d:\\Coding\\testing-gemini\\build\\d05_kandang_ternak_master.blend",
+  "glbPath": "d:\\Coding\\testing-gemini\\build\\meshes\\d05_kandang_ternak.glb",
+  "textureDir": "d:\\Coding\\testing-gemini\\build\\textures\\d05_kandang_ternak",
+  "previewDir": "d:\\Coding\\testing-gemini\\build\\previews\\d05_kandang_ternak"
+}

@@ -1,0 +1,120 @@
+{
+  "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\exports\\PR_Camera1996.glb",
+  "errors": [],
+  "meshes": [
+    {
+      "name": "COL_Camera1996",
+      "tris": 68,
+      "verts": 102,
+      "uv": true,
+      "materials": [
+        "MAT_Camera1996_Main"
+      ],
+      "skinned": false,
+      "shape_keys": 0
+    },
+    {
+      "name": "PR_Camera1996_FlashWindow_LOD0",
+      "tris": 44,
+      "verts": 96,
+      "uv": true,
+      "materials": [
+        "MAT_FlashFresnel"
+      ],
+      "skinned": false,
+      "shape_keys": 0
+    },
+    {
+      "name": "PR_Camera1996_Glass_LOD0",
+      "tris": 372,
+      "verts": 308,
+      "uv": true,
+      "materials": [
+        "MAT_LensGlass"
+      ],
+      "skinned": false,
+      "shape_keys": 0
+    },
+    {
+      "name": "PR_Camera1996_Main_LOD0",
+      "tris": 3012,
+      "verts": 3977,
+      "uv": true,
+      "materials": [
+        "PR_Camera1996_Main_baked"
+      ],
+      "skinned": false,
+      "shape_keys": 0
+    }
+  ],
+  "armatures": [],
+  "clips": [],
+  "materials": [
+    "MAT_Camera1996_Main",
+    "MAT_FlashFresnel",
+    "MAT_LensGlass",
+    "PR_Camera1996_Main_baked"
+  ],
+  "images": [
+    {
+      "name": "PR_Camera1996_Main_basecolor",
+      "size": [
+        1024,
+        1024
+      ],
+      "ok": true
+    },
+    {
+      "name": "PR_Camera1996_Main_metallic-PR_Camera1996_Main_roughness",
+      "size": [
+        1024,
+        1024
+      ],
+      "ok": true
+    },
+    {
+      "name": "PR_Camera1996_Main_normal",
+      "size": [
+        1024,
+        1024
+      ],
+      "ok": true
+    }
+  ],
+  "empties": [
+    {
+      "name": "SOCKET_flash",
+      "parent": "PR_Camera1996_Main_LOD0",
+      "parent_bone": null
+    },
+    {
+      "name": "SOCKET_grip",
+      "parent": "PR_Camera1996_Main_LOD0",
+      "parent_bone": null
+    },
+    {
+      "name": "SOCKET_lens",
+      "parent": "PR_Camera1996_Main_LOD0",
+      "parent_bone": null
+    }
+  ],
+  "bounds_m": {
+    "min": [
+      -0.0751,
+      -0.0752,
+      0.0
+    ],
+    "max": [
+      0.0751,
+      0.0218,
+      0.127
+    ],
+    "size": [
+      0.1502,
+      0.097,
+      0.127
+    ]
+  },
+  "height_m": 0.127,
+  "render": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\09_roundtrip\\roundtrip_clay_threequarter.png"
+}

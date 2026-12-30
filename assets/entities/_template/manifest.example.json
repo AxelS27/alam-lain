@@ -1,0 +1,33 @@
+{
+  "entityId": "penari_merah",
+  "displayName": "Penari Merah (Penari Sandekala)",
+  "actAppearance": "Act 2A — Chase (L02 -> B12)",
+  "author": "@username-github",
+  "scaleStandard": "1_stud_eq_0.28m",
+  "heightMeters": 1.68,
+  "heightStuds": 6.0,
+  "rigType": "CustomSkinnedBones",
+  "exports": {
+    "highMesh": "penari_merah_high.fbx",
+    "lowMesh": "penari_merah_low.fbx"
+  },
+  "polycount": {
+    "highTris": 5400,
+    "lowTris": 1850
+  },
+  "textures": {
+    "colorMap": "textures/penari_merah_color.png",
+    "roughnessMap": "textures/penari_merah_roughness.png",
+    "normalMap": "textures/penari_merah_normal.png",
+    "resolution": "1024x1024"
+  },
+  "animations": [
+    "Idle",
+    "Walk",
+    "Chase",
+    "Stun",
+    "Grab"
+  ],
+  "moderationChecked": true,
+  "notes": "Palette maroon/terracotta tua (#6B4435 / #4A2520) matte tanpa merah darah terang agar aman moderasi Roblox."
+}

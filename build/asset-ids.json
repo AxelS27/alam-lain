@@ -1,0 +1,2430 @@
+{
+  "gerbang_wening_high": {
+    "assetId": "125015222560007",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v2",
+    "source": "build/meshes/gerbang_wening_high.glb"
+  },
+  "pos_ronda_high": {
+    "assetId": "74185692355201",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v6",
+    "colorMap": "rbxassetid://90369001492102",
+    "roughnessMap": "rbxassetid://73429411064330",
+    "normalMap": "rbxassetid://71932649966930",
+    "source": "build/meshes/pos_ronda_high.glb"
+  },
+  "warung_desa_high": {
+    "assetId": "136072636413636",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v2",
+    "triangles": 4348,
+    "dimensionsStuds": [
+      17.6,
+      14.94,
+      15.85
+    ],
+    "colorMap": "rbxassetid://71277778595630",
+    "roughnessMap": "rbxassetid://103501201512967",
+    "normalMap": "rbxassetid://113225284371621",
+    "source": "build/meshes/warung_desa_high.glb",
+    "recipe": "scripts/blender/pieces/warung_desa.py"
+  },
+  "pendopo_desa_high": {
+    "assetId": "92991684838910",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v2",
+    "triangles": 4360,
+    "dimensionsStuds": [
+      37.48,
+      41.22,
+      34.09
+    ],
+    "separateParts": [
+      "pendopo_desa_high",
+      "pendopo_door_L",
+      "pendopo_door_R",
+      "pendopo_window_frames",
+      "pendopo_window_glass",
+      "pendopo_table"
+    ],
+    "shellTextures": {
+      "colorMap": "rbxassetid://99930420410070",
+      "roughnessMap": "rbxassetid://131597850475612",
+      "normalMap": "rbxassetid://123304846673736"
+    },
+    "partsTextures": {
+      "colorMap": "rbxassetid://136538530011804",
+      "roughnessMap": "rbxassetid://117557180870271",
+      "normalMap": "rbxassetid://79476561376339"
+    },
+    "source": "build/meshes/pendopo_desa_high.glb",
+    "recipe": "scripts/blender/pieces/pendopo_desa.py"
+  },
+  "pintu_air_tua_high": {
+    "assetId": "134255639669378",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 1968,
+    "dimensionsStuds": [
+      30.96,
+      26.66,
+      22.32
+    ],
+    "separateParts": [
+      "pintu_air_high",
+      "pintu_air_railings",
+      "pintu_air_frame",
+      "pintu_air_gate",
+      "pintu_air_wheel"
+    ],
+    "concreteTextures": {
+      "colorMap": "rbxassetid://99001621687514",
+      "roughnessMap": "rbxassetid://135191625846424",
+      "normalMap": "rbxassetid://103363304644427"
+    },
+    "ironTextures": {
+      "colorMap": "rbxassetid://75290945231757",
+      "roughnessMap": "rbxassetid://95149787730725",
+      "backupColorMap": "rbxassetid://75157651157730",
+      "backupRoughnessMap": "rbxassetid://93667617098826"
+    },
+    "source": "build/meshes/pintu_air_tua_high.glb",
+    "recipe": "scripts/blender/pieces/pintu_air_tua.py"
+  },
+  "padi_rumpun_high": {
+    "assetId": "126444864295781",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/padi_rumpun_high.glb",
+    "recipe": "scripts/blender/pieces/sawah_props.py"
+  },
+  "padi_rumpun_golden_high": {
+    "assetId": "133877321724217",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/padi_rumpun_golden_high.glb",
+    "recipe": "scripts/blender/pieces/sawah_props.py"
+  },
+  "orang_sawah_high": {
+    "assetId": "89945934287857",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/orang_sawah_high.glb",
+    "recipe": "scripts/blender/pieces/sawah_props.py"
+  },
+  "jerami_tumpuk_high": {
+    "assetId": "101029985351786",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/jerami_tumpuk_high.glb",
+    "recipe": "scripts/blender/pieces/sawah_props.py"
+  },
+  "pancuran_bambu_high": {
+    "assetId": "100205455233007",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pancuran_bambu_high.glb",
+    "recipe": "scripts/blender/pieces/sawah_props.py"
+  },
+  "semak_tropis_high": {
+    "assetId": "135247946944598",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/semak_tropis_high.glb",
+    "recipe": "scripts/blender/pieces/ground_fill_props.py"
+  },
+  "ilalang_tepi_high": {
+    "assetId": "93880139124185",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/ilalang_tepi_high.glb",
+    "recipe": "scripts/blender/pieces/ground_fill_props.py"
+  },
+  "pagar_bambu_high": {
+    "assetId": "91746457546389",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pagar_bambu_high.glb",
+    "recipe": "scripts/blender/pieces/ground_fill_props.py"
+  },
+  "lampu_jalan_2000an_high": {
+    "assetId": "123170025830659",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/lampu_jalan_2000an_high.glb",
+    "recipe": "scripts/blender/pieces/lampu_2000an.py"
+  },
+  "lampu_teras_2000an_high": {
+    "assetId": "111951779292025",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/lampu_teras_2000an_high.glb",
+    "recipe": "scripts/blender/pieces/lampu_2000an.py"
+  },
+  "lampu_gantung_2000an_high": {
+    "assetId": "111236800448598",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/lampu_gantung_2000an_high.glb",
+    "recipe": "scripts/blender/pieces/lampu_2000an.py"
+  },
+  "gubuk_sawah_high": {
+    "assetId": "136873307029520",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/gubuk_sawah_high.glb",
+    "recipe": "scripts/blender/pieces/gubuk_sawah.py"
+  },
+  "jembatan_bambu_high": {
+    "assetId": "106639472026605",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/jembatan_bambu_high.glb",
+    "recipe": "scripts/blender/pieces/jembatan_bambu.py"
+  },
+  "reruntuhan_terlarang_high": {
+    "assetId": "87389343986385",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/reruntuhan_terlarang_high.glb",
+    "recipe": "scripts/blender/pieces/reruntuhan_terlarang.py"
+  },
+  "pohon_beringin_high": {
+    "assetId": "118751524545248",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_beringin_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_beringin.py"
+  },
+  "pohon_beringin_leaning_high": {
+    "assetId": "104301139361490",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_beringin_leaning_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_beringin.py"
+  },
+  "pohon_beringin_tall_high": {
+    "assetId": "96907660796343",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_beringin_tall_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_beringin.py"
+  },
+  "pohon_beringin_young_high": {
+    "assetId": "108013593429032",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_beringin_young_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_beringin.py"
+  },
+  "rumpun_bambu_high": {
+    "assetId": "95911469540637",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/rumpun_bambu_high.glb",
+    "recipe": "scripts/blender/pieces/rumpun_bambu.py"
+  },
+  "rumpun_bambu_tall_high": {
+    "assetId": "127275148788458",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/rumpun_bambu_tall_high.glb",
+    "recipe": "scripts/blender/pieces/rumpun_bambu.py"
+  },
+  "rumpun_bambu_sparse_high": {
+    "assetId": "87785964360578",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/rumpun_bambu_sparse_high.glb",
+    "recipe": "scripts/blender/pieces/rumpun_bambu.py"
+  },
+  "rumpun_bambu_young_high": {
+    "assetId": "81505748654420",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/rumpun_bambu_young_high.glb",
+    "recipe": "scripts/blender/pieces/rumpun_bambu.py"
+  },
+  "pohon_kamboja_high": {
+    "assetId": "128681477776495",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_kamboja_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_kamboja.py"
+  },
+  "pohon_kamboja_twin_high": {
+    "assetId": "77352925042772",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_kamboja_twin_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_kamboja.py"
+  },
+  "pohon_kamboja_gnarled_high": {
+    "assetId": "90075767202587",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_kamboja_gnarled_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_kamboja.py"
+  },
+  "pohon_kamboja_tall_high": {
+    "assetId": "84341381580930",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_kamboja_tall_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_kamboja.py"
+  },
+  "pohon_pisang_high": {
+    "assetId": "125298616794494",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_pisang_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_pisang.py"
+  },
+  "pohon_pisang_single_high": {
+    "assetId": "104681181769037",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_pisang_single_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_pisang.py"
+  },
+  "pohon_pisang_wide_high": {
+    "assetId": "140539058800203",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_pisang_wide_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_pisang.py"
+  },
+  "pohon_pisang_torn_high": {
+    "assetId": "104642430780079",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/meshes/pohon_pisang_torn_high.glb",
+    "recipe": "scripts/blender/pieces/pohon_pisang.py"
+  },
+  "makam_kijing_high": {
+    "assetId": "129224524777815",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 532,
+    "source": "build/meshes/makam_kijing_high.glb",
+    "recipe": "scripts/blender/pieces/makam_kit.py"
+  },
+  "makam_rusak_high": {
+    "assetId": "78025898081170",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 492,
+    "source": "build/meshes/makam_rusak_high.glb",
+    "recipe": "scripts/blender/pieces/makam_kit.py"
+  },
+  "makam_keramat_high": {
+    "assetId": "108407188142856",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 620,
+    "source": "build/meshes/makam_keramat_high.glb",
+    "recipe": "scripts/blender/pieces/makam_kit.py"
+  },
+  "gerbang_makam_high": {
+    "assetId": "103104806879979",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 1072,
+    "source": "build/meshes/gerbang_makam_high.glb",
+    "recipe": "scripts/blender/pieces/makam_kit.py"
+  },
+  "gelas_kopi_warung_high": {
+    "assetId": "124459317748046",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 388,
+    "lowTriangles": 100,
+    "source": "build/meshes/gelas_kopi_warung_high.glb",
+    "lowSource": "build/meshes/gelas_kopi_warung_low.glb",
+    "recipe": "scripts/blender/pieces/warung_table_props.py"
+  },
+  "termos_air_1990_high": {
+    "assetId": "93236360915108",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 272,
+    "lowTriangles": 140,
+    "dimensionsStuds": [
+      0.97,
+      0.78,
+      1.76
+    ],
+    "colorMap": "rbxassetid://136674169715525",
+    "source": "build/meshes/termos_air_1990_high.glb",
+    "lowSource": "build/meshes/termos_air_1990_low.glb",
+    "recipe": "scripts/blender/pieces/warung_table_props.py"
+  },
+  "toples_krupuk_1990_high": {
+    "assetId": "71101371471965",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 392,
+    "lowTriangles": 76,
+    "source": "build/meshes/toples_krupuk_1990_high.glb",
+    "lowSource": "build/meshes/toples_krupuk_1990_low.glb",
+    "recipe": "scripts/blender/pieces/warung_table_props.py"
+  },
+  "drum_bensin_1990_high": {
+    "assetId": "112446744044087",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 364,
+    "lowTriangles": 128,
+    "dimensionsStuds": [
+      2.94,
+      2.94,
+      4.27
+    ],
+    "source": "build/meshes/drum_bensin_1990_high.glb",
+    "lowSource": "build/meshes/drum_bensin_1990_low.glb",
+    "recipe": "scripts/blender/pieces/warung_table_props.py"
+  },
+  "senter_1990s": {
+    "assetId": "129894159946552",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 972,
+    "dimensionsStuds": [
+      0.28,
+      0.93,
+      0.28
+    ],
+    "source": "build/meshes/senter_1990s.glb",
+    "recipe": "scripts/blender/pieces/tools_1990s.py"
+  },
+  "kunci_1990s": {
+    "assetId": "77107008033846",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 964,
+    "dimensionsStuds": [
+      0.25,
+      0.71,
+      0.07
+    ],
+    "source": "build/meshes/kunci_1990s.glb",
+    "recipe": "scripts/blender/pieces/tools_1990s.py"
+  },
+  "kapak_1990s": {
+    "assetId": "128921713121036",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 524,
+    "dimensionsStuds": [
+      0.16,
+      0.83,
+      2.5
+    ],
+    "source": "build/meshes/kapak_1990s.glb",
+    "recipe": "scripts/blender/pieces/tools_1990s.py"
+  },
+  "obeng_1990s": {
+    "assetId": "96818519028808",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 488,
+    "dimensionsStuds": [
+      0.15,
+      1.1,
+      0.14
+    ],
+    "source": "build/meshes/obeng_1990s.glb",
+    "recipe": "scripts/blender/pieces/tools_1990s.py"
+  },
+  "medkit_1990s": {
+    "assetId": "139969853159781",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 1028,
+    "dimensionsStuds": [
+      1.08,
+      0.42,
+      0.99
+    ],
+    "source": "build/meshes/medkit_1990s.glb",
+    "recipe": "scripts/blender/pieces/tools_1990s.py"
+  },
+  "bandage_1990s": {
+    "assetId": "80874173087964",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 1156,
+    "dimensionsStuds": [
+      0.47,
+      0.48,
+      0.45
+    ],
+    "source": "build/meshes/bandage_1990s.glb",
+    "recipe": "scripts/blender/pieces/tools_1990s.py"
+  },
+  "raka_voice_atlas": {
+    "assetId": "109218035797758",
+    "assetType": "Audio",
+    "moderationState": "Approved",
+    "version": "v4_prologue_clean7",
+    "voice": "Elio",
+    "clipCount": 7,
+    "padSeconds": 1.0,
+    "totalDurationSec": 37.73,
+    "source": "build/audio/raka_prologue_only.wav",
+    "manifest": "build/audio/raka_prologue_only.json"
+  },
+  "sapu_lidi_1996": {
+    "assetId": "122751873988355",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 1180,
+    "dimensionsStuds": [
+      0.83,
+      0.22,
+      4.73
+    ],
+    "source": "build/meshes/sapu_lidi_1996.glb",
+    "recipe": "scripts/blender/pieces/warung_sweep_props.py"
+  },
+  "tumpukan_daun_1996_a": {
+    "assetId": "77033536249612",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 270,
+    "dimensionsStuds": [
+      1.22,
+      0.97,
+      0.18
+    ],
+    "source": "build/meshes/tumpukan_daun_1996_a.glb",
+    "recipe": "scripts/blender/pieces/warung_sweep_props.py"
+  },
+  "tumpukan_daun_1996_b": {
+    "assetId": "120371428188677",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 226,
+    "dimensionsStuds": [
+      0.99,
+      0.95,
+      0.19
+    ],
+    "source": "build/meshes/tumpukan_daun_1996_b.glb",
+    "recipe": "scripts/blender/pieces/warung_sweep_props.py"
+  },
+  "tumpukan_daun_1996_c": {
+    "assetId": "123955095373181",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 252,
+    "dimensionsStuds": [
+      1.36,
+      0.81,
+      0.12
+    ],
+    "source": "build/meshes/tumpukan_daun_1996_c.glb",
+    "recipe": "scripts/blender/pieces/warung_sweep_props.py"
+  },
+  "warung_sq01_sfx_atlas": {
+    "assetId": "130720459847002",
+    "assetType": "Audio",
+    "moderationState": "Approved",
+    "version": "v1",
+    "clipCount": 7,
+    "padSeconds": 1.0,
+    "totalDurationSec": 11.63,
+    "source": "build/audio/warung_sq01_sfx_atlas.wav",
+    "manifest": "build/audio/warung_sq01_sfx_atlas.json"
+  },
+  "warung_voice_atlas": {
+    "assetId": "88244053956801",
+    "assetType": "Audio",
+    "moderationState": "Approved",
+    "version": "v1",
+    "voices": {
+      "MbahNingsih": "Fola",
+      "PakKarno": "Daro",
+      "Raka": "Elio"
+    },
+    "clipCount": 25,
+    "padSeconds": 1.0,
+    "totalDurationSec": 267.871,
+    "source": "build/audio/warung_voice_atlas.wav",
+    "manifest": "build/audio/warung_voice_atlas.json"
+  },
+  "mobil_wagon_1996_high": {
+    "assetId": "74437469989476",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v3",
+    "triangles": 14890,
+    "colorMap": "rbxassetid://104955310961389",
+    "roughnessMap": "rbxassetid://93767645274390",
+    "metalnessMap": "rbxassetid://112969096018868",
+    "normalMap": "rbxassetid://92558492516032",
+    "separateParts": [
+      "mobil_wagon_body",
+      "mobil_wagon_glass",
+      "mobil_wagon_interior",
+      "mobil_wagon_steering",
+      "mobil_wagon_wheel_FL",
+      "mobil_wagon_wheel_FR",
+      "mobil_wagon_wheel_RL",
+      "mobil_wagon_wheel_RR",
+      "mobil_wagon_headlights",
+      "mobil_wagon_taillights",
+      "mobil_wagon_door_FL",
+      "mobil_wagon_door_FR",
+      "mobil_wagon_door_RL",
+      "mobil_wagon_door_RR",
+      "mobil_wagon_door_FL_glass",
+      "mobil_wagon_door_FR_glass",
+      "mobil_wagon_door_RL_glass",
+      "mobil_wagon_door_RR_glass"
+    ],
+    "source": "build/meshes/mobil_wagon_1996_high.glb",
+    "recipe": "scripts/blender/pieces/mobil_wagon_1996.py"
+  },
+  "car_voice_atlas": {
+    "assetId": "130457033786493",
+    "assetType": "Audio",
+    "moderationState": "Active",
+    "version": "v1",
+    "voices": {
+      "Raka": "Elio",
+      "PakKarno": "Daro"
+    },
+    "clipCount": 15,
+    "padSeconds": 1.0,
+    "totalDurationSec": 114.635,
+    "source": "build/audio/car_voice_atlas.wav",
+    "manifest": "build/audio/car_voice_atlas.json"
+  },
+  "pospantau_voice_atlas": {
+    "assetId": "136645805021206",
+    "assetType": "Audio",
+    "moderationState": "Active",
+    "version": "v2",
+    "voices": {
+      "Raka": "Elio",
+      "PakWarsito": "Arlo"
+    },
+    "clipCount": 19,
+    "padSeconds": 1.0,
+    "totalDurationSec": 163.4,
+    "source": "build/audio/pospantau_voice_atlas.wav",
+    "manifest": "build/audio/pospantau_voice_atlas.json"
+  },
+  "titlecard_voice_atlas": {
+    "assetId": "90743351734786",
+    "assetType": "Audio",
+    "moderationState": "Active",
+    "version": "v2",
+    "voices": {
+      "Raka": "Elio",
+      "Kuntilanak": "Fola"
+    },
+    "clipCount": 3,
+    "padSeconds": 1.0,
+    "totalDurationSec": 40.549,
+    "source": "build/audio/titlecard_voice_atlas.wav",
+    "manifest": "build/audio/titlecard_voice_atlas.json"
+  },
+  "kuntilanak_giggle_calm": {
+    "assetId": "126667494009692",
+    "assetType": "Audio",
+    "moderationState": "Approved",
+    "version": "v1",
+    "source": "build/audio/kuntilanak_candidates/kuntilanak_2_kuntilanak-by-ikok.mp3"
+  },
+  "camera_35mm_1996_high": {
+    "assetId": "91440511610562",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 3428,
+    "colorMap": "rbxassetid://126266260976433",
+    "normalMap": "rbxassetid://78400743451513",
+    "roughnessMap": "rbxassetid://137238210322072",
+    "metalnessMap": "rbxassetid://107789812477142",
+    "shutterSfx": "rbxassetid://9113025558",
+    "source": "build/meshes/camera_1996_high.glb",
+    "masterBlend": "assets/PR_Camera1996/PR_Camera1996_baked.blend"
+  },
+  "prop_bak_mandi_1996_high": {
+    "assetId": "83607407761744",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_bak_mandi_1996_high.glb"
+  },
+  "prop_bufet_kayu_1996_high": {
+    "assetId": "92026793171152",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_bufet_kayu_1996_high.glb"
+  },
+  "prop_cermin_lukisan_1996_high": {
+    "assetId": "133410569803686",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_cermin_lukisan_1996_high.glb"
+  },
+  "prop_dipan_double_1996_high": {
+    "assetId": "70766734227019",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_dipan_double_1996_high.glb"
+  },
+  "prop_dipan_single_1996_high": {
+    "assetId": "129185500475608",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_dipan_single_1996_high.glb"
+  },
+  "prop_gorden_payung_1996_high": {
+    "assetId": "122327153515203",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_gorden_payung_1996_high.glb"
+  },
+  "prop_ht_1996_high": {
+    "assetId": "114072595645540",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_ht_1996_high.glb"
+  },
+  "prop_jam_radio_1996_high": {
+    "assetId": "94137955654362",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_jam_radio_1996_high.glb"
+  },
+  "prop_teh_minyak_1996_high": {
+    "assetId": "87668972273571",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 3312,
+    "source": "build/meshes/prop_teh_minyak_1996_high.glb",
+    "recipe": "scripts/blender/pieces/props_interior/prop_teh_minyak_1996.py"
+  },
+  "prop_kloset_rak_mandi_1996_high": {
+    "assetId": "101167415862500",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_kloset_rak_mandi_1996_high.glb"
+  },
+  "prop_kursi_jati_1996_high": {
+    "assetId": "134641479137480",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_kursi_jati_1996_high.glb"
+  },
+  "prop_kursi_makan_1996_high": {
+    "assetId": "106193879273892",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_kursi_makan_1996_high.glb"
+  },
+  "prop_lemari_pajangan_1996_high": {
+    "assetId": "129501437181261",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_lemari_pajangan_1996_high.glb"
+  },
+  "prop_lemari_pakaian_1996_high": {
+    "assetId": "78044671140346",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_lemari_pakaian_1996_high.glb"
+  },
+  "prop_listrik_lampu_1996_high": {
+    "assetId": "123360507829925",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_listrik_lampu_1996_high.glb"
+  },
+  "prop_meja_kerja_1996_high": {
+    "assetId": "71862376264374",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_meja_kerja_1996_high.glb"
+  },
+  "prop_meja_makan_1996_high": {
+    "assetId": "132022938342873",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_meja_makan_1996_high.glb"
+  },
+  "prop_meja_tamu_1996_high": {
+    "assetId": "121868631257053",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_meja_tamu_1996_high.glb"
+  },
+  "prop_nakas_1996_high": {
+    "assetId": "102800982736447",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_nakas_1996_high.glb"
+  },
+  "prop_peti_koper_1996_high": {
+    "assetId": "103397835786515",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_peti_koper_1996_high.glb"
+  },
+  "prop_pigura_kalender_1996_high": {
+    "assetId": "128735460573858",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_pigura_kalender_1996_high.glb"
+  },
+  "prop_rak_dapur_1996_high": {
+    "assetId": "114404812369276",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_rak_dapur_1996_high.glb"
+  },
+  "prop_rak_sepatu_gantungan_1996_high": {
+    "assetId": "108353258831769",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_rak_sepatu_gantungan_1996_high.glb"
+  },
+  "prop_tabletop_kit_1996_high": {
+    "assetId": "131274584561434",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_tabletop_kit_1996_high.glb"
+  },
+  "prop_tikar_karpet_1996_high": {
+    "assetId": "98295614090450",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_tikar_karpet_1996_high.glb"
+  },
+  "prop_tungku_pawon_1996_high": {
+    "assetId": "86467591771064",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_tungku_pawon_1996_high.glb"
+  },
+  "prop_tv_tabung_1996_high": {
+    "assetId": "75761951476015",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_tv_tabung_1996_high.glb"
+  },
+  "b18_rumah_darma_high": {
+    "assetId": "114577253609265",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 11964,
+    "source": "build/meshes/b18_rumah_darma_high.glb"
+  },
+  "b10_rumah_tua_timur_high": {
+    "assetId": "123841487377814",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 29672,
+    "source": "build/meshes/b10_rumah_tua_timur_upload.glb"
+  },
+  "b01_family_house_high": {
+    "assetId": "123597277486197",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 5496,
+    "source": "build/meshes/b01_family_house_upload.glb"
+  },
+  "b08_rumah_kang_darma_high": {
+    "assetId": "109684299378883",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 4456,
+    "source": "build/meshes/b08_rumah_kang_darma_upload.glb"
+  },
+  "b09_rumah_bata_high": {
+    "assetId": "111107678833457",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 3032,
+    "source": "build/meshes/b09_rumah_bata_upload.glb"
+  },
+  "b12_rumah_kayu_barat_high": {
+    "assetId": "84032808058771",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 2884,
+    "source": "build/meshes/b12_rumah_kayu_barat_upload.glb"
+  },
+  "b07_joglo_sesepuh_high": {
+    "assetId": "90527899188127",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 3156,
+    "source": "build/meshes/b07_joglo_sesepuh_upload.glb"
+  },
+  "b03_musholla_desa_high": {
+    "assetId": "107605825976231",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 3280,
+    "source": "build/meshes/b03_musholla_desa_upload.glb"
+  },
+  "b15_sd_desa_high": {
+    "assetId": "98612018184925",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 4316,
+    "source": "build/meshes/b15_sd_desa_upload.glb"
+  },
+  "b16_balai_desa_high": {
+    "assetId": "87417465869870",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 2112,
+    "source": "build/meshes/b16_balai_desa_upload.glb"
+  },
+  "prop_meja_guru_sd_1996_high": {
+    "assetId": "81378808837531",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_meja_guru_sd_1996_high.glb"
+  },
+  "prop_meja_siswa_sd_1996_high": {
+    "assetId": "81271699882552",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_meja_siswa_sd_1996_high.glb"
+  },
+  "prop_kursi_siswa_sd_1996_high": {
+    "assetId": "122725537760019",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_kursi_siswa_sd_1996_high.glb"
+  },
+  "prop_loker_laras_sd_1996_high": {
+    "assetId": "136812359529668",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_loker_laras_sd_1996_high.glb"
+  },
+  "prop_rak_buku_sd_1996_high": {
+    "assetId": "91203978679464",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/prop_rak_buku_sd_1996_high.glb"
+  },
+  "door_double_front_1996": {
+    "assetId": "119000729210820",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/door_double_front_1996.glb"
+  },
+  "door_single_panel_1996": {
+    "assetId": "120066286294706",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/door_single_panel_1996.glb"
+  },
+  "door_wood_plank_1996": {
+    "assetId": "119294497759363",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/door_wood_plank_1996.glb"
+  },
+  "door_bathroom_1996": {
+    "assetId": "100327826756169",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "source": "build/meshes/door_bathroom_1996.glb"
+  },
+  "b04_warung_bu_sari_high": {
+    "assetId": "139667751368276",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 4036,
+    "source": "build/meshes/b04_warung_bu_sari_upload.glb",
+    "recipe": "scripts/blender/pieces/b04_warung_bu_sari.py"
+  },
+  "prop_warung_makanan_1996_high": {
+    "assetId": "106124362532520",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "triangles": 10312,
+    "source": "build/meshes/prop_warung_makanan_1996_high.glb",
+    "recipe": "scripts/blender/pieces/props_interior/prop_warung_makanan_1996.py"
+  },
+  "world_barrier_voice_atlas": {
+    "assetId": "80850516012432",
+    "assetType": "Audio",
+    "moderationState": "Active",
+    "clips": 10,
+    "durationSec": 61.927,
+    "source": "build/audio/world_barrier_voice_atlas.wav",
+    "manifest": "build/audio/world_barrier_voice_atlas.json",
+    "script": "scripts/build_barrier_voice_atlas.py"
+  },
+  "act1b_voice_atlas": {
+    "assetId": "105225148785186",
+    "assetType": "Audio",
+    "moderationState": "Approved",
+    "clips": 45,
+    "durationSec": 348.011,
+    "source": "build/audio/act1b_voice_atlas.wav",
+    "manifest": "build/audio/act1b_voice_atlas.json",
+    "script": "scripts/build_act1b_voice_atlas.py"
+  },
+  "jembatan_beton_1978_high": {
+    "assetId": "81251952992981",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 10092,
+    "source": "build/meshes/jembatan_beton_1978_high.glb",
+    "recipe": "scripts/blender/pieces/jembatan_beton_1978.py"
+  },
+  "halangan_bambu_l06_high": {
+    "assetId": "140696723842395",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 2600,
+    "source": "build/meshes/halangan_bambu_l06_high.glb",
+    "recipe": "scripts/blender/pieces/halangan_bambu_l06.py"
+  },
+  "pagar_bendungan_1978_high": {
+    "assetId": "122982767377173",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 1960,
+    "source": "build/meshes/pagar_bendungan_1978_high.glb",
+    "recipe": "scripts/blender/pieces/pagar_bendungan_1978.py"
+  },
+  "abutment_bendungan_1978_high": {
+    "assetId": "113838654529757",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 3588,
+    "source": "build/meshes/abutment_bendungan_1978_high.glb",
+    "recipe": "scripts/blender/pieces/abutment_bendungan_1978.py"
+  },
+  "act1b_village_voice_atlas": {
+    "assetId": "90882682623924",
+    "assetType": "Audio",
+    "creatorGroupId": "927479567",
+    "moderationState": "Reviewing",
+    "clips": 52,
+    "durationSec": 349.563,
+    "source": "build/audio/act1b_village_voice_atlas.wav",
+    "manifest": "build/audio/act1b_village_voice_atlas.json",
+    "script": "scripts/build_act1b_village_voice_atlas.py"
+  },
+  "d03_lumbung_padi": {
+    "assetId": "124279869452344",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 11148,
+    "dimensionsStuds": [
+      68.42,
+      29.92,
+      45.3
+    ],
+    "source": "build/meshes/d03_lumbung_padi.glb",
+    "recipe": "scripts/blender/pieces/d03_lumbung_padi.py",
+    "meta": "build/d03_lumbung_padi_meta.json"
+  },
+  "goa_sela_gate1_kit": {
+    "assetId": "106255099503625",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 4756,
+    "source": "build/meshes/goa_sela_gate1_kit.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py"
+  },
+  "goa_sela_valve_stand": {
+    "assetId": "119032065769728",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 1312,
+    "source": "build/meshes/goa_sela_valve_stand.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py"
+  },
+  "goa_sela_pasak_batu": {
+    "assetId": "80342289098104",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 960,
+    "source": "build/meshes/goa_sela_pasak_batu.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py"
+  },
+  "goa_sela_watu_sela_gate": {
+    "assetId": "112500358867246",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 2768,
+    "source": "build/meshes/goa_sela_watu_sela_gate.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py"
+  },
+  "goa_sela_sesajen_kit": {
+    "assetId": "98002547077437",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 3432,
+    "source": "build/meshes/goa_sela_sesajen_kit.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py"
+  },
+  "goa_sela_lentera_minyak": {
+    "assetId": "102884500665128",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 1890,
+    "source": "build/meshes/goa_sela_lentera_minyak.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py"
+  },
+  "prop_lumbung_gabah_1996": {
+    "assetId": "72448485801811",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 4272,
+    "source": "build/meshes/prop_lumbung_gabah_1996.glb",
+    "recipe": "scripts/blender/pieces/props_interior/prop_lumbung_gabah_1996.py"
+  },
+  "d05_kandang_ternak": {
+    "assetId": "95364238065688",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 5452,
+    "dimensionsStuds": [
+      27.58,
+      14.46,
+      19.98
+    ],
+    "source": "build/meshes/d05_kandang_ternak.glb",
+    "recipe": "scripts/blender/pieces/d05_kandang_ternak.py",
+    "meta": "build/d05_kandang_ternak_meta.json"
+  },
+  "d01_rumah_limasan_barat": {
+    "assetId": "85394641323914",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 9496,
+    "dimensionsStuds": [
+      65.17,
+      27.44,
+      48.0
+    ],
+    "source": "build/meshes/d01_rumah_limasan_barat.glb",
+    "recipe": "scripts/blender/pieces/d01_rumah_limasan_barat.py",
+    "meta": "build/d01_rumah_limasan_barat_meta.json"
+  },
+  "d02_rumah_tani_selatan": {
+    "assetId": "130611367689767",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 8260,
+    "dimensionsStuds": [
+      43.74,
+      24.72,
+      46.1
+    ],
+    "source": "build/meshes/d02_rumah_tani_selatan.glb",
+    "recipe": "scripts/blender/pieces/d02_rumah_tani_selatan.py",
+    "meta": "build/d02_rumah_tani_selatan_meta.json"
+  },
+  "d04_rumah_warga_sawah": {
+    "assetId": "78698036779952",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 11988,
+    "dimensionsStuds": [
+      66.18,
+      26.52,
+      43.13
+    ],
+    "source": "build/meshes/d04_rumah_warga_sawah.glb",
+    "recipe": "scripts/blender/pieces/d04_rumah_warga_sawah.py",
+    "meta": "build/d04_rumah_warga_sawah_meta.json"
+  },
+  "goa_sela_runtuhan_batu": {
+    "assetId": "73818119446070",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "triangles": 1332,
+    "dimensionsStuds": [
+      10.57,
+      9.17,
+      6.47
+    ],
+    "source": "build/meshes/goa_sela_runtuhan_batu.glb",
+    "recipe": "scripts/blender/pieces/goa_sela_kit.py",
+    "meta": "build/meshes/goa_sela_kit.meta.json"
+  },
+  "b12_wall_right_back_door_high": {
+    "assetId": "78925464665647",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v2_backdoor",
+    "triangles": 276,
+    "dimensionsStuds": [
+      19.59,
+      27.24,
+      11.8
+    ],
+    "doorCutout": {
+      "wall": "Y_BACK=17.0",
+      "centerX": 9.8,
+      "width": 5.1,
+      "height": 8.25,
+      "zRange": [
+        2.0,
+        10.25
+      ]
+    },
+    "colorMap": "rbxassetid://108879891722385",
+    "roughnessMap": "rbxassetid://86588621988677",
+    "normalMap": "rbxassetid://119715879193653",
+    "source": "build/meshes/b12_wall_right_back_door_high.glb",
+    "recipe": "scripts/blender/pieces/b12_rumah_kayu_barat.py"
+  },
+  "b12_rumah_kayu_barat_backdoor": {
+    "assetId": "71692999948788",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v2_backdoor",
+    "triangles": 2680,
+    "source": "build/meshes/b12_rumah_kayu_barat_upload.glb",
+    "recipe": "scripts/blender/pieces/b12_rumah_kayu_barat.py"
+  },
+  "kunci_pas_1996": {
+    "assetId": "123452426152262",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 648,
+    "dimensionsStuds": [
+      0.27,
+      1.2,
+      0.06
+    ],
+    "source": "build/meshes/kunci_pas_1996.glb",
+    "recipe": "scripts/blender/pieces/act1c_props_1996.py"
+  },
+  "sekring_keramik_1996": {
+    "assetId": "103441615661017",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 1900,
+    "dimensionsStuds": [
+      0.39,
+      0.39,
+      0.42
+    ],
+    "source": "build/meshes/sekring_keramik_1996.glb",
+    "recipe": "scripts/blender/pieces/act1c_props_1996.py"
+  },
+  "buku_gambar_laras_1996": {
+    "assetId": "111324399192768",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 616,
+    "dimensionsStuds": [
+      0.95,
+      0.1,
+      1.29
+    ],
+    "source": "build/meshes/buku_gambar_laras_1996.glb",
+    "recipe": "scripts/blender/pieces/act1c_props_1996.py"
+  },
+  "foto_keluarga_laras_1996": {
+    "assetId": "106982712623964",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 760,
+    "separateParts": [
+      "foto_keluarga_laras_frame",
+      "foto_keluarga_laras_canvas"
+    ],
+    "dimensionsStuds": [
+      0.85,
+      0.24,
+      1.05
+    ],
+    "photoImage": "rbxassetid://101391762682001",
+    "source": "build/meshes/foto_keluarga_laras_1996.glb",
+    "recipe": "scripts/blender/pieces/act1c_props_1996.py"
+  },
+  "sketsa_laras_01": {
+    "assetId": "95453889817968",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "768x540",
+    "source": "build/textures/act1c/sketsa_laras_01.png",
+    "recipe": "scripts/blender/make_act1c_textures.py"
+  },
+  "sketsa_laras_02": {
+    "assetId": "117355614242227",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "768x540",
+    "source": "build/textures/act1c/sketsa_laras_02.png",
+    "recipe": "scripts/blender/make_act1c_textures.py"
+  },
+  "sketsa_laras_03": {
+    "assetId": "79720577703461",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "768x540",
+    "source": "build/textures/act1c/sketsa_laras_03.png",
+    "recipe": "scripts/blender/make_act1c_textures.py"
+  },
+  "foto_keluarga_laras_tex_1996": {
+    "assetId": "101391762682001",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "512x640",
+    "source": "build/textures/act1c/foto_keluarga_laras_1996.png",
+    "recipe": "scripts/blender/make_act1c_textures.py"
+  },
+  "nisan_siklus_1951_1996": {
+    "assetId": "74209201896204",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 324,
+    "separateParts": [
+      "nisan_siklus_1951_1996_body",
+      "nisan_siklus_1951_1996_canvas"
+    ],
+    "dimensionsStuds": [
+      1.8,
+      0.6,
+      2.94
+    ],
+    "canvasImage": "rbxassetid://77528837879443",
+    "source": "build/meshes/nisan_siklus_1951_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "nisan_siklus_1966_1996": {
+    "assetId": "101569548799311",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 324,
+    "separateParts": [
+      "nisan_siklus_1966_1996_body",
+      "nisan_siklus_1966_1996_canvas"
+    ],
+    "dimensionsStuds": [
+      1.8,
+      0.6,
+      2.89
+    ],
+    "canvasImage": "rbxassetid://93642649216361",
+    "source": "build/meshes/nisan_siklus_1966_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "nisan_siklus_1981_1996": {
+    "assetId": "137316132020677",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 368,
+    "separateParts": [
+      "nisan_siklus_1981_1996_body",
+      "nisan_siklus_1981_1996_canvas"
+    ],
+    "dimensionsStuds": [
+      1.8,
+      0.6,
+      3.04
+    ],
+    "canvasImage": "rbxassetid://100353389053895",
+    "source": "build/meshes/nisan_siklus_1981_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "kentongan_bambu_1996": {
+    "assetId": "107198199296762",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 976,
+    "separateParts": [
+      "kentongan_bambu_body",
+      "kentongan_striker"
+    ],
+    "dimensionsStuds": [
+      0.81,
+      0.66,
+      3.19
+    ],
+    "source": "build/meshes/kentongan_bambu_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "papan_peringatan_beringin_1996": {
+    "assetId": "105363084751172",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 672,
+    "separateParts": [
+      "papan_peringatan_frame",
+      "papan_peringatan_canvas"
+    ],
+    "dimensionsStuds": [
+      3.88,
+      0.59,
+      5.4
+    ],
+    "canvasImage": "rbxassetid://132680763343134",
+    "source": "build/meshes/papan_peringatan_beringin_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "papan_peta_desa_1996": {
+    "assetId": "84614009575494",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 496,
+    "separateParts": [
+      "papan_peta_desa_frame",
+      "papan_peta_desa_canvas"
+    ],
+    "dimensionsStuds": [
+      5.6,
+      0.31,
+      4.0
+    ],
+    "canvasImage": "rbxassetid://88668833479355",
+    "source": "build/meshes/papan_peta_desa_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "sajadah_1996": {
+    "assetId": "92711567976197",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 680,
+    "separateParts": [
+      "sajadah_mat",
+      "sajadah_fringe"
+    ],
+    "dimensionsStuds": [
+      2.35,
+      4.1,
+      0.07
+    ],
+    "canvasImage": "rbxassetid://106267011253856",
+    "source": "build/meshes/sajadah_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "roll_film_35mm_1996": {
+    "assetId": "138426701178187",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 788,
+    "separateParts": [
+      "roll_film_body",
+      "roll_film_label"
+    ],
+    "dimensionsStuds": [
+      0.39,
+      0.34,
+      0.56
+    ],
+    "source": "build/meshes/roll_film_35mm_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "rumput_liar_nisan_1996": {
+    "assetId": "123877228602338",
+    "assetType": "Model",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 776,
+    "dimensionsStuds": [
+      2.06,
+      0.87,
+      1.16
+    ],
+    "source": "build/meshes/rumput_liar_nisan_1996.glb",
+    "recipe": "scripts/blender/pieces/act1d_props_1996.py"
+  },
+  "nisan_1951_tex_1996": {
+    "assetId": "77528837879443",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "512x640",
+    "source": "build/textures/act1d/nisan_1951.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "nisan_1966_tex_1996": {
+    "assetId": "93642649216361",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "512x640",
+    "source": "build/textures/act1d/nisan_1966.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "nisan_1981_r_tex_1996": {
+    "assetId": "100353389053895",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "512x640",
+    "source": "build/textures/act1d/nisan_1981_r.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "papan_beringin_tex_1996": {
+    "assetId": "132680763343134",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "768x512",
+    "source": "build/textures/act1d/papan_beringin_1996.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "peta_desa_tex_1996": {
+    "assetId": "88668833479355",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "1024x768",
+    "source": "build/textures/act1d/peta_desa_1996.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "sajadah_tex_1996": {
+    "assetId": "106267011253856",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "512x768",
+    "source": "build/textures/act1d/sajadah_1996.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "jejak_sepatu_kecil_tex_1996": {
+    "assetId": "125721182770024",
+    "assetType": "Image",
+    "creatorGroupId": "927479567",
+    "moderationState": "Approved",
+    "version": "v1",
+    "resolution": "512x512",
+    "format": "RGBA",
+    "source": "build/textures/act1d/jejak_sepatu_kecil_1996.png",
+    "recipe": "scripts/blender/make_act1d_textures.py"
+  },
+  "volumetric_cone_texture": {
+    "assetId": "131081344798610",
+    "assetType": "Image",
+    "moderationState": "Approved",
+    "source": "build/textures/material_variants/soft_light_cone_1996.png"
+  },
+  "material_variants_1996": {
+    "mv_asphalt_cracked_1996": {
+      "baseMaterial": "Pebble",
+      "colorMap": "rbxassetid://79173779904090",
+      "normalMap": "rbxassetid://81974785642786",
+      "roughnessMap": "rbxassetid://82539165423158",
+      "moderationState": "Approved",
+      "colorMapVersion": "v2"
+    },
+    "mv_damp_soil_1996": {
+      "baseMaterial": "Ground",
+      "colorMap": "rbxassetid://94736102318067",
+      "normalMap": "rbxassetid://139610281276145",
+      "roughnessMap": "rbxassetid://91170004278706",
+      "moderationState": "Approved",
+      "colorMapVersion": "v2"
+    },
+    "mv_tropical_grass_1996": {
+      "baseMaterial": "LeafyGrass",
+      "colorMap": "rbxassetid://106504184525562",
+      "normalMap": "rbxassetid://82818743437266",
+      "roughnessMap": "rbxassetid://99827441740286",
+      "moderationState": "Approved"
+    },
+    "mv_village_cobble_1996": {
+      "baseMaterial": "Cobblestone",
+      "colorMap": "rbxassetid://121433951879992",
+      "normalMap": "rbxassetid://129603501029666",
+      "roughnessMap": "rbxassetid://83302505059659",
+      "moderationState": "Approved"
+    },
+    "mv_goa_sela_stone_1996": {
+      "baseMaterial": "Basalt",
+      "colorMap": "rbxassetid://91591307495445",
+      "normalMap": "rbxassetid://116966542397818",
+      "roughnessMap": "rbxassetid://71183084512142",
+      "moderationState": "Approved",
+      "colorMapVersion": "v2"
+    },
+    "mv_weathered_concrete_1996": {
+      "baseMaterial": "Concrete",
+      "colorMap": "rbxassetid://130768996531692",
+      "normalMap": "rbxassetid://99839100257512",
+      "roughnessMap": "rbxassetid://100255638180910",
+      "moderationState": "Approved"
+    }
+  },
+  "road_edge_decals_1996": {
+    "decal_worn_dirt_edge_1996": {
+      "assetId": "71221075596125",
+      "texture": "rbxassetid://71221075596125",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/material_variants/decal_worn_dirt_edge_1996.png"
+    },
+    "decal_makadam_gravel_1996": {
+      "assetId": "95545047976142",
+      "texture": "rbxassetid://95545047976142",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/material_variants/decal_makadam_gravel_1996.png"
+    }
+  },
+  "puddles_and_footprints_1996": {
+    "rain_puddles_organic_1996": {
+      "assetId": "84007400426507",
+      "assetType": "Model",
+      "moderationState": "Approved"
+    },
+    "decal_puddle_wetrim_1996": {
+      "assetId": "101066447759806",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "decal_footprint_boot_L_1996": {
+      "assetId": "122084558626657",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "decal_footprint_boot_R_1996": {
+      "assetId": "74305766995181",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "decal_footprint_bare_L_1996": {
+      "assetId": "79423963184466",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "decal_footprint_bare_R_1996": {
+      "assetId": "113235038071715",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    }
+  },
+  "valley_vista_mountains_1996": {
+    "valley_vista_mountains_1996": {
+      "assetId": "122763434697131",
+      "assetType": "Model",
+      "moderationState": "Approved"
+    },
+    "mountain_forest_color": {
+      "assetId": "96376694477234",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "mountain_outer_color": {
+      "assetId": "104402983657000",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "mountain_forest_normal": {
+      "assetId": "87416273922738",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "mountain_forest_roughness": {
+      "assetId": "98034208323174",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    },
+    "treeline_crest_1996": {
+      "assetId": "102555902013072",
+      "assetType": "Image",
+      "moderationState": "Approved"
+    }
+  },
+  "valley_vista_mountains_v2_1996": {
+    "valley_vista_mountains_v2_1996": {
+      "assetId": "125736554551243",
+      "assetType": "Model",
+      "moderationState": "Approved",
+      "source": "build/meshes/valley_vista_mountains_v2_1996.glb"
+    },
+    "treeline_crest_1996_v2": {
+      "assetId": "110977811415131",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/treeline_crest_1996_v2.png"
+    },
+    "mountain_l3_far_slate": {
+      "assetId": "75847025186837",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l3_far_slate.png"
+    },
+    "mountain_l1_dark_green": {
+      "assetId": "80905231847815",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l1_dark_green.png"
+    },
+    "mountain_l2_mid_mist": {
+      "assetId": "85637810734946",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l2_mid_mist.png"
+    },
+    "mountain_l2_mid_mist_v3": {
+      "assetId": "120617705659961",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l2_mid_mist_v3.png"
+    },
+    "mountain_l3_far_slate_v3": {
+      "assetId": "106827505071239",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l3_far_slate_v3.png"
+    }
+  },
+  "valley_vista_mountains_v3_1996": {
+    "valley_vista_mountains_v3_1996": {
+      "assetId": "128949032122007",
+      "assetType": "Model",
+      "moderationState": "Approved",
+      "source": "build/meshes/valley_vista_mountains_v3_1996.glb"
+    },
+    "mountain_l4_horizon_slate": {
+      "assetId": "95471582818685",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l4_horizon_slate.png"
+    },
+    "mist_band_12_1996": {
+      "assetId": "121093134596150",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mist_band_12_1996.png"
+    },
+    "mist_band_23_1996": {
+      "assetId": "122624979204831",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mist_band_23_1996.png"
+    },
+    "mist_band_23_v2": {
+      "assetId": "138684319546325",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mist_band_23_v2.png"
+    },
+    "mist_band_12_v2": {
+      "assetId": "109972693952657",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mist_band_12_v2.png"
+    },
+    "mountain_l4_horizon_slate_v2": {
+      "assetId": "135053062924979",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l4_horizon_slate_v2.png"
+    },
+    "mountain_l3_far_slate_v4": {
+      "assetId": "101949783293257",
+      "assetType": "Image",
+      "moderationState": "Approved",
+      "source": "build/textures/valley_vista/mountain_l3_far_slate_v4.png"
+    },
+    "valley_vista_mountains_v3b_1996": {
+      "assetId": "81274869608203",
+      "assetType": "Model",
+      "moderationState": "Approved",
+      "source": "build/meshes/valley_vista_mountains_v3_1996.glb"
+    }
+  },
+  "nampan_kopi_modular_1996": {
+    "assetId": "110075979437979",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "separateParts": [
+      "nampan_kopi_base",
+      "nampan_kopi_cup1_solid",
+      "nampan_kopi_cup1_glass",
+      "nampan_kopi_cup2_solid",
+      "nampan_kopi_cup2_glass"
+    ],
+    "source": "build/meshes/nampan_kopi_modular_1996.glb",
+    "recipe": "scripts/blender/pieces/nampan_kopi_modular_1996.py"
+  },
+  "peta_desa_1996_v2": {
+    "assetId": "123640379257539",
+    "assetType": "Image",
+    "moderationState": "Approved",
+    "version": "v2",
+    "source": "build/textures/act1d/peta_desa_1996_v2.png",
+    "recipe": "scripts/blender/make_peta_desa_v2.py"
+  },
+  "peta_desa_1996_v3": {
+    "assetId": "78561871945387",
+    "assetType": "Image",
+    "moderationState": "Approved",
+    "version": "v3",
+    "source": "build/textures/act1d/peta_desa_1996_v3.png",
+    "recipe": "scripts/blender/make_peta_desa_v3.py"
+  },
+  "peta_desa_1996_v4": {
+    "assetId": "96772121536671",
+    "assetType": "Image",
+    "moderationState": "Approved",
+    "version": "v4",
+    "source": "build/textures/act1d/peta_desa_1996_v4.png",
+    "recipe": "scripts/blender/make_peta_desa_v4.py"
+  },
+  "gerbang_makam_modular_1996": {
+    "assetId": "105240091655102",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 4028,
+    "separateParts": [
+      "gerbang_makam_frame",
+      "gerbang_makam_leaf_L",
+      "gerbang_makam_leaf_R",
+      "gerbang_makam_gembok"
+    ],
+    "source": "build/meshes/gerbang_makam_modular_1996.glb",
+    "recipe": "scripts/blender/pieces/makam_modular_1996.py"
+  },
+  "liang_lahat_1996": {
+    "assetId": "116502267476605",
+    "assetType": "Model",
+    "moderationState": "Approved",
+    "version": "v1",
+    "triangles": 4120,
+    "separateParts": [
+      "liang_lahat_pit",
+      "liang_lahat_gundukan",
+      "liang_lahat_cangkul"
+    ],
+    "source": "build/meshes/liang_lahat_1996.glb",
+    "recipe": "scripts/blender/pieces/makam_modular_1996.py"
+  },
+  "act1e_1996": {
+    "note06_arsip_1996_img": {
+      "assetId": "75202045137926",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_note06_arsip_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/note06_arsip_1996.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        1024,
+        1024
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "buku_kas_sesajen_1996_img": {
+      "assetId": "102787805137935",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_buku_kas_sesajen_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/buku_kas_sesajen_1996.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        1024,
+        768
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "note05_guru_1996_img": {
+      "assetId": "118844679373568",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_note05_guru_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/note05_guru_1996.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        1024,
+        1024
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "kotak_pensil_laras_1996_img": {
+      "assetId": "134153946565804",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_kotak_pensil_laras_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/kotak_pensil_laras_1996.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        512,
+        512
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "tag_kunci_meja_guru_img": {
+      "assetId": "75876802171216",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_tag_kunci_meja_guru",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/tag_kunci_meja_guru.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        512,
+        256
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "tag_kunci_belakang_lurah_img": {
+      "assetId": "115683080089075",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_tag_kunci_belakang_lurah",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/tag_kunci_belakang_lurah.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        512,
+        256
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "tag_kunci_gudang_hutan_img": {
+      "assetId": "82788667924235",
+      "assetType": "Image",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_tag_kunci_gudang_hutan",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/textures/act1e/tag_kunci_gudang_hutan.png",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "resolution": [
+        512,
+        256
+      ],
+      "recipe": "scripts/blender/make_act1e_textures.py"
+    },
+    "mesin_tik_1996_high": {
+      "assetId": "92373642666931",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_mesin_tik_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/mesin_tik_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 2004,
+      "dimensionsStuds": [
+        2.29,
+        1.7,
+        1.3
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "note06_map_arsip_1996_high": {
+      "assetId": "90916825813776",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_note06_map_arsip_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/note06_map_arsip_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 320,
+      "dimensionsStuds": [
+        1.84,
+        1.3,
+        0.135
+      ],
+      "separateParts": [
+        "note06_map_arsip_folder",
+        "note06_map_arsip_sheet"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "buku_kas_sesajen_1996_high": {
+      "assetId": "121010655603403",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_buku_kas_sesajen_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/buku_kas_sesajen_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 288,
+      "dimensionsStuds": [
+        1.7,
+        1.25,
+        0.204
+      ],
+      "separateParts": [
+        "buku_kas_cover",
+        "buku_kas_pages_top"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "kotak_pensil_laras_1996_high": {
+      "assetId": "84978059280283",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_kotak_pensil_laras_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/kotak_pensil_laras_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 420,
+      "dimensionsStuds": [
+        1.2,
+        0.606,
+        0.348
+      ],
+      "separateParts": [
+        "kotak_pensil_body",
+        "kotak_pensil_lid_label"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "note05_buku_guru_1996_high": {
+      "assetId": "72892739236506",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_note05_buku_guru_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/note05_buku_guru_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 300,
+      "dimensionsStuds": [
+        1.4,
+        1.197,
+        0.168
+      ],
+      "separateParts": [
+        "note05_buku_cover",
+        "note05_buku_pages"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "kunci_berlabel_1996_high": {
+      "assetId": "73748881078470",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_kunci_berlabel_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/kunci_berlabel_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 528,
+      "dimensionsStuds": [
+        0.952,
+        0.29,
+        0.084
+      ],
+      "separateParts": [
+        "key_metal",
+        "key_tag"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "ventilasi_kisi_b15_1996_high": {
+      "assetId": "74806094563917",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_ventilasi_kisi_b15_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/ventilasi_kisi_b15_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 812,
+      "dimensionsStuds": [
+        4.8,
+        1.15,
+        3.5
+      ],
+      "separateParts": [
+        "ventilasi_frame",
+        "ventilasi_cover",
+        "bolt_1",
+        "bolt_2",
+        "bolt_3",
+        "bolt_4"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "grendel_karatan_1996_high": {
+      "assetId": "72160570733547",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_grendel_karatan_1996_high",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/grendel_karatan_1996_high.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 384,
+      "dimensionsStuds": [
+        1.09,
+        0.28,
+        0.44
+      ],
+      "separateParts": [
+        "grendel_plate",
+        "grendel_bolt"
+      ],
+      "recipe": "scripts/blender/pieces/act1e_props_1996.py"
+    },
+    "b16_arsip_window_patch": {
+      "assetId": "106497389153271",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_b16_arsip_window_patch",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/b16_arsip_window_patch.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 1008,
+      "separateParts": [
+        "b16_windows",
+        "b16_glass",
+        "b16_arsip_win_sash",
+        "b16_arsip_win_sash_glass"
+      ],
+      "partsDetail": {
+        "b16_windows": {
+          "triangles": 804,
+          "dimensionsStuds": [
+            49.46,
+            32.46,
+            6.78
+          ]
+        },
+        "b16_glass": {
+          "triangles": 84,
+          "dimensionsStuds": [
+            48.1,
+            31.1,
+            5.12
+          ]
+        },
+        "b16_arsip_win_sash": {
+          "triangles": 108,
+          "dimensionsStuds": [
+            0.52,
+            4.88,
+            5.08
+          ]
+        },
+        "b16_arsip_win_sash_glass": {
+          "triangles": 12,
+          "dimensionsStuds": [
+            0.1,
+            4.52,
+            4.72
+          ]
+        }
+      },
+      "hingePivotStuds": [
+        24.26,
+        10.54,
+        7.2
+      ],
+      "recipe": "scripts/blender/pieces/act1e_building_patches.py"
+    },
+    "b15_act1e_walls_patch": {
+      "assetId": "131708399813339",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_b15_act1e_walls_patch",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/b15_act1e_walls_patch.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 684,
+      "separateParts": [
+        "b15_walls_back",
+        "b15_int_partitions"
+      ],
+      "partsDetail": {
+        "b15_walls_back": {
+          "triangles": 396,
+          "dimensionsStuds": [
+            69.0,
+            19.18,
+            12.0
+          ]
+        },
+        "b15_int_partitions": {
+          "triangles": 288,
+          "dimensionsStuds": [
+            69.2,
+            30.15,
+            12.0
+          ]
+        }
+      },
+      "recipe": "scripts/blender/pieces/act1e_building_patches.py"
+    },
+    "b15_school_fixtures_patch": {
+      "assetId": "134182108535431",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act1E_b15_school_fixtures_patch",
+      "moderationState": "Approved",
+      "state": "Active",
+      "source": "build/meshes/b15_school_fixtures_patch.glb",
+      "universeGrant": {
+        "error": "PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -> HTTP 403: {\"errors\":[{\"code\":0,\"message\":\"Scope not authorized.\"}]}\n"
+      },
+      "triangles": 132,
+      "dimensionsStuds": [
+        65.1,
+        47.95,
+        8.0
+      ],
+      "separateParts": [
+        "b15_school_fixtures"
+      ],
+      "fuseBoxXStuds": [
+        -29.6,
+        -27.4
+      ],
+      "recipe": "scripts/blender/pieces/act1e_building_patches.py"
+    }
+  },
+  "act2a_1996": {
+    "b19_dapur_window_patch": {
+      "assetId": "86821760835872",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act2A_B19_DapurWindowPatch_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "triangles": 960,
+      "separateParts": [
+        "b19_windows",
+        "b19_glass",
+        "b19_dapur_win_sash",
+        "b19_dapur_win_sash_glass"
+      ],
+      "hingePivotStuds": [
+        19.26,
+        7.64,
+        7.4
+      ],
+      "source": "build/meshes/b19_dapur_window_patch.glb",
+      "recipe": "scripts/blender/pieces/act2a_patches_and_props.py"
+    },
+    "b08_side_window_patch": {
+      "assetId": "119993687223944",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act2A_B08_SideWindowPatch_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "triangles": 2844,
+      "separateParts": [
+        "b08_windows",
+        "b08_glass",
+        "b08_side_win_sash",
+        "b08_side_win_sash_glass",
+        "b08_win_security_bar"
+      ],
+      "hingePivotStuds": [
+        -22.28,
+        -6.96,
+        7.8
+      ],
+      "source": "build/meshes/b08_side_window_patch.glb",
+      "recipe": "scripts/blender/pieces/act2a_patches_and_props.py"
+    },
+    "brankas_lurah_1978_high": {
+      "assetId": "80960687917336",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act2A_BrankasLurah1978_High",
+      "moderationState": "Approved",
+      "state": "Active",
+      "triangles": 1104,
+      "separateParts": [
+        "brankas_body",
+        "brankas_door"
+      ],
+      "hingePivotStuds": [
+        1.16,
+        -0.97,
+        1.44
+      ],
+      "source": "build/meshes/brankas_lurah_1978_high.glb",
+      "recipe": "scripts/blender/pieces/act2a_patches_and_props.py"
+    },
+    "gerobak_warung_roboh_1996_high": {
+      "assetId": "119298094121854",
+      "assetType": "Model",
+      "creatorGroupId": "927479567",
+      "displayName": "Act2A_GerobakWarungRoboh_1996",
+      "moderationState": "Approved",
+      "state": "Active",
+      "triangles": 2268,
+      "dimensionsStuds": [
+        7.22,
+        6.24,
+        4.15
+      ],
+      "source": "build/meshes/gerobak_warung_roboh_1996_high.glb",
+      "recipe": "scripts/blender/pieces/act2a_patches_and_props.py"
+    }
+  }
+}

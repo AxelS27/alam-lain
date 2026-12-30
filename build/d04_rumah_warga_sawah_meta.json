@@ -1,0 +1,309 @@
+{
+  "asset": "d04_rumah_warga_sawah",
+  "totalTriangles": 11988,
+  "parts": [
+    {
+      "name": "d04_plinth_floor",
+      "triangles": 144,
+      "islands": 12,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 86.461,
+      "hasUV": true,
+      "dimensionsStuds": [
+        64.07,
+        41.03,
+        2.0
+      ]
+    },
+    {
+      "name": "d04_veranda",
+      "triangles": 636,
+      "islands": 53,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 1.937,
+      "hasUV": true,
+      "dimensionsStuds": [
+        33.92,
+        5.39,
+        8.32
+      ]
+    },
+    {
+      "name": "d04_wall_front",
+      "triangles": 456,
+      "islands": 38,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.799,
+      "hasUV": true,
+      "dimensionsStuds": [
+        38.68,
+        1.38,
+        11.5
+      ]
+    },
+    {
+      "name": "d04_wall_back",
+      "triangles": 552,
+      "islands": 46,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 8.394,
+      "hasUV": true,
+      "dimensionsStuds": [
+        38.68,
+        1.38,
+        11.5
+      ]
+    },
+    {
+      "name": "d04_wall_left",
+      "triangles": 408,
+      "islands": 34,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.73,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.38,
+        33.32,
+        11.53
+      ]
+    },
+    {
+      "name": "d04_wall_right",
+      "triangles": 276,
+      "islands": 23,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.101,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.38,
+        33.32,
+        11.53
+      ]
+    },
+    {
+      "name": "d04_wing_walls",
+      "triangles": 672,
+      "islands": 56,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 9.76,
+      "hasUV": true,
+      "dimensionsStuds": [
+        18.11,
+        21.3,
+        9.52
+      ]
+    },
+    {
+      "name": "d04_int_partitions",
+      "triangles": 420,
+      "islands": 35,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 3.534,
+      "hasUV": true,
+      "dimensionsStuds": [
+        14.42,
+        14.9,
+        10.93
+      ]
+    },
+    {
+      "name": "d04_roof_trusses",
+      "triangles": 1116,
+      "islands": 93,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 3.323,
+      "hasUV": true,
+      "dimensionsStuds": [
+        54.74,
+        30.92,
+        22.58
+      ]
+    },
+    {
+      "name": "d04_roof_main",
+      "triangles": 1492,
+      "islands": 125,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 29.668,
+      "hasUV": true,
+      "dimensionsStuds": [
+        45.32,
+        42.18,
+        16.88
+      ]
+    },
+    {
+      "name": "d04_roof_wing",
+      "triangles": 560,
+      "islands": 47,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 5.003,
+      "hasUV": true,
+      "dimensionsStuds": [
+        19.55,
+        24.13,
+        3.46
+      ]
+    },
+    {
+      "name": "d04_windows_roster",
+      "triangles": 5256,
+      "islands": 438,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 2.874,
+      "hasUV": true,
+      "dimensionsStuds": [
+        59.52,
+        33.82,
+        8.11
+      ]
+    }
+  ],
+  "trussClearance": {
+    "violations": 0,
+    "minMarginMainStuds": 0.491,
+    "minMarginWingStuds": 0.378
+  },
+  "coplanarOverlaps": 11,
+  "bboxBlenderStuds": {
+    "min": [
+      -22.66,
+      -24.48,
+      0.0
+    ],
+    "max": [
+      43.52,
+      18.65,
+      26.52
+    ],
+    "size": [
+      66.18,
+      43.13,
+      26.52
+    ],
+    "center": [
+      10.43,
+      -2.92,
+      13.26
+    ]
+  },
+  "doorways": {
+    "front_main_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        0.0,
+        -16.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        0.0,
+        6.12,
+        16.0
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        2.0,
+        16.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        0,
+        0,
+        1
+      ]
+    },
+    "east_wing_exit_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        38.0,
+        -5.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        38.0,
+        6.12,
+        5.0
+      ],
+      "roblox_floor_center_studs": [
+        38.0,
+        2.0,
+        5.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        1,
+        0,
+        0
+      ]
+    },
+    "interior_wing_archway": {
+      "kit_match": "OPEN_ARCHWAY_NO_DOOR",
+      "cutout_studs": [
+        7.5,
+        9.0
+      ],
+      "blender_center_studs": [
+        20.0,
+        -5.0,
+        6.5
+      ],
+      "roblox_center_studs": [
+        20.0,
+        6.5,
+        5.0
+      ],
+      "roblox_floor_center_studs": [
+        20.0,
+        2.0,
+        5.0
+      ]
+    },
+    "interior_bedroom_alcove_entry": {
+      "kit_match": "OPEN_ALCOVE_NO_DOOR",
+      "cutout_studs": [
+        6.0,
+        8.8
+      ],
+      "blender_center_studs": [
+        -5.5,
+        8.25,
+        6.4
+      ],
+      "roblox_center_studs": [
+        -5.5,
+        6.4,
+        -8.25
+      ],
+      "roblox_floor_center_studs": [
+        -5.5,
+        2.0,
+        -8.25
+      ]
+    }
+  },
+  "scaleStudToMeter": 0.28,
+  "blendPath": "d:\\Coding\\testing-gemini\\build\\d04_rumah_warga_sawah_master.blend",
+  "glbPath": "d:\\Coding\\testing-gemini\\build\\meshes\\d04_rumah_warga_sawah.glb",
+  "textureDir": "d:\\Coding\\testing-gemini\\build\\textures\\d04_rumah_warga_sawah",
+  "previewDir": "d:\\Coding\\testing-gemini\\build\\previews\\d04_rumah_warga_sawah"
+}

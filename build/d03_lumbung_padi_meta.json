@@ -1,0 +1,296 @@
+{
+  "asset": "d03_lumbung_padi",
+  "totalTriangles": 11148,
+  "parts": [
+    {
+      "name": "d03_plinth_floor",
+      "triangles": 144,
+      "islands": 12,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 94.125,
+      "hasUV": true,
+      "dimensionsStuds": [
+        66.7,
+        42.99,
+        2.0
+      ]
+    },
+    {
+      "name": "d03_veranda",
+      "triangles": 540,
+      "islands": 45,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 1.561,
+      "hasUV": true,
+      "dimensionsStuds": [
+        35.8,
+        5.38,
+        9.74
+      ]
+    },
+    {
+      "name": "d03_wall_front",
+      "triangles": 696,
+      "islands": 58,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 11.362,
+      "hasUV": true,
+      "dimensionsStuds": [
+        40.68,
+        1.42,
+        14.5
+      ]
+    },
+    {
+      "name": "d03_wall_back",
+      "triangles": 780,
+      "islands": 65,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 11.303,
+      "hasUV": true,
+      "dimensionsStuds": [
+        40.68,
+        1.42,
+        14.5
+      ]
+    },
+    {
+      "name": "d03_wall_left",
+      "triangles": 360,
+      "islands": 30,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 10.218,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.42,
+        35.36,
+        14.52
+      ]
+    },
+    {
+      "name": "d03_wall_right",
+      "triangles": 552,
+      "islands": 46,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 9.81,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.42,
+        35.36,
+        14.52
+      ]
+    },
+    {
+      "name": "d03_wing_walls",
+      "triangles": 780,
+      "islands": 65,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 11.369,
+      "hasUV": true,
+      "dimensionsStuds": [
+        18.12,
+        21.32,
+        11.02
+      ]
+    },
+    {
+      "name": "d03_int_platform_racks",
+      "triangles": 840,
+      "islands": 70,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 3.378,
+      "hasUV": true,
+      "dimensionsStuds": [
+        58.25,
+        27.55,
+        7.58
+      ]
+    },
+    {
+      "name": "d03_roof_trusses",
+      "triangles": 1092,
+      "islands": 91,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 5.144,
+      "hasUV": true,
+      "dimensionsStuds": [
+        55.28,
+        33.04,
+        26.06
+      ]
+    },
+    {
+      "name": "d03_roof_main",
+      "triangles": 1528,
+      "islands": 128,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 32.495,
+      "hasUV": true,
+      "dimensionsStuds": [
+        47.74,
+        44.54,
+        19.32
+      ]
+    },
+    {
+      "name": "d03_roof_wing",
+      "triangles": 560,
+      "islands": 47,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 5.12,
+      "hasUV": true,
+      "dimensionsStuds": [
+        19.64,
+        24.38,
+        4.57
+      ]
+    },
+    {
+      "name": "d03_vent_slats_windows",
+      "triangles": 2940,
+      "islands": 245,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 4.015,
+      "hasUV": true,
+      "dimensionsStuds": [
+        61.92,
+        35.62,
+        9.68
+      ]
+    },
+    {
+      "name": "d03_east_awning",
+      "triangles": 336,
+      "islands": 28,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 0.318,
+      "hasUV": true,
+      "dimensionsStuds": [
+        5.69,
+        12.56,
+        3.96
+      ]
+    }
+  ],
+  "coplanarOverlaps": 37,
+  "bboxBlenderStuds": {
+    "min": [
+      -41.2,
+      -25.44,
+      0.0
+    ],
+    "max": [
+      27.22,
+      19.86,
+      29.92
+    ],
+    "size": [
+      68.42,
+      45.3,
+      29.92
+    ],
+    "center": [
+      -6.99,
+      -2.79,
+      14.96
+    ]
+  },
+  "doorways": {
+    "front_main_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        0.0,
+        -17.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        0.0,
+        6.12,
+        17.0
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        2.0,
+        17.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        0,
+        0,
+        1
+      ]
+    },
+    "east_loading_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        21.0,
+        -2.0,
+        6.125
+      ],
+      "roblox_center_studs": [
+        21.0,
+        6.12,
+        2.0
+      ],
+      "roblox_floor_center_studs": [
+        21.0,
+        2.0,
+        2.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        1,
+        0,
+        0
+      ]
+    },
+    "interior_wing_archway": {
+      "kit_match": "OPEN_ARCHWAY_NO_DOOR",
+      "cutout_studs": [
+        8.0,
+        9.5
+      ],
+      "blender_center_studs": [
+        -21.0,
+        -2.0,
+        6.75
+      ],
+      "roblox_center_studs": [
+        -21.0,
+        6.75,
+        2.0
+      ],
+      "roblox_floor_center_studs": [
+        -21.0,
+        2.0,
+        2.0
+      ]
+    }
+  },
+  "scaleStudToMeter": 0.28,
+  "blendPath": "d:\\Coding\\testing-gemini\\build\\d03_lumbung_padi_master.blend",
+  "glbPath": "d:\\Coding\\testing-gemini\\build\\meshes\\d03_lumbung_padi.glb",
+  "textureDir": "d:\\Coding\\testing-gemini\\build\\textures\\d03_lumbung_padi",
+  "previewDir": "d:\\Coding\\testing-gemini\\build\\previews\\d03_lumbung_padi"
+}

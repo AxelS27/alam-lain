@@ -1,0 +1,268 @@
+{
+  "asset": "d02_rumah_tani_selatan",
+  "totalTriangles": 8260,
+  "parts": [
+    {
+      "name": "d02_plinth_floor",
+      "triangles": 120,
+      "islands": 10,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 58.999,
+      "hasUV": true,
+      "dimensionsStuds": [
+        39.1,
+        45.48,
+        1.8
+      ]
+    },
+    {
+      "name": "d02_veranda",
+      "triangles": 420,
+      "islands": 35,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 0.942,
+      "hasUV": true,
+      "dimensionsStuds": [
+        29.76,
+        4.7,
+        8.9
+      ]
+    },
+    {
+      "name": "d02_wall_front",
+      "triangles": 372,
+      "islands": 31,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.492,
+      "hasUV": true,
+      "dimensionsStuds": [
+        36.68,
+        1.4,
+        11.0
+      ]
+    },
+    {
+      "name": "d02_wall_back",
+      "triangles": 516,
+      "islands": 43,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.311,
+      "hasUV": true,
+      "dimensionsStuds": [
+        36.68,
+        1.4,
+        11.0
+      ]
+    },
+    {
+      "name": "d02_wall_left",
+      "triangles": 444,
+      "islands": 37,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.466,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.4,
+        33.36,
+        11.02
+      ]
+    },
+    {
+      "name": "d02_wall_right",
+      "triangles": 444,
+      "islands": 37,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 7.466,
+      "hasUV": true,
+      "dimensionsStuds": [
+        1.4,
+        33.36,
+        11.02
+      ]
+    },
+    {
+      "name": "d02_int_partition_bale",
+      "triangles": 744,
+      "islands": 62,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 4.563,
+      "hasUV": true,
+      "dimensionsStuds": [
+        36.92,
+        26.98,
+        9.35
+      ]
+    },
+    {
+      "name": "d02_roof_trusses",
+      "triangles": 876,
+      "islands": 73,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 3.352,
+      "hasUV": true,
+      "dimensionsStuds": [
+        37.04,
+        31.04,
+        21.08
+      ]
+    },
+    {
+      "name": "d02_roof_main",
+      "triangles": 1384,
+      "islands": 116,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 25.828,
+      "hasUV": true,
+      "dimensionsStuds": [
+        43.74,
+        41.82,
+        14.9
+      ]
+    },
+    {
+      "name": "d02_back_awning",
+      "triangles": 360,
+      "islands": 30,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 0.324,
+      "hasUV": true,
+      "dimensionsStuds": [
+        13.76,
+        5.49,
+        3.48
+      ]
+    },
+    {
+      "name": "d02_windows_trim",
+      "triangles": 2580,
+      "islands": 215,
+      "invertedIslands": 0,
+      "nonManifoldEdges": 0,
+      "signedVolumeM3": 2.467,
+      "hasUV": true,
+      "dimensionsStuds": [
+        40.12,
+        34.12,
+        6.48
+      ]
+    }
+  ],
+  "coplanarOverlaps": 16,
+  "bboxBlenderStuds": {
+    "min": [
+      -21.87,
+      -24.08,
+      0.0
+    ],
+    "max": [
+      21.87,
+      22.02,
+      24.72
+    ],
+    "size": [
+      43.74,
+      46.1,
+      24.72
+    ],
+    "center": [
+      0.0,
+      -1.03,
+      12.36
+    ]
+  },
+  "doorways": {
+    "front_main_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        0.0,
+        -16.0,
+        5.925
+      ],
+      "roblox_center_studs": [
+        0.0,
+        5.92,
+        16.0
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        1.8,
+        16.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        0,
+        0,
+        1
+      ]
+    },
+    "rear_kitchen_door": {
+      "kit_match": "Door_Wood_Plank_1996",
+      "cutout_studs": [
+        5.1,
+        8.25
+      ],
+      "blender_center_studs": [
+        0.0,
+        16.0,
+        5.925
+      ],
+      "roblox_center_studs": [
+        0.0,
+        5.92,
+        -16.0
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        1.8,
+        -16.0
+      ],
+      "wall_thickness_studs": 1.0,
+      "normal_out_roblox": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "interior_partition_archway": {
+      "kit_match": "OPEN_ARCHWAY_NO_DOOR",
+      "cutout_studs": [
+        7.5,
+        8.8
+      ],
+      "blender_center_studs": [
+        0.0,
+        3.5,
+        6.2
+      ],
+      "roblox_center_studs": [
+        0.0,
+        6.2,
+        -3.5
+      ],
+      "roblox_floor_center_studs": [
+        0.0,
+        1.8,
+        -3.5
+      ]
+    }
+  },
+  "scaleStudToMeter": 0.28,
+  "blendPath": "d:\\Coding\\testing-gemini\\build\\d02_rumah_tani_selatan_master.blend",
+  "glbPath": "d:\\Coding\\testing-gemini\\build\\meshes\\d02_rumah_tani_selatan.glb",
+  "textureDir": "d:\\Coding\\testing-gemini\\build\\textures\\d02_rumah_tani_selatan",
+  "previewDir": "d:\\Coding\\testing-gemini\\build\\previews\\d02_rumah_tani_selatan"
+}

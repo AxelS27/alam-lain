@@ -1,0 +1,152 @@
+{
+  "blend": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\PR_Camera1996_master.blend",
+  "summary": {
+    "tris_by_lod": {
+      "0": 3428,
+      "1": 1054
+    },
+    "fail": [],
+    "warn": []
+  },
+  "objects": [
+    {
+      "name": "PR_Camera1996_Main_LOD0",
+      "type": "MESH",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "tris_evaluated": 3012,
+        "verts_evaluated": 1570,
+        "verts": 1570,
+        "faces": 3012,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "islands": 32,
+        "uv_loops_outside_0_1": 0,
+        "materials": [
+          "MAT_Camera1996_Main"
+        ],
+        "modifiers": []
+      }
+    },
+    {
+      "name": "PR_Camera1996_Glass_LOD0",
+      "type": "MESH",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "tris_evaluated": 372,
+        "verts_evaluated": 190,
+        "verts": 190,
+        "faces": 372,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "islands": 2,
+        "uv_loops_outside_0_1": 0,
+        "materials": [
+          "MAT_LensGlass"
+        ],
+        "modifiers": []
+      }
+    },
+    {
+      "name": "PR_Camera1996_FlashWindow_LOD0",
+      "type": "MESH",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "tris_evaluated": 44,
+        "verts_evaluated": 24,
+        "verts": 24,
+        "faces": 44,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "islands": 1,
+        "uv_loops_outside_0_1": 0,
+        "materials": [
+          "MAT_FlashFresnel"
+        ],
+        "modifiers": []
+      }
+    },
+    {
+      "name": "PR_Camera1996_Main_LOD1",
+      "type": "MESH",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "tris_evaluated": 1054,
+        "verts_evaluated": 591,
+        "verts": 591,
+        "faces": 1054,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "islands": 32,
+        "uv_loops_outside_0_1": 0,
+        "materials": [
+          "MAT_Camera1996_Main"
+        ],
+        "modifiers": []
+      }
+    },
+    {
+      "name": "COL_Camera1996",
+      "type": "MESH",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "tris_evaluated": 68,
+        "verts_evaluated": 40,
+        "verts": 40,
+        "faces": 68,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "islands": 3,
+        "uv_loops_outside_0_1": 0,
+        "materials": [
+          "MAT_Camera1996_Main"
+        ],
+        "modifiers": []
+      }
+    },
+    {
+      "name": "SOCKET_grip",
+      "type": "SOCKET",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "parent": "PR_Camera1996_Main_LOD0",
+        "parent_bone": null,
+        "props": {
+          "owner": "phase:04_topology"
+        }
+      }
+    },
+    {
+      "name": "SOCKET_lens",
+      "type": "SOCKET",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "parent": "PR_Camera1996_Main_LOD0",
+        "parent_bone": null,
+        "props": {
+          "owner": "phase:04_topology"
+        }
+      }
+    },
+    {
+      "name": "SOCKET_flash",
+      "type": "SOCKET",
+      "warn": [],
+      "fail": [],
+      "info": {
+        "parent": "PR_Camera1996_Main_LOD0",
+        "parent_bone": null,
+        "props": {
+          "owner": "phase:04_topology"
+        }
+      }
+    }
+  ]
+}

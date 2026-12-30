@@ -1,0 +1,53 @@
+{
+  "mapName": "desa_wening_01",
+  "era": "early_2000s_central_java",
+  "genre": "psychological_horror_exploration",
+  "visualTarget": "grounded_semi_realistic_java",
+  "terrainMode": "hybrid_roblox_smooth_terrain_plus_graybox",
+  "playerCount": [1, 4],
+  "worldOrigin": [1100, 0, -480],
+  "worldSizeStuds": [1152, 960],
+  "cellSizeStuds": 12,
+  "gridWidth": 96,
+  "gridDepth": 80,
+  "destructible": false,
+  "spawns": [
+    { "id": "Spawn_GerbangWening", "worldPos": [1120, 8, -24], "role": "Intro Spawn" },
+    { "id": "Spawn_FamilyHouse", "worldPos": [1395, 1, 148], "role": "Safe Hub Reference" }
+  ],
+  "landmarks": [
+    { "id": "L01_GerbangWening", "worldPos": [1155, 8, -24] },
+    { "id": "L02_VillageSquare", "worldPos": [1615, 0, 12] },
+    { "id": "L03_OldBanyan", "worldPos": [1595, 5, -215] },
+    { "id": "L04_OldCemetery", "worldPos": [1670, 13, -415] },
+    { "id": "L05_RiverConcreteBridge", "worldPos": [1992, 0, -24] },
+    { "id": "L06_RiverBambooFootbridge", "worldPos": [1972, -2, 255] },
+    { "id": "L07_RiverWashingArea", "worldPos": [1935, -3, 135] },
+    { "id": "L08_ForbiddenRuins", "worldPos": [2025, 18, -385] }
+  ],
+  "buildings": [
+    { "id": "B01_FamilyHouse", "role": "Family House (Safe Hub)", "style": "limasan", "shape": "L", "stories": 2, "enterable": true, "worldPos": [1395, 185], "sizeStuds": [60, 48], "rotDeg": 172, "rooms": ["Porch","Living","Bedrooms(3)","Bathrooms(2)","Kitchen","WingRoom","Stairs","Balcony"] },
+    { "id": "B02_Pendopo", "role": "Village Pavilion", "style": "pendopo", "shape": "pavilion", "stories": 1, "enterable": true, "worldPos": [1615, -50], "sizeStuds": [64, 46], "rotDeg": 6 },
+    { "id": "B03_Musholla", "role": "Modest Mosque", "style": "musholla", "shape": "rect", "stories": 1, "enterable": true, "worldPos": [1775, 62], "sizeStuds": [52, 48], "rotDeg": -82 },
+    { "id": "B04_WarungBuSari", "role": "2-Story Village Warung", "style": "warung_brick", "shape": "L", "stories": 2, "enterable": true, "worldPos": [1430, 28], "sizeStuds": [50, 44], "rotDeg": 165 },
+    { "id": "B05_PosRonda", "role": "Watch Post West", "style": "pos_ronda", "shape": "compact", "stories": 1, "enterable": true, "worldPos": [1495, -75], "sizeStuds": [18, 18], "rotDeg": 12 },
+    { "id": "B06_JogloLurah", "role": "2-Story Grand Joglo", "style": "joglo", "shape": "U", "stories": 2, "enterable": true, "worldPos": [1515, 105], "sizeStuds": [60, 50], "rotDeg": 176 },
+    { "id": "B07_JogloSesepuh", "role": "Older Northern Joglo", "style": "joglo_old", "shape": "U", "stories": 2, "enterable": true, "worldPos": [1705, -180], "sizeStuds": [58, 46], "rotDeg": 8 },
+    { "id": "B08_LimasanTimur", "role": "2-Story Eastern Limasan", "style": "limasan", "shape": "L", "stories": 2, "enterable": true, "worldPos": [1845, -82], "sizeStuds": [54, 44], "rotDeg": 15 },
+    { "id": "B09_RumahBataUtara", "role": "2-Story North Brick", "style": "brick", "shape": "L", "stories": 2, "enterable": true, "worldPos": [1315, -170], "sizeStuds": [52, 44], "rotDeg": -10 },
+    { "id": "B10_RumahTigaLantai", "role": "3-Story Lookout House", "style": "brick", "shape": "rect", "stories": 3, "enterable": true, "worldPos": [1785, -115], "sizeStuds": [54, 46], "rotDeg": 6 },
+    { "id": "B11_RumahBataSelatan", "role": "2-Story South Brick", "style": "brick", "shape": "L", "stories": 2, "enterable": true, "worldPos": [1635, 175], "sizeStuds": [54, 46], "rotDeg": 170 },
+    { "id": "B12_RumahKayuBarat", "role": "West Slope Wooden House", "style": "wooden", "shape": "rect", "stories": 1, "enterable": true, "worldPos": [1245, -82], "sizeStuds": [52, 44], "rotDeg": 18 },
+    { "id": "B13_RumahKayuSungai", "role": "Riverside Wooden House", "style": "wooden", "shape": "L", "stories": 1, "enterable": true, "worldPos": [1845, 135], "sizeStuds": [52, 44], "rotDeg": -78 },
+    { "id": "B14_WarungKopi", "role": "2-Story Bridge Warung", "style": "warung_wood", "shape": "rect", "stories": 2, "enterable": true, "worldPos": [2080, 20], "sizeStuds": [48, 42], "rotDeg": 168 },
+    { "id": "B15_SDDesa", "role": "Village School (3 Classrooms)", "style": "school", "shape": "long", "stories": 1, "enterable": true, "worldPos": [1435, -168], "sizeStuds": [92, 36], "rotDeg": -6 },
+    { "id": "B16_BalaiDesa", "role": "2-Story Village Office", "style": "limasan", "shape": "rect", "stories": 2, "enterable": true, "worldPos": [1705, -68], "sizeStuds": [54, 44], "rotDeg": -8 },
+    { "id": "B17_BengkelMotor", "role": "2-Story Motorbike Shop", "style": "warung_wood", "shape": "rect", "stories": 2, "enterable": true, "worldPos": [1335, -92], "sizeStuds": [48, 40], "rotDeg": 14 },
+    { "id": "B18_RumahTigaLantaiB", "role": "3-Story West Brick House", "style": "brick", "shape": "rect", "stories": 3, "enterable": true, "worldPos": [1285, 32], "sizeStuds": [52, 44], "rotDeg": 186 },
+    { "id": "B19_RumahKayuTengah", "role": "Alley Wooden House", "style": "wooden", "shape": "rect", "stories": 1, "enterable": true, "worldPos": [1700, 125], "sizeStuds": [50, 42], "rotDeg": -168 },
+    { "id": "B20_RumahLimasanUtara", "role": "North Edge Limasan", "style": "limasan", "shape": "L", "stories": 1, "enterable": true, "worldPos": [1535, -195], "sizeStuds": [54, 44], "rotDeg": 4 },
+    { "id": "B21_PosRondaTimur", "role": "Watch Post East", "style": "pos_ronda", "shape": "compact", "stories": 1, "enterable": true, "worldPos": [1880, 28], "sizeStuds": [18, 18], "rotDeg": -15 },
+    { "id": "B22_GubukSawah_A", "role": "Rice Field Hut West", "style": "gubuk", "shape": "compact", "stories": 1, "enterable": true, "worldPos": [1470, 295], "sizeStuds": [18, 18], "rotDeg": 22 },
+    { "id": "B23_GubukSawah_B", "role": "Rice Field Hut East", "style": "gubuk", "shape": "compact", "stories": 1, "enterable": true, "worldPos": [1725, 320], "sizeStuds": [18, 18], "rotDeg": -18 }
+  ]
+}

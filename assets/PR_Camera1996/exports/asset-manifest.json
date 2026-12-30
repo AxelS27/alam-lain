@@ -1,0 +1,198 @@
+{
+  "asset": "PR_Camera1996",
+  "generated": "2026-12-10T17:19:15",
+  "blender": "5.3.0",
+  "source": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\PR_Camera1996_baked.blend",
+  "target_engine": "roblox",
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0,
+    "authoring_up": "Z",
+    "authoring_forward": "-Y",
+    "export_up": "Y",
+    "export_forward": "+Z",
+    "note": "glTF converts Z up to Y up; a subject facing -Y in Blender faces +Z in glTF"
+  },
+  "target_height_m": 0.127,
+  "bounds_m": {
+    "min": [
+      -0.0751,
+      -0.0752,
+      0.0
+    ],
+    "max": [
+      0.0751,
+      0.0218,
+      0.127
+    ],
+    "size": [
+      0.1502,
+      0.097,
+      0.127
+    ]
+  },
+  "files": {
+    "all": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\exports\\PR_Camera1996.glb"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "objects": [
+        "PR_Camera1996_Main_LOD0",
+        "PR_Camera1996_Glass_LOD0",
+        "PR_Camera1996_FlashWindow_LOD0"
+      ],
+      "tris": 3428
+    }
+  ],
+  "materials": [
+    "MAT_Camera1996_Main",
+    "MAT_FlashFresnel",
+    "MAT_LensGlass",
+    "PR_Camera1996_Main_baked"
+  ],
+  "textures": [
+    {
+      "name": "PR_Camera1996_Main_basecolor",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB",
+      "packed": false,
+      "filepath": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_basecolor.png"
+    },
+    {
+      "name": "PR_Camera1996_Main_roughness",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "packed": false,
+      "filepath": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_roughness.png"
+    },
+    {
+      "name": "PR_Camera1996_Main_metallic",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "packed": false,
+      "filepath": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_metallic.png"
+    },
+    {
+      "name": "PR_Camera1996_Main_normal",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color",
+      "packed": false,
+      "filepath": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_normal.png"
+    }
+  ],
+  "texture_contract": {
+    "basecolor": "sRGB",
+    "normal": "Non-Color, tangent space, OpenGL +Y",
+    "roughness": "Non-Color",
+    "metallic": "Non-Color",
+    "ao": "Non-Color",
+    "packed_channels": "none by default; document any ORM packing here"
+  },
+  "skeleton": [],
+  "sockets": [
+    {
+      "name": "SOCKET_grip",
+      "parent": "PR_Camera1996_Main_LOD0",
+      "parent_bone": null,
+      "world_location": [
+        -0.056,
+        0.002,
+        0.036
+      ],
+      "world_rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "axes": "local +Y forward of the attachment, +Z up",
+      "props": {
+        "owner": "phase:04_topology"
+      }
+    },
+    {
+      "name": "SOCKET_lens",
+      "parent": "PR_Camera1996_Main_LOD0",
+      "parent_bone": null,
+      "world_location": [
+        0.0048,
+        -0.0752,
+        0.0338
+      ],
+      "world_rotation_deg": [
+        0.0,
+        -0.0,
+        -180.0
+      ],
+      "axes": "local +Y forward of the attachment, +Z up",
+      "props": {
+        "owner": "phase:04_topology"
+      }
+    },
+    {
+      "name": "SOCKET_flash",
+      "parent": "PR_Camera1996_Main_LOD0",
+      "parent_bone": null,
+      "world_location": [
+        0.0048,
+        -0.0301,
+        0.1157
+      ],
+      "world_rotation_deg": [
+        0.0,
+        -0.0,
+        -180.0
+      ],
+      "axes": "local +Y forward of the attachment, +Z up",
+      "props": {
+        "owner": "phase:04_topology"
+      }
+    }
+  ],
+  "colliders": [
+    {
+      "name": "COL_Camera1996",
+      "shape": "mesh",
+      "tris": 68,
+      "bounds_m": {
+        "min": [
+          -0.0708,
+          -0.0752,
+          0.0
+        ],
+        "max": [
+          0.0708,
+          0.0176,
+          0.127
+        ],
+        "size": [
+          0.1416,
+          0.0928,
+          0.127
+        ]
+      }
+    }
+  ],
+  "animation_contract": "animation-contract.json",
+  "inferred_from_no_reference": [
+    "underside baseplate flat; left-side body symmetric to right side; top deck exact layout inferred from front/back/3-4 views"
+  ],
+  "dependencies": [
+    "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_basecolor.png",
+    "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_roughness.png",
+    "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_metallic.png",
+    "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\textures\\PR_Camera1996_Main_normal.png"
+  ]
+}

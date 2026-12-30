@@ -1,0 +1,35 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python / OS / Scratch
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+.asphalt-debug/
+tmp/
+scratch/
+
+# Blender autosave & backups anywhere in repo
+*.blend1
+*.blend2
+*.blend3
+
+# Heavy local build/ binary caches (already uploaded to Roblox Group 927479567
+# and reproducible via scripts/blender/). Keep build/*.json and build/generated/.
+build/textures/
+build/audio/
+build/meshes/
+build/previews/
+build/renders/
+build/blend/
+build/*.blend
+build/*.wav
+build/*.ogg
+build/*.mp3

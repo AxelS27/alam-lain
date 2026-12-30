@@ -1,0 +1,76 @@
+{
+  "blend": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\PR_Camera1996_baked.blend",
+  "mode": "material",
+  "engine": "cycles",
+  "bbox_min": [
+    -0.07508009672164917,
+    -0.07519999891519547,
+    0.0
+  ],
+  "bbox_max": [
+    0.07508009672164917,
+    0.021800000220537186,
+    0.12700000405311584
+  ],
+  "size_xyz": [
+    0.15016019344329834,
+    0.09700000286102295,
+    0.12700000405311584
+  ],
+  "objects": [
+    "PR_Camera1996_Main_LOD0",
+    "PR_Camera1996_Glass_LOD0",
+    "PR_Camera1996_FlashWindow_LOD0"
+  ],
+  "renders": {
+    "front": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\05_materials\\material_front.png",
+      "az_el_lens": [
+        0,
+        0,
+        0
+      ],
+      "distance": 4.0485000014305115
+    },
+    "side": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\05_materials\\material_side.png",
+      "az_el_lens": [
+        90,
+        0,
+        0
+      ],
+      "distance": 4.075080096721649
+    },
+    "back": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\05_materials\\material_back.png",
+      "az_el_lens": [
+        180,
+        0,
+        0
+      ],
+      "distance": 4.0485000014305115
+    },
+    "threequarter": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\05_materials\\material_threequarter.png",
+      "az_el_lens": [
+        35,
+        15,
+        50
+      ],
+      "distance": 0.3279241868294775
+    },
+    "ref": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\05_materials\\material_ref.png",
+      "az_el_lens": [
+        32.0,
+        18.0,
+        55.0
+      ],
+      "distance": 0.35740842379163945
+    },
+    "gameplay": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\05_materials\\material_gameplay_128px.png",
+      "subject_px": 128
+    }
+  }
+}

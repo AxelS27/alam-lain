@@ -1,0 +1,93 @@
+{
+  "blend": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\PR_Camera1996_master.blend",
+  "mode": "clay",
+  "engine": "workbench",
+  "bbox_min": [
+    -0.07524999976158142,
+    -0.0754999965429306,
+    0.0
+  ],
+  "bbox_max": [
+    0.07524999976158142,
+    0.020400000736117363,
+    0.12700000405311584
+  ],
+  "size_xyz": [
+    0.15049999952316284,
+    0.09589999914169312,
+    0.12700000405311584
+  ],
+  "objects": [
+    "PR_Camera1996_Body_BLK",
+    "PR_Camera1996_FilmBack_BLK",
+    "PR_Camera1996_Prism_BLK",
+    "PR_Camera1996_Eyepiece_BLK",
+    "PR_Camera1996_HotShoe_BLK",
+    "PR_Camera1996_FlashStalk_BLK",
+    "PR_Camera1996_Flash_BLK",
+    "PR_Camera1996_LensBase_BLK",
+    "PR_Camera1996_LensFocus_BLK",
+    "PR_Camera1996_LensFront_BLK",
+    "PR_Camera1996_RewindBase_BLK",
+    "PR_Camera1996_RewindKnob_BLK",
+    "PR_Camera1996_RewindCrank_BLK",
+    "PR_Camera1996_ShutterDial_BLK",
+    "PR_Camera1996_ShutterBtn_BLK",
+    "PR_Camera1996_ShutterTop_BLK",
+    "PR_Camera1996_StrapLug_L_BLK",
+    "PR_Camera1996_StrapRing_L_BLK",
+    "PR_Camera1996_StrapLug_R_BLK",
+    "PR_Camera1996_StrapRing_R_BLK"
+  ],
+  "renders": {
+    "front": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\02_blockout\\clay_front.png",
+      "az_el_lens": [
+        0,
+        0,
+        0
+      ],
+      "distance": 4.047949999570847
+    },
+    "side": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\02_blockout\\clay_side.png",
+      "az_el_lens": [
+        90,
+        0,
+        0
+      ],
+      "distance": 4.075249999761581
+    },
+    "back": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\02_blockout\\clay_back.png",
+      "az_el_lens": [
+        180,
+        0,
+        0
+      ],
+      "distance": 4.047949999570847
+    },
+    "threequarter": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\02_blockout\\clay_threequarter.png",
+      "az_el_lens": [
+        35,
+        15,
+        50
+      ],
+      "distance": 0.32729120816414553
+    },
+    "ref": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\02_blockout\\clay_ref.png",
+      "az_el_lens": [
+        328.0,
+        18.0,
+        55.0
+      ],
+      "distance": 0.3566417459450248
+    },
+    "gameplay": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\02_blockout\\clay_gameplay_128px.png",
+      "subject_px": 128
+    }
+  }
+}

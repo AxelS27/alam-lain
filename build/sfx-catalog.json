@@ -1,0 +1,1302 @@
+{
+  "_meta": {
+    "project": "Desa Jagad Liya (1996)",
+    "policy": "Verified Creator Store foley only (prefer ProSoundEffects / APMOfficial). Never synthesize SFX or NPC TTS unless explicitly requested.",
+    "totalVerifiedSounds": 108
+  },
+  "categories": {
+    "ambience_weather": [
+      {
+        "soundId": "rbxassetid://9120018411",
+        "category": "ambience_weather",
+        "label": "AUDIO_DIST_RUMBLE",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "80.9s Distant Rolling Thunder Rumble"
+      },
+      {
+        "soundId": "rbxassetid://9112857764",
+        "category": "ambience_weather",
+        "label": "AUDIO_DRIZZLE",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "48.9s Porch Drizzle / Light Rain Loop"
+      },
+      {
+        "soundId": "rbxassetid://9112853422",
+        "category": "ambience_weather",
+        "label": "AUDIO_HEAVY_RAIN_1",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "46.0s Tropical Heavy Rainfall Loop 1"
+      },
+      {
+        "soundId": "rbxassetid://9112853563",
+        "category": "ambience_weather",
+        "label": "AUDIO_HEAVY_RAIN_2",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "63.9s Tropical Heavy Rainfall Loop 2"
+      },
+      {
+        "soundId": "rbxassetid://9118033647",
+        "category": "ambience_weather",
+        "label": "AUDIO_ROOF_METAL",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "67.3s Rain on Metal/Tin Roof Interior"
+      },
+      {
+        "soundId": "rbxassetid://9112853287",
+        "category": "ambience_weather",
+        "label": "AUDIO_ROOF_PATTER",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "41.0s Interior Heavy Rain on Roof Loop"
+      },
+      {
+        "soundId": "rbxassetid://9114244841",
+        "category": "ambience_weather",
+        "label": "CEMETERY_GHOST_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Core.WorldBarrierController"
+        ],
+        "notes": "99.5s Ethereal Ghostly Low Ambience"
+      },
+      {
+        "soundId": "rbxassetid://9114625745",
+        "category": "ambience_weather",
+        "label": "CEMETERY_WIND_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController"
+        ],
+        "notes": "66.0s Spooky Eerie Graveyard Wind"
+      },
+      {
+        "soundId": "rbxassetid://9112764891",
+        "category": "ambience_weather",
+        "label": "CRICKETS_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController"
+        ],
+        "notes": "63.5s Night Crickets"
+      },
+      {
+        "soundId": "rbxassetid://9125609743",
+        "category": "ambience_weather",
+        "label": "ClockAmbientTick",
+        "looped": true,
+        "lengthSec": 1.29,
+        "recommendedVolume": 0.07,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "Workspace.MapBlockout.Buildings.B18_RumahTigaLantaiB.Act1IntroNodes.JamDindingKamar.ClockAmbientTick",
+          "ServerScriptService.Services.MotorcycleService",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController",
+          "StarterPlayer.StarterPlayerScripts.UI.DialogueController"
+        ],
+        "notes": "Live Studio Sound instance (ClockAmbientTick)"
+      },
+      {
+        "soundId": "rbxassetid://8966275754",
+        "category": "ambience_weather",
+        "label": "ClockTickSFX",
+        "looped": true,
+        "lengthSec": 16,
+        "recommendedVolume": 0.14,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "Workspace.MapBlockout.Buildings.B18_RumahTigaLantaiB.Act1IntroNodes.JamDindingKamar.ClockTickSFX"
+        ],
+        "notes": "Live Studio Sound instance (ClockTickSFX)"
+      },
+      {
+        "soundId": "rbxassetid://9043347008",
+        "category": "ambience_weather",
+        "label": "PrologueCutsceneController",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController",
+          "StarterPlayer.StarterPlayerScripts.Systems.HTRadioController"
+        ],
+        "notes": "Keep the creepy eerie howl/moan ambience (\"rbxassetid://9043347008\") layered with the \"Rakaaa...\" TTS call!"
+      },
+      {
+        "soundId": "rbxassetid://130093066487634",
+        "category": "ambience_weather",
+        "label": "RAIN_STREAK_TEX",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "Tapered luminous rain streak"
+      },
+      {
+        "soundId": "rbxassetid://9112832288",
+        "category": "ambience_weather",
+        "label": "SFX_VALLEY_WIND",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "ProSoundEffects Mountain Birds & Valley Air loop"
+      },
+      {
+        "soundId": "rbxassetid://107500464220825",
+        "category": "ambience_weather",
+        "label": "SPLASH_TEX",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "Water crown/ripple splash"
+      },
+      {
+        "soundId": "rbxassetid://9112775629",
+        "category": "ambience_weather",
+        "label": "SUB_DRONE_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "36.0s Eerie Presence Low-End Rumble"
+      },
+      {
+        "soundId": "rbxassetid://9120020225",
+        "category": "ambience_weather",
+        "label": "ThunderCrack",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Huge Lightning Crack + Rumble Tail 1"
+      },
+      {
+        "soundId": "rbxassetid://134703273476212",
+        "category": "ambience_weather",
+        "label": "WATER_SPLASH_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.WorldBarrierController"
+        ],
+        "notes": "Verified dark water stream rush (AmbienceController)"
+      },
+      {
+        "soundId": "rbxassetid://9114057104",
+        "category": "ambience_weather",
+        "label": "WIND_GUST_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Core.RainController"
+        ],
+        "notes": "37.4s Whistling Light Wind Gusts"
+      },
+      {
+        "soundId": "rbxassetid://9114496277",
+        "category": "ambience_weather",
+        "label": "id",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "Slow w"
+      },
+      {
+        "soundId": "rbxassetid://9120918534",
+        "category": "ambience_weather",
+        "label": "id",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController"
+        ],
+        "notes": "Distan"
+      },
+      {
+        "soundId": "rbxassetid://9125562923",
+        "category": "ambience_weather",
+        "label": "id",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController"
+        ],
+        "notes": "Wood f"
+      },
+      {
+        "soundId": "rbxassetid://9125563505",
+        "category": "ambience_weather",
+        "label": "id",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController"
+        ],
+        "notes": "Wood f"
+      }
+    ],
+    "camera_inspect_ui": [
+      {
+        "soundId": "rbxassetid://9113025558",
+        "category": "camera_inspect_ui",
+        "label": "ShutterSound",
+        "looped": false,
+        "lengthSec": 2.59,
+        "recommendedVolume": 0.85,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.ItemTemplates.Camera35mm.Handle.ShutterSound"
+        ],
+        "notes": "Live Studio Sound instance (ShutterSound)"
+      },
+      {
+        "soundId": "rbxassetid://9113824106",
+        "category": "camera_inspect_ui",
+        "label": "inspectOpenSfx",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.InspectController"
+        ],
+        "notes": "local inspectOpenSfx = makeInspectSfx(\"InspectOpen\", \"rbxassetid://9113824106\", 0.65, 1.25)"
+      }
+    ],
+    "chores_foley": [
+      {
+        "soundId": "rbxassetid://9113592940",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Broom Hits 1"
+      },
+      {
+        "soundId": "rbxassetid://9113596014",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Brush Scrub Rubbing On Wood 3"
+      },
+      {
+        "soundId": "rbxassetid://9113597177",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Brush Scrub Rubbing On Wood Floor 3"
+      },
+      {
+        "soundId": "rbxassetid://9114518077",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Foliage Movement 1 (Leaves Crunch)"
+      },
+      {
+        "soundId": "rbxassetid://9117075371",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Newspaper Flutter 8"
+      },
+      {
+        "soundId": "rbxassetid://9117077081",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Newspaper Flutter 30"
+      },
+      {
+        "soundId": "rbxassetid://9117187117",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Paint Canvas 5 (Dry Brush Strokes)"
+      },
+      {
+        "soundId": "rbxassetid://9120871244",
+        "category": "chores_foley",
+        "label": "id",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Wood Drop Wooden Log Fall 2"
+      },
+      {
+        "soundId": "rbxassetid://9114514958",
+        "category": "chores_foley",
+        "label": "layerId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController"
+        ],
+        "notes": "ProSoundEffects: Foliage Crunchy Leaf Rustle 2"
+      },
+      {
+        "soundId": "rbxassetid://9114518386",
+        "category": "chores_foley",
+        "label": "layerId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.WarungSweepController",
+          "StarterPlayer.StarterPlayerScripts.Systems.FuelFillController"
+        ],
+        "notes": "ProSoundEffects: Foliage Movement 4 (Light Rustle)"
+      }
+    ],
+    "doors_wood": [
+      {
+        "soundId": "rbxassetid://9120839870",
+        "category": "doors_wood",
+        "label": "DOOR_CLOSE_SOUND_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.Act1IntroService",
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController"
+        ],
+        "notes": "local DOOR_CLOSE_SOUND_ID = \"rbxassetid://9120839870\""
+      },
+      {
+        "soundId": "rbxassetid://9120918417",
+        "category": "doors_wood",
+        "label": "DOOR_KNOCK_SOUND_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.Act1IntroService",
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController",
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController"
+        ],
+        "notes": "local DOOR_KNOCK_SOUND_ID = \"rbxassetid://9120918417\""
+      },
+      {
+        "soundId": "rbxassetid://9120839010",
+        "category": "doors_wood",
+        "label": "DOOR_OPEN_SOUND_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.Act1IntroService",
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController",
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController"
+        ],
+        "notes": "local DOOR_OPEN_SOUND_ID = \"rbxassetid://9120839010\""
+      },
+      {
+        "soundId": "rbxassetid://9120885006",
+        "category": "doors_wood",
+        "label": "DoorController",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController"
+        ],
+        "notes": "Wood Hit Giant Wood Beam Dull Thuds 1 (ProSoundEffects)"
+      },
+      {
+        "soundId": "rbxassetid://9120885468",
+        "category": "doors_wood",
+        "label": "DoorController",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController"
+        ],
+        "notes": "Wood Hit Giant Wood Beam Dull Thuds 7 (ProSoundEffects)"
+      },
+      {
+        "soundId": "rbxassetid://9120918492",
+        "category": "doors_wood",
+        "label": "DoorController",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController"
+        ],
+        "notes": "Wood Knock Knocking On Wooden Door 4 (ProSoundEffects)"
+      },
+      {
+        "soundId": "rbxassetid://9126267420",
+        "category": "doors_wood",
+        "label": "DoorController",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController"
+        ],
+        "notes": "Wood Hit Giant Wood Beam Dull Thuds 11 (ProSoundEffects)"
+      },
+      {
+        "soundId": "rbxassetid://9116684884",
+        "category": "doors_wood",
+        "label": "GUBUK_RATTLE_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.DoorController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController"
+        ],
+        "notes": "Metal Impacts Multiple Hits Rattles 5 (ProSoundEffects)"
+      },
+      {
+        "soundId": "rbxassetid://9112795583",
+        "category": "doors_wood",
+        "label": "INDOOR_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.AmbienceController"
+        ],
+        "notes": "122.5s Hollow Horror Room Tone"
+      },
+      {
+        "soundId": "rbxassetid://242135745",
+        "category": "doors_wood",
+        "label": "LOCK_RATTLE_SOUND_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.Act1IntroService",
+          "ReplicatedStorage.Shared.RadioData",
+          "StarterPlayer.StarterPlayerScripts.Systems.FlashlightController",
+          "StarterPlayer.StarterPlayerScripts.Systems.LockInteractController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController",
+          "StarterPlayer.StarterPlayerScripts.Systems.HTRadioController"
+        ],
+        "notes": "local LOCK_RATTLE_SOUND_ID = \"rbxassetid://242135745\""
+      }
+    ],
+    "electrical_lamps": [
+      {
+        "soundId": "rbxassetid://9125610009",
+        "category": "electrical_lamps",
+        "label": "CLICK_SFX_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.LightSwitchService",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Hotel Light Switch Sharp Click 10"
+      },
+      {
+        "soundId": "rbxassetid://9114236564",
+        "category": "electrical_lamps",
+        "label": "ElectricBuzz",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Electric Arcing 3 (SFX)"
+      },
+      {
+        "soundId": "rbxassetid://9112823813",
+        "category": "electrical_lamps",
+        "label": "LAMP_BUZZ_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.LightSwitchService",
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController",
+          "StarterPlayer.StarterPlayerScripts.Systems.HTRadioController"
+        ],
+        "notes": "Subtle electrical bulb buzz loop (ProSoundEffects)"
+      },
+      {
+        "soundId": "rbxassetid://9119717286",
+        "category": "electrical_lamps",
+        "label": "LampBreakerOff",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Switch Circuit Breaker Clicks 9 (vintage mechanical fuse clack)"
+      },
+      {
+        "soundId": "rbxassetid://9116275998",
+        "category": "electrical_lamps",
+        "label": "SFX_ELEC_SPARK",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.InteriorPropController",
+          "StarterPlayer.StarterPlayerScripts.Systems.HTRadioController",
+          "StarterPlayer.StarterPlayerScripts.Systems.FuseBoxMinigameController",
+          "ServerScriptService.Services.LightSwitchService"
+        ],
+        "notes": "Verified ProSoundEffects electrical spark (replaced broken 9114488653)"
+      }
+    ],
+    "footsteps": [
+      {
+        "soundId": "rbxassetid://178190837",
+        "category": "footsteps",
+        "label": "Brick",
+        "looped": true,
+        "lengthSec": 6.82,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Brick"
+        ],
+        "notes": "Live Studio Sound instance (Brick)"
+      },
+      {
+        "soundId": "rbxassetid://145180175",
+        "category": "footsteps",
+        "label": "Climb",
+        "looped": true,
+        "lengthSec": 0.64,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Climb"
+        ],
+        "notes": "Live Studio Sound instance (Climb)"
+      },
+      {
+        "soundId": "rbxassetid://277067660",
+        "category": "footsteps",
+        "label": "Concrete",
+        "looped": true,
+        "lengthSec": 22.86,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Concrete"
+        ],
+        "notes": "Live Studio Sound instance (Concrete)"
+      },
+      {
+        "soundId": "rbxassetid://177940974",
+        "category": "footsteps",
+        "label": "CorrodedMetal",
+        "looped": true,
+        "lengthSec": 6.04,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.CorrodedMetal"
+        ],
+        "notes": "Live Studio Sound instance (CorrodedMetal)"
+      },
+      {
+        "soundId": "rbxassetid://133705377",
+        "category": "footsteps",
+        "label": "Fabric",
+        "looped": true,
+        "lengthSec": 0.56,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Fabric",
+          "StarterPlayer.StarterPlayerScripts.Systems.BandageFeedbackController",
+          "StarterPlayer.StarterPlayerScripts.Systems.InspectController"
+        ],
+        "notes": "Verified cloth wrap SFX"
+      },
+      {
+        "soundId": "rbxassetid://329997777",
+        "category": "footsteps",
+        "label": "ForceField",
+        "looped": true,
+        "lengthSec": 74.34,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.ForceField"
+        ],
+        "notes": "Live Studio Sound instance (ForceField)"
+      },
+      {
+        "soundId": "rbxassetid://178054124",
+        "category": "footsteps",
+        "label": "Granite",
+        "looped": true,
+        "lengthSec": 7.22,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Granite"
+        ],
+        "notes": "Live Studio Sound instance (Granite)"
+      },
+      {
+        "soundId": "rbxassetid://177940963",
+        "category": "footsteps",
+        "label": "Grass",
+        "looped": true,
+        "lengthSec": 6.41,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Grass"
+        ],
+        "notes": "Live Studio Sound instance (Grass)"
+      },
+      {
+        "soundId": "rbxassetid://77625007317727",
+        "category": "footsteps",
+        "label": "POCONG_STEP_SFX_ID",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "BossPocong_Footsteps (7s heavy footsteps looped during tunnel chase)"
+      },
+      {
+        "soundId": "rbxassetid://212011266",
+        "category": "footsteps",
+        "label": "Sand",
+        "looped": true,
+        "lengthSec": 5.88,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Sand"
+        ],
+        "notes": "Live Studio Sound instance (Sand)"
+      },
+      {
+        "soundId": "rbxassetid://177940988",
+        "category": "footsteps",
+        "label": "Wood",
+        "looped": true,
+        "lengthSec": 5.6,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.Wood",
+          "StarterPlayer.StarterPlayerScripts.Systems.InspectController",
+          "StarterPlayer.StarterPlayerScripts.Systems.LockInteractController"
+        ],
+        "notes": "Live Studio Sound instance (Wood)"
+      },
+      {
+        "soundId": "rbxassetid://211987063",
+        "category": "footsteps",
+        "label": "WoodPlanks",
+        "looped": true,
+        "lengthSec": 5.98,
+        "recommendedVolume": 0.3,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.FootstepSounds.WoodPlanks"
+        ],
+        "notes": "Live Studio Sound instance (WoodPlanks)"
+      },
+      {
+        "soundId": "rbxassetid://9117941269",
+        "category": "footsteps",
+        "label": "PuddleStepSplash_11",
+        "looped": false,
+        "lengthSec": 1.06,
+        "recommendedVolume": 0.24,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FootstepController",
+          "StarterPlayer.StarterPlayerScripts.Core.AmbientScareController"
+        ],
+        "notes": "ProSoundEffects: Puddle Impact Big Puddle Splash Footsteps 11"
+      },
+      {
+        "soundId": "rbxassetid://9117941991",
+        "category": "footsteps",
+        "label": "PuddleStepSplash_15",
+        "looped": false,
+        "lengthSec": 1.7,
+        "recommendedVolume": 0.24,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FootstepController",
+          "StarterPlayer.StarterPlayerScripts.Core.AmbientScareController"
+        ],
+        "notes": "ProSoundEffects: Puddle Impact Big Puddle Splash Footsteps 15"
+      },
+      {
+        "soundId": "rbxassetid://9117940486",
+        "category": "footsteps",
+        "label": "PuddleStepSplash_5",
+        "looped": false,
+        "lengthSec": 1.73,
+        "recommendedVolume": 0.24,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FootstepController",
+          "StarterPlayer.StarterPlayerScripts.Core.AmbientScareController"
+        ],
+        "notes": "ProSoundEffects: Puddle Impact Big Puddle Splash Footsteps 5"
+      },
+      {
+        "soundId": "rbxassetid://9117941618",
+        "category": "footsteps",
+        "label": "PuddleStepSplash_14",
+        "looped": false,
+        "lengthSec": 1.72,
+        "recommendedVolume": 0.24,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FootstepController",
+          "StarterPlayer.StarterPlayerScripts.Core.AmbientScareController"
+        ],
+        "notes": "ProSoundEffects: Puddle Impact Big Puddle Splash Footsteps 14"
+      }
+    ],
+    "health_damage": [
+      {
+        "soundId": "rbxassetid://90667092578501",
+        "category": "health_damage",
+        "label": "HURT_SOUND_ID",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.DamageSoundController"
+        ],
+        "notes": "Verified loaded (0.31s crisp grunt)"
+      }
+    ],
+    "horror_tension": [
+      {
+        "soundId": "rbxassetid://96492843016166",
+        "category": "horror_tension",
+        "label": "ChaseMusicId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.FirstSisterAI",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ChaseMusicId = \"rbxassetid://96492843016166\","
+      },
+      {
+        "soundId": "rbxassetid://75313704973925",
+        "category": "horror_tension",
+        "label": "NormalAmbientId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.FirstSisterAI"
+        ],
+        "notes": "NormalAmbientId = \"rbxassetid://75313704973925\","
+      },
+      {
+        "soundId": "rbxassetid://130080684061493",
+        "category": "horror_tension",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.FirstSisterStruggleClient"
+        ],
+        "notes": "screamSnd.SoundId = \"rbxassetid://130080684061493\""
+      },
+      {
+        "soundId": "rbxassetid://1843492075",
+        "category": "horror_tension",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.FirstSisterStruggleClient",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "heartbeatSnd.SoundId = \"rbxassetid://1843492075\""
+      },
+      {
+        "soundId": "rbxassetid://9043365842",
+        "category": "horror_tension",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterCharacterScripts.HealthBarController"
+        ],
+        "notes": "heartbeatSound.SoundId = \"rbxassetid://9043365842\""
+      },
+      {
+        "soundId": "rbxassetid://9119713951",
+        "category": "horror_tension",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.FirstSisterStruggleClient"
+        ],
+        "notes": "hitTickSnd.SoundId = \"rbxassetid://9119713951\""
+      },
+      {
+        "soundId": "rbxassetid://9125402735",
+        "category": "horror_tension",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.UI.DeathScreenController"
+        ],
+        "notes": "deathBoomSfx.SoundId = \"rbxassetid://9125402735\""
+      }
+    ],
+    "misc_sfx": [
+      {
+        "soundId": "rbxassetid://9116258239",
+        "category": "misc_sfx",
+        "label": "RustleHeavy",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Leaves Slide 1 (SFX)"
+      },
+      {
+        "soundId": "rbxassetid://9116248055",
+        "category": "misc_sfx",
+        "label": "RustleSoft",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Leaf Movement 2 (SFX)"
+      },
+      {
+        "soundId": "rbxassetid://9113384158",
+        "category": "misc_sfx",
+        "label": "SFX_BED_STAND",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "ProSoundEffects Bed Movement 3 (rising off bed)"
+      },
+      {
+        "soundId": "rbxassetid://9113384159",
+        "category": "misc_sfx",
+        "label": "SFX_BED_WAKE",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "ProSoundEffects Bed Movement 2 (cloth blanket & squeak)"
+      },
+      {
+        "soundId": "rbxassetid://1837830314",
+        "category": "misc_sfx",
+        "label": "SFX_CUT_THUMP",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "APMOfficial BOOM-Simple Ambient Thump 04"
+      },
+      {
+        "soundId": "rbxassetid://1837830293",
+        "category": "misc_sfx",
+        "label": "SFX_OMINOUS_BOOM",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "APMOfficial BOOM-Simple Ambient Thump 03"
+      },
+      {
+        "soundId": "rbxassetid://126667494009692",
+        "category": "misc_sfx",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "Approved: Kuntilanak giggle (softened/distant DSP)"
+      },
+      {
+        "soundId": "rbxassetid://1840694476",
+        "category": "misc_sfx",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "gamelanSnd.SoundId = \"rbxassetid://1840694476\""
+      },
+      {
+        "soundId": "rbxassetid://9120968884",
+        "category": "misc_sfx",
+        "label": "TwigSnap",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "ProSoundEffects: Wood Tear Sharp Crackling 16 (SFX)"
+      }
+    ],
+    "radio_music": [
+      {
+        "soundId": "rbxassetid://9116276051",
+        "category": "radio_music",
+        "label": "SFX_SQUELCH_OUT",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.HTRadioController"
+        ],
+        "notes": "local SFX_SQUELCH_OUT = \"rbxassetid://9116276051\""
+      },
+      {
+        "soundId": "rbxassetid://9112851641",
+        "category": "radio_music",
+        "label": "TUNE_SWEEP",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "ProSoundEffects Radio Tuning 1 (analog dial sweep)"
+      },
+      {
+        "soundId": "rbxassetid://1843273717",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "Preserved original Pos Pantau Javanese track (207.6s)!"
+      },
+      {
+        "soundId": "rbxassetid://1845859124",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial Kuda Kepang C (88.1s)"
+      },
+      {
+        "soundId": "rbxassetid://1845901554",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial Gita Kusuma (186.8s)"
+      },
+      {
+        "soundId": "rbxassetid://1845901636",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial Sekar Sungsang (136.9s)"
+      },
+      {
+        "soundId": "rbxassetid://9112851398",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "ProSoundEffects Radio Light Chatter 2 (64.6s)"
+      },
+      {
+        "soundId": "rbxassetid://9112851467",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "ProSoundEffects Radio Technical/Talk Loop (46.0s)"
+      },
+      {
+        "soundId": "rbxassetid://9114244977",
+        "category": "radio_music",
+        "label": "soundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData",
+          "StarterPlayer.StarterPlayerScripts.Core.Act1IntroController"
+        ],
+        "notes": "ProSoundEffects Electric Forest Eerie (148.7s)"
+      },
+      {
+        "soundId": "rbxassetid://87984680569074",
+        "category": "radio_music",
+        "label": "SWARA_MATARAM_DENYU_WANGSA_JAYA_A",
+        "looped": true,
+        "lengthSec": 135.2,
+        "recommendedVolume": 0.64,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial / Sonoton SAS 156 Authentic Indonesia 3 - Javanese Gamelan Pelog (Denyu Wangsa Jaya A)"
+      },
+      {
+        "soundId": "rbxassetid://119832221330194",
+        "category": "radio_music",
+        "label": "GENDING_MAJAPAHIT_HAYAM_WURUK_PRELUDE_A",
+        "looped": true,
+        "lengthSec": 299.6,
+        "recommendedVolume": 0.64,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial / Sonoton SAS 156 Authentic Indonesia 3 - Javanese Gamelan (Hayam Wuruk Prelude A)"
+      },
+      {
+        "soundId": "rbxassetid://118484762345224",
+        "category": "radio_music",
+        "label": "TEMBANG_KRATON_HAYAM_WURUK_INTERLUDE_A",
+        "looped": true,
+        "lengthSec": 234.8,
+        "recommendedVolume": 0.64,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial / Sonoton SAS 156 Authentic Indonesia 3 - Javanese Gamelan (Hayam Wuruk Interlude A)"
+      },
+      {
+        "soundId": "rbxassetid://109000491424920",
+        "category": "radio_music",
+        "label": "GENDING_WILWATIKTA_SINGGASANA_RADEN_WIJAYA_A",
+        "looped": true,
+        "lengthSec": 138.1,
+        "recommendedVolume": 0.64,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial / Sonoton SAS 156 Authentic Indonesia 3 - Mystical Javanese Gamelan (Singgasana Raden Wijaya A)"
+      },
+      {
+        "soundId": "rbxassetid://79608440928305",
+        "category": "radio_music",
+        "label": "LANGGAM_KUSUMA_MAPATI_GAJAH_MADA_A",
+        "looped": true,
+        "lengthSec": 141.4,
+        "recommendedVolume": 0.64,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial / Sonoton SAS 156 Authentic Indonesia 3 - Javanese Majapahit Gamelan (Mapati Gajah Mada A)"
+      },
+      {
+        "soundId": "rbxassetid://135793029989834",
+        "category": "radio_music",
+        "label": "TEMBANG_SINGHASARI_KEN_DEDES_A",
+        "looped": true,
+        "lengthSec": 168.5,
+        "recommendedVolume": 0.62,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "APMOfficial / Sonoton SAS 156 Authentic Indonesia 3 - East Java Singhasari Gamelan (Ken Dedes A)"
+      },
+      {
+        "soundId": "rbxassetid://79151027570609",
+        "category": "radio_music",
+        "label": "SUARA_LERENG_URIP_IKU_MLAKU",
+        "looped": true,
+        "lengthSec": 299.3,
+        "recommendedVolume": 0.62,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ReplicatedStorage.Shared.RadioData"
+        ],
+        "notes": "DistrokidOfficial - Javanese song (Urip Iku Mlaku); verify mood by ear during playtest"
+      }
+    ],
+    "vehicle_fuel": [
+      {
+        "soundId": "rbxassetid://9112952489",
+        "category": "vehicle_fuel",
+        "label": "PrologueCutsceneController",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "Real ProSoundEffects vintage cold-start & stall cranking SFX (\"rbxassetid://9112952489\") boosted so engine stall/crank is unmistakable!"
+      },
+      {
+        "soundId": "rbxassetid://9120589380",
+        "category": "vehicle_fuel",
+        "label": "SOUND_OVERFLOW",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FuelFillController"
+        ],
+        "notes": "ProSoundEffects: Water Splash / Sloshing"
+      },
+      {
+        "soundId": "rbxassetid://9117864897",
+        "category": "vehicle_fuel",
+        "label": "SOUND_POUR_LOOP",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FuelFillController"
+        ],
+        "notes": "ProSoundEffects: Pour Liquid From Pitcher 2 (7.6s)"
+      },
+      {
+        "soundId": "rbxassetid://9117866003",
+        "category": "vehicle_fuel",
+        "label": "SOUND_SETTLE",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "StarterPlayer.StarterPlayerScripts.Systems.FuelFillController"
+        ],
+        "notes": "ProSoundEffects: Pour Tea / Settle Drip"
+      },
+      {
+        "soundId": "rbxassetid://165632910",
+        "category": "vehicle_fuel",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.MotorcycleService"
+        ],
+        "notes": "pourSfx.SoundId = \"rbxassetid://165632910\""
+      },
+      {
+        "soundId": "rbxassetid://9112787430",
+        "category": "vehicle_fuel",
+        "label": "SoundId",
+        "looped": true,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.MotorcycleService",
+          "StarterPlayer.StarterPlayerScripts.Core.PrologueCutsceneController"
+        ],
+        "notes": "engLoop.SoundId = \"rbxassetid://9112787430\""
+      },
+      {
+        "soundId": "rbxassetid://9114402205",
+        "category": "vehicle_fuel",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.MotorcycleService"
+        ],
+        "notes": "hornSfx.SoundId = \"rbxassetid://9114402205\""
+      },
+      {
+        "soundId": "rbxassetid://9119870957",
+        "category": "vehicle_fuel",
+        "label": "SoundId",
+        "looped": false,
+        "verifiedInStudio": true,
+        "usedIn": [
+          "ServerScriptService.Services.MotorcycleService"
+        ],
+        "notes": "engStart.SoundId = \"rbxassetid://9119870957\""
+      }
+    ]
+  }
+}

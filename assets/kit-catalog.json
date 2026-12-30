@@ -1,0 +1,97 @@
+{
+  "project": "desa_wening_01",
+  "studToMeters": 0.28,
+  "gridCellStuds": 12,
+  "pieces": [
+    {
+      "id": "gerbang_wening",
+      "category": "landmark",
+      "conceptRef": "docs/concept/ref_3d_pendopo_gerbang_bendungan.jpg",
+      "dimensionsStuds": [36, 22, 4.5],
+      "triBudgetHigh": 4500,
+      "triBudgetLow": 1500,
+      "closedSolid": true,
+      "textureFamily": "mossy_concrete_and_teak"
+    },
+    {
+      "id": "pos_ronda",
+      "category": "landmark",
+      "conceptRef": "docs/concept/ref_3d_warung_pos_ronda.jpg",
+      "dimensionsStuds": [18, 15, 18],
+      "triBudgetHigh": 4500,
+      "triBudgetLow": 1500,
+      "closedSolid": true,
+      "textureFamily": "weathered_teak_and_clay_tile"
+    },
+    {
+      "id": "wall_plaster_12",
+      "category": "structural",
+      "conceptRef": "docs/concept/ref_3d_rumah_limasan.jpg",
+      "dimensionsStuds": [12, 13.5, 1.1],
+      "triBudgetHigh": 600,
+      "triBudgetLow": 200,
+      "closedSolid": true,
+      "textureFamily": "weathered_plaster_moss"
+    },
+    {
+      "id": "wall_door_javanese_12",
+      "category": "structural",
+      "conceptRef": "docs/concept/ref_3d_rumah_limasan.jpg",
+      "dimensionsStuds": [12, 13.5, 1.1],
+      "triBudgetHigh": 1200,
+      "triBudgetLow": 400,
+      "closedSolid": true,
+      "textureFamily": "weathered_plaster_and_teak"
+    },
+    {
+      "id": "wall_window_krepyak_12",
+      "category": "structural",
+      "conceptRef": "docs/concept/ref_3d_rumah_limasan.jpg",
+      "dimensionsStuds": [12, 13.5, 1.1],
+      "triBudgetHigh": 1200,
+      "triBudgetLow": 400,
+      "closedSolid": true,
+      "textureFamily": "weathered_plaster_and_teak"
+    },
+    {
+      "id": "roof_limasan_module",
+      "category": "roof",
+      "conceptRef": "docs/concept/ref_3d_rumah_limasan.jpg",
+      "dimensionsStuds": [60, 12, 48],
+      "triBudgetHigh": 2500,
+      "triBudgetLow": 800,
+      "closedSolid": true,
+      "textureFamily": "aged_terracotta_tile"
+    },
+    {
+      "id": "roof_joglo_crown",
+      "category": "roof",
+      "conceptRef": "docs/concept/ref_3d_rumah_joglo.jpg",
+      "dimensionsStuds": [60, 18, 50],
+      "triBudgetHigh": 3200,
+      "triBudgetLow": 1000,
+      "closedSolid": true,
+      "textureFamily": "aged_terracotta_tile"
+    },
+    {
+      "id": "cungkup_makam",
+      "category": "landmark",
+      "conceptRef": "docs/concept/ref_3d_musholla_cungkup.jpg",
+      "dimensionsStuds": [28, 17, 24],
+      "triBudgetHigh": 4500,
+      "triBudgetLow": 1500,
+      "closedSolid": true,
+      "textureFamily": "weathered_teak_and_clay_tile"
+    },
+    {
+      "id": "river_sluice_dam",
+      "category": "landmark",
+      "conceptRef": "docs/concept/ref_3d_pendopo_gerbang_bendungan.jpg",
+      "dimensionsStuds": [32, 16, 18],
+      "triBudgetHigh": 4500,
+      "triBudgetLow": 1500,
+      "closedSolid": true,
+      "textureFamily": "mossy_concrete_and_rust_iron"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "blend": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\PR_Camera1996_master.blend",
+  "mode": "clay",
+  "engine": "workbench",
+  "bbox_min": [
+    -0.07503022998571396,
+    -0.07519999891519547,
+    0.0
+  ],
+  "bbox_max": [
+    0.07503022998571396,
+    0.021800000220537186,
+    0.12700000405311584
+  ],
+  "size_xyz": [
+    0.15006045997142792,
+    0.09700000286102295,
+    0.12700000405311584
+  ],
+  "objects": [
+    "PR_Camera1996_BasePlate_HIGH",
+    "PR_Camera1996_LeatherBody_HIGH",
+    "PR_Camera1996_TopPlate_HIGH",
+    "PR_Camera1996_UpperTrim_HIGH",
+    "PR_Camera1996_FilmDoor_HIGH",
+    "PR_Camera1996_MemoBack_HIGH",
+    "PR_Camera1996_MemoL_HIGH",
+    "PR_Camera1996_MemoR_HIGH",
+    "PR_Camera1996_MemoB_HIGH",
+    "PR_Camera1996_MemoT_HIGH",
+    "PR_Camera1996_Prism_HIGH",
+    "PR_Camera1996_PrismFrontPlate_HIGH",
+    "PR_Camera1996_EyepieceFrame_HIGH",
+    "PR_Camera1996_EyepieceGlass_HIGH",
+    "PR_Camera1996_SelfTimerStem_HIGH",
+    "PR_Camera1996_SelfTimerPivot_HIGH",
+    "PR_Camera1996_SelfTimerBtn_HIGH",
+    "PR_Camera1996_LensReleaseRing_HIGH",
+    "PR_Camera1996_LensReleaseBtn_HIGH",
+    "PR_Camera1996_SyncPort_HIGH",
+    "PR_Camera1996_StrapLug_L_HIGH",
+    "PR_Camera1996_StrapRing_L_HIGH",
+    "PR_Camera1996_StrapLug_R_HIGH",
+    "PR_Camera1996_StrapRing_R_HIGH",
+    "PR_Camera1996_LensFlange_HIGH",
+    "PR_Camera1996_LensBarrel_HIGH",
+    "PR_Camera1996_ApertureRing_HIGH",
+    "PR_Camera1996_FocusRing_HIGH",
+    "PR_Camera1996_LensSilverRing_HIGH",
+    "PR_Camera1996_LensGlass_HIGH",
+    "PR_Camera1996_RewindBase_HIGH",
+    "PR_Camera1996_RewindKnob_HIGH",
+    "PR_Camera1996_RewindCap_HIGH",
+    "PR_Camera1996_RewindCrankArm_HIGH",
+    "PR_Camera1996_ShutterDialBase_HIGH",
+    "PR_Camera1996_ShutterDial_HIGH",
+    "PR_Camera1996_AdvancePivot_HIGH",
+    "PR_Camera1996_AdvanceArm_HIGH",
+    "PR_Camera1996_ShutterCollar_HIGH",
+    "PR_Camera1996_ShutterButton_HIGH",
+    "PR_Camera1996_HotShoeBase_HIGH",
+    "PR_Camera1996_FlashLockWheel_HIGH",
+    "PR_Camera1996_FlashNeck_HIGH",
+    "PR_Camera1996_FlashBody_HIGH",
+    "PR_Camera1996_FlashBezel_HIGH",
+    "PR_Camera1996_FlashLens_HIGH",
+    "PR_Camera1996_FresnelRib_1_HIGH",
+    "PR_Camera1996_FresnelRib_2_HIGH",
+    "PR_Camera1996_FresnelRib_3_HIGH",
+    "PR_Camera1996_FresnelRib_4_HIGH",
+    "PR_Camera1996_FresnelRib_5_HIGH",
+    "PR_Camera1996_FresnelRib_6_HIGH",
+    "PR_Camera1996_FresnelRib_7_HIGH"
+  ],
+  "renders": {
+    "front": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\03_forms\\clay_front.png",
+      "az_el_lens": [
+        0,
+        0,
+        0
+      ],
+      "distance": 4.0485000014305115
+    },
+    "side": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\03_forms\\clay_side.png",
+      "az_el_lens": [
+        90,
+        0,
+        0
+      ],
+      "distance": 4.075030229985714
+    },
+    "back": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\03_forms\\clay_back.png",
+      "az_el_lens": [
+        180,
+        0,
+        0
+      ],
+      "distance": 4.0485000014305115
+    },
+    "threequarter": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\03_forms\\clay_threequarter.png",
+      "az_el_lens": [
+        35,
+        15,
+        50
+      ],
+      "distance": 0.3278729113387978
+    },
+    "ref": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\03_forms\\clay_ref.png",
+      "az_el_lens": [
+        32.0,
+        18.0,
+        55.0
+      ],
+      "distance": 0.3573545991417227
+    },
+    "gameplay": {
+      "file": "d:\\Coding\\testing-gemini\\assets\\PR_Camera1996\\review\\03_forms\\clay_gameplay_128px.png",
+      "subject_px": 128
+    }
+  }
+}

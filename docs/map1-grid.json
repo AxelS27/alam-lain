@@ -1,0 +1,138 @@
+{
+  "mapName": "map1_jalan_hutan_01",
+  "book": "Book 1: Desa Jagad Liya",
+  "chapter": "Prolog - Senja di Jalan Hutan",
+  "era": "1996_central_java",
+  "genre": "psychological_horror_exploration",
+  "cellSizeStuds": 12,
+  "storyHeightStuds": 14,
+  "gridWidth": 96,
+  "gridDepth": 36,
+  "worldOriginNW": [1300, 0, 1150],
+  "worldSizeStuds": [1152, 432],
+  "roadSpec": {
+    "roadWidthStuds": 24,
+    "roadWidthCells": 2,
+    "shoulderWidthStuds": 6,
+    "totalCorridorWidthStuds": 36,
+    "tunnelEntryWidthStuds": 22,
+    "elevationRangeStuds": [6, 32],
+    "notes": "Winding 5-bend S-curve mountain forest road descending from +32 to misty valley +6 (Warung), climbing ridge +20, and settling to +14 at Tunnel entry."
+  },
+  "destructible": false,
+  "weatherDefault": {
+    "clockTime": 16.5,
+    "weather": "heavy_rain_forest_mist",
+    "atmosphereDensity": 0.48
+  },
+  "spawns": [
+    {
+      "id": "Spawn_Map1_MotorStart",
+      "role": "Prolog Motor Spawn (20 km/h Multi-POV Cutscene Start)",
+      "cell": [2, 10],
+      "localStuds": [24, 32, 120],
+      "facing": "SE",
+      "elevationStuds": 32
+    },
+    {
+      "id": "Spawn_Map1_WarungCheckpoint",
+      "role": "Warung Mbah Ningsih Checkpoint",
+      "cell": [48, 12],
+      "localStuds": [576, 8, 144],
+      "facing": "S",
+      "elevationStuds": 8
+    }
+  ],
+  "objectives": [
+    {
+      "id": "Obj_ParkAtWarung",
+      "label": "Motor Mogok Kehabisan Bensin Dekat Warung Mbah Ningsih (Cutscene End / Playable Start)",
+      "cell": [48, 12],
+      "localStuds": [576, 8, 144],
+      "radiusCells": 2
+    },
+    {
+      "id": "Obj_FindSparkPlugAndFuel",
+      "label": "Cari Busi & Bensin Cadangan di Gubuk Jalan",
+      "cell": [68, 28],
+      "localStuds": [816, 12, 336],
+      "radiusCells": 2
+    },
+    {
+      "id": "Obj_EnterWestTunnel",
+      "label": "Masuk Terowongan Menuju Desa Jagad Liya",
+      "cell": [93, 17],
+      "localStuds": [1116, 14, 204],
+      "radiusCells": 2
+    }
+  ],
+  "roadWaypoints": [
+    { "id": "R01_MountainEntry", "localStuds": [24, 32, 120], "widthStuds": 24 },
+    { "id": "R02_WestSlopeBend", "localStuds": [96, 28, 192], "widthStuds": 24 },
+    { "id": "R03_SouthPosCurve", "localStuds": [180, 22, 288], "widthStuds": 24 },
+    { "id": "R04_MidDropTurn", "localStuds": [288, 16, 216], "widthStuds": 24 },
+    { "id": "R05_NorthRidgeCurve", "localStuds": [384, 11, 132], "widthStuds": 24 },
+    { "id": "R06_ValleyDipSouth", "localStuds": [492, 7, 216], "widthStuds": 24 },
+    { "id": "R07_WarungCurve", "localStuds": [588, 6, 162], "widthStuds": 24 },
+    { "id": "R08_GubukTurnSouth", "localStuds": [732, 11, 264], "widthStuds": 24 },
+    { "id": "R09_EastClimbBend", "localStuds": [852, 16, 240], "widthStuds": 24 },
+    { "id": "R10_RidgeCulvert", "localStuds": [960, 20, 144], "widthStuds": 24 },
+    { "id": "R11_TunnelApproach", "localStuds": [1056, 16, 192], "widthStuds": 23 },
+    { "id": "R12_TunnelMouth", "localStuds": [1128, 14, 204], "widthStuds": 22 }
+  ],
+  "buildings": [
+    {
+      "id": "M1_B01_WarungMbahNingsih",
+      "role": "Roadside Warung Hub (Mbah Ningsih)",
+      "style": "warung_wood",
+      "footprint": "rect_with_porch",
+      "stories": 1,
+      "enterable": true,
+      "originCell": [45, 5],
+      "sizeStuds": [72, 48],
+      "elevationStuds": 8,
+      "doors": [{ "facing": "S", "story": 1 }],
+      "notesPlaced": ["NOTE_01_KlipingKoran1978"]
+    },
+    {
+      "id": "M1_B02_PosPantau",
+      "role": "Old Forest Watch Post (Optional Ambience & Teaser)",
+      "style": "pos_ronda",
+      "footprint": "compact",
+      "stories": 1,
+      "enterable": true,
+      "originCell": [16, 28],
+      "sizeStuds": [48, 36],
+      "elevationStuds": 21,
+      "doors": [{ "facing": "N", "story": 1 }]
+    },
+    {
+      "id": "M1_B03_GubukJalan",
+      "role": "Road Maintenance Shed (Spark Plug & Fuel Puzzle)",
+      "style": "gubuk_wood_tin",
+      "footprint": "rect",
+      "stories": 1,
+      "enterable": true,
+      "originCell": [65, 27],
+      "sizeStuds": [60, 48],
+      "elevationStuds": 12,
+      "doors": [{ "facing": "N", "story": 1 }],
+      "itemsPlaced": ["BusiCadangan", "BensinEceran"]
+    }
+  ],
+  "landmarks": [
+    { "id": "M1_L01_StartRoad", "localStuds": [24, 32, 120] },
+    { "id": "M1_L02_RoadSign", "localStuds": [156, 23, 272], "label": "Desa Jagad Liya 2 KM" },
+    { "id": "M1_L03_MotorParking", "localStuds": [576, 8, 134] },
+    { "id": "M1_L04_BrokenBridgeCulvert", "localStuds": [960, 20, 144] },
+    { "id": "M1_L05_TunnelApproach", "localStuds": [1128, 14, 204], "connectsTo": "L09_WestEntranceTunnel" }
+  ],
+  "cover": [
+    { "id": "M1_C01_FallenBranchWest", "localStuds": [126, 25, 234], "height": "waist", "sizeStuds": [8, 2.5, 3], "role": "Riding Obstacle" },
+    { "id": "M1_C02_GuardrailCurve", "localStuds": [384, 11, 114], "height": "waist", "sizeStuds": [12, 3.5, 2], "role": "Cliff Guardrail" },
+    { "id": "M1_C03_WarungWoodpile", "localStuds": [528, 8, 108], "height": "waist", "sizeStuds": [7, 3.8, 4], "role": "Sightline & Cover" },
+    { "id": "M1_C04_OilDrums", "localStuds": [774, 12, 312], "height": "waist", "sizeStuds": [6, 4.0, 4], "role": "Gubuk Cover" },
+    { "id": "M1_C05_CulvertBarrier", "localStuds": [946, 20, 158], "height": "waist", "sizeStuds": [6, 3.0, 3], "role": "Culvert Warning" },
+    { "id": "M1_C06_RockslidePreview", "localStuds": [1086, 15, 184], "height": "full", "sizeStuds": [10, 7.5, 6], "role": "Tunnel Slope Framing" }
+  ]
+}

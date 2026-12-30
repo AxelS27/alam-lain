@@ -1,0 +1,93 @@
+﻿[
+    {
+        "name":  "B12_WallRightBack_Door_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\meshes\\b12_wall_right_back_door_high.glb",
+        "type":  "Model",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"78925464665647\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"B12_WallRightBack_Door_1996\",\n  \"assetType\": \"Model\",\n  \"moderationState\": \"Approved\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "B12_RumahKayuBarat_BackDoor_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\meshes\\b12_rumah_kayu_barat_upload.glb",
+        "type":  "Model",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"71692999948788\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"B12_RumahKayuBarat_BackDoor_1996\",\n  \"assetType\": \"Model\",\n  \"moderationState\": \"Approved\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "KunciPas_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\meshes\\kunci_pas_1996.glb",
+        "type":  "Model",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"123452426152262\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"KunciPas_1996\",\n  \"assetType\": \"Model\",\n  \"moderationState\": \"Approved\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "SekringKeramik_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\meshes\\sekring_keramik_1996.glb",
+        "type":  "Model",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"103441615661017\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"SekringKeramik_1996\",\n  \"assetType\": \"Model\",\n  \"moderationState\": \"Approved\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "BukuGambarLaras_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\meshes\\buku_gambar_laras_1996.glb",
+        "type":  "Model",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"111324399192768\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"BukuGambarLaras_1996\",\n  \"assetType\": \"Model\",\n  \"moderationState\": \"Approved\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "FotoKeluargaLaras_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\meshes\\foto_keluarga_laras_1996.glb",
+        "type":  "Model",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"106982712623964\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"FotoKeluargaLaras_1996\",\n  \"assetType\": \"Model\",\n  \"moderationState\": \"Approved\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "SketsaLaras_01_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\act1c\\sketsa_laras_01.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"95453889817968\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"SketsaLaras_01_1996\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "SketsaLaras_02_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\act1c\\sketsa_laras_02.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"117355614242227\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"SketsaLaras_02_1996\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "SketsaLaras_03_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\act1c\\sketsa_laras_03.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"79720577703461\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"SketsaLaras_03_1996\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "FotoKeluargaLaras_Tex_1996",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\act1c\\foto_keluarga_laras_1996.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"101391762682001\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"FotoKeluargaLaras_Tex_1996\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "B12_WallRightBack_Door_Color",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\b12_rumah_kayu_barat\\b12_wall_right_back_color.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"108879891722385\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"B12_WallRightBack_Door_Color\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "B12_WallRightBack_Door_Roughness",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\b12_rumah_kayu_barat\\b12_wall_right_back_roughness.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"86588621988677\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"B12_WallRightBack_Door_Roughness\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    },
+    {
+        "name":  "B12_WallRightBack_Door_Normal",
+        "file":  "d:\\Coding\\testing-gemini\\build\\textures\\b12_rumah_kayu_barat\\b12_wall_right_back_normal.png",
+        "type":  "Image",
+        "exitCode":  0,
+        "raw":  "{\n  \"assetId\": \"119715879193653\",\n  \"creatorGroupId\": \"927479567\",\n  \"displayName\": \"B12_WallRightBack_Door_Normal\",\n  \"assetType\": \"Image\",\n  \"moderationState\": \"Reviewing\",\n  \"state\": \"Active\",\n  \"universeGrant\": {\n    \"error\": \"PATCH https://apis.roblox.com/asset-permissions-api/v1/assets/permissions -\u003e HTTP 403: {\\\"errors\\\":[{\\\"code\\\":0,\\\"message\\\":\\\"Scope not authorized.\\\"}]}\\n\"\n  }\n}"
+    }
+]
