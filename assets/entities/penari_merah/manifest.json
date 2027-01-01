@@ -3,6 +3,8 @@
   "displayName": "Penari Merah (Penari Sandekala)",
   "actAppearance": "Act 2A - Chase (L02 -> B12)",
   "author": "@Beny",
+  "storage": "gdrive",
+  "drivePath": "entities/penari_merah/",
   "scaleStandard": "1_stud_eq_0.28m",
   "heightMeters": 1.896,
   "heightStuds": 6.77,
@@ -27,5 +29,5 @@
     "Anim_SamaChase"
   ],
   "moderationChecked": true,
-  "notes": "Horror form extracted from CH_FirstSister_v13_aaa_human.blend (FS_Normal_* removed). Original FBX and Anim_*.fbx preserved in source/."
+  "notes": "Horror form extracted from CH_FirstSister_v13_aaa_human.blend (FS_Normal_* removed). Updated FirstSister_v29.blend (Penari Inti character study v29) uploaded to Google Drive at Alam Lain/entities/penari_merah/source/FirstSister_v29.blend (ID: 1OllXn6lpsoP-Qc1QnPsGWBT4yZgQvRLo) with turnaround sheet in previews/v29_views.png."
 }
